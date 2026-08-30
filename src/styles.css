@@ -31,6 +31,16 @@
   --rarity-super: #5ec8d8;
   --rarity-ultra: #f5c451;
 
+  /* Attribute colours. The printed symbols share one gold frame and carry no
+     per-attribute hue, so these follow the conventional mapping instead,
+     lightened only as far as WCAG AA requires against the brightest row tint. */
+  --attr-light: #ffd76e;
+  --attr-dark:  #c49ede;
+  --attr-earth: #cca834;
+  --attr-water: #5bb8e8;
+  --attr-fire:  #ff8a7d;
+  --attr-wind:  #7fd18f;
+
   --forbidden: #ff6b6b;
   --limited: #ffa94d;
   --semi: #ffd43b;
@@ -195,6 +205,20 @@ tbody .ban-Unlimited { color: #a7b0c0; }
 .row-trap   { --row-rgb: var(--rgb-trap); }
 td { padding: 6px 10px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+.attr-LIGHT { color: var(--attr-light); }
+.attr-DARK  { color: var(--attr-dark); }
+.attr-EARTH { color: var(--attr-earth); }
+.attr-WATER { color: var(--attr-water); }
+.attr-FIRE  { color: var(--attr-fire); }
+.attr-WIND  { color: var(--attr-wind); }
+
+.chip-attr-LIGHT { --chip: var(--attr-light); }
+.chip-attr-DARK  { --chip: var(--attr-dark); }
+.chip-attr-EARTH { --chip: var(--attr-earth); }
+.chip-attr-WATER { --chip: var(--attr-water); }
+.chip-attr-FIRE  { --chip: var(--attr-fire); }
+.chip-attr-WIND  { --chip: var(--attr-wind); }
 
 .frame-normal { color: var(--frame-normal); }
 .frame-effect { color: var(--frame-effect); }

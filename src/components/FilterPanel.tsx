@@ -90,7 +90,8 @@ export default function FilterPanel({ filters, facets, activeCount, onChange, on
 
       <h2>Attribute</h2>
       <ChipGroup options={ATTRIBUTES} selected={filters.attributes} onToggle={toggle('attributes')}
-        icon={(o) => <AttributeIcon attribute={o} size={14} />} />
+        icon={(o) => <AttributeIcon attribute={o} size={14} />}
+        className={(o) => `chip-attr-${o}`} />
 
       <h2>Monster type</h2>
       <ChipGroup options={facets.monsterTypes} selected={filters.monsterTypes} onToggle={toggle('monsterTypes')}

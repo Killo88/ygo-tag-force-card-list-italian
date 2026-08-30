@@ -88,7 +88,7 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
                 <td className={`frame-${frameOf(c)}`} title={subtype(c)}>
                   <CardTypeIcon card={c} />{subtype(c)}
                 </td>
-                <td title={c.attribute ?? ''}>
+                <td className={c.attribute ? `attr-${c.attribute}` : ''} title={c.attribute ?? ''}>
                   <AttributeIcon attribute={c.attribute} />{c.attribute ?? ''}
                 </td>
                 <td title={c.race ?? ''}><TypeIcon race={c.race} />{c.race ?? ''}</td>

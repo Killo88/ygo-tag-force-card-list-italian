@@ -53,7 +53,9 @@ export default function CardDetail({ card, onClose, onSelectPack }: {
         {card.cardType === 'Monster' && (
           <>
             <dt>Attribute</dt>
-            <dd><AttributeIcon attribute={card.attribute} /> {card.attribute}</dd>
+            <dd className={card.attribute ? `attr-${card.attribute}` : ''}>
+              <AttributeIcon attribute={card.attribute} /> {card.attribute}
+            </dd>
             <dt>Level</dt><dd><LevelIcon /> {card.level}</dd>
             <dt>ATK / DEF</dt>
             <dd><AtkIcon /> {stat(card.atk)} &nbsp; <DefIcon /> {stat(card.def)}</dd>
