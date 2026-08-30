@@ -131,7 +131,6 @@ button, input, select { font: inherit; color: inherit; }
 .chip-ban-Forbidden                       { --chip: var(--forbidden); }
 .chip-ban-Limited                         { --chip: var(--limited); }
 .chip-ban-Semi-Limited                    { --chip: var(--semi); }
-.chip-ban-Unlimited                       { --chip: var(--muted); }
 
 [class*="chip-"]:not([aria-pressed="true"]) { color: var(--chip); border-color: color-mix(in srgb, var(--chip) 35%, var(--line)); }
 [class*="chip-"]:not([aria-pressed="true"]):hover { border-color: var(--chip); }

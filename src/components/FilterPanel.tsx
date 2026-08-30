@@ -18,7 +18,9 @@ interface Props {
 
 const ATTRIBUTES = ['LIGHT', 'DARK', 'EARTH', 'WATER', 'FIRE', 'WIND'];
 const CARD_TYPES = ['Monster', 'Spell', 'Trap'];
-const BAN_STATUSES = ['Forbidden', 'Limited', 'Semi-Limited', 'Unlimited'];
+// Unlimited is the default state for 2368 of 2451 cards, so offering it as a
+// filter narrows almost nothing; only the restricted statuses are useful.
+const BAN_STATUSES = ['Forbidden', 'Limited', 'Semi-Limited'];
 
 /**
  * Multi-select chip row: clicking toggles membership. `icon` and `className`
