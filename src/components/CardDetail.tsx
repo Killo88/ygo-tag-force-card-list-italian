@@ -1,7 +1,7 @@
 import type { Card } from '../types';
 import { frameOf, FRAME_LABEL } from '../cardFrame';
 import { RARITY_CLASS } from '../rarity';
-import { AttributeIcon, TypeIcon, LevelIcon, AtkIcon, DefIcon } from './Icons';
+import { AttributeIcon, TypeIcon, LevelIcon, AtkIcon, DefIcon, BanIcon } from './Icons';
 
 const WIKI = 'https://yugipedia.com/wiki/';
 // BASE_URL keeps these correct under the /<repo>/ path GitHub Pages serves from.
@@ -55,11 +55,15 @@ export default function CardDetail({ card, onClose, onSelectPack }: {
           </>
         )}
         <dt>Ban status</dt>
-        <dd className={`ban ban-${card.banStatus}`}>{card.banStatus}</dd>
+        <dd className={`ban ban-${card.banStatus}`}>
+          <BanIcon status={card.banStatus} />{card.banStatus}
+        </dd>
         {card.banStatusGameOriginal !== card.banStatus && (
           <>
             <dt title="The alternate in-game Forbidden/Limited list">Alt list</dt>
-            <dd className={`ban ban-${card.banStatusGameOriginal}`}>{card.banStatusGameOriginal}</dd>
+            <dd className={`ban ban-${card.banStatusGameOriginal}`}>
+            <BanIcon status={card.banStatusGameOriginal} />{card.banStatusGameOriginal}
+          </dd>
           </>
         )}
         {card.password && (<><dt>Password</dt><dd>{card.password}</dd></>)}

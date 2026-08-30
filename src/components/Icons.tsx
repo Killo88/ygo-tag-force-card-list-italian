@@ -43,3 +43,29 @@ export function DefIcon({ size = 14 }: { size?: number }) {
     </svg>
   );
 }
+
+/**
+ * Ban status as the number of copies allowed: a slashed circle for Forbidden,
+ * then 1 and 2 for Limited and Semi-Limited. Unlimited draws nothing, since an
+ * icon on every unrestricted card would be noise.
+ *
+ * Drawn rather than downloaded: YGOPRODeck renders these client-side and hosts
+ * no banlist image (every candidate path 404s), and Yugipedia publishes none
+ * either. Uses currentColor, so it inherits the .ban-* colour on the cell.
+ */
+export function BanIcon({ status, size = 14 }: { status: string; size?: number }) {
+  if (status === 'Unlimited') return null;
+  const digit = status === 'Limited' ? '1' : status === 'Semi-Limited' ? '2' : null;
+  return (
+    <svg className="icon" width={size} height={size} viewBox="0 0 24 24" role="img" aria-label={status}>
+      <title>{status}</title>
+      <circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" strokeWidth="2.5" />
+      {digit ? (
+        <text x="12" y="12" fill="currentColor" fontSize="15" fontWeight="700"
+          textAnchor="middle" dominantBaseline="central">{digit}</text>
+      ) : (
+        <line x1="5.8" y1="18.2" x2="18.2" y2="5.8" stroke="currentColor" strokeWidth="2.5" />
+      )}
+    </svg>
+  );
+}

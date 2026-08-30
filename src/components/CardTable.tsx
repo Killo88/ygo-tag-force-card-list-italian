@@ -4,7 +4,7 @@ import { useVirtualizer } from '@tanstack/react-virtual';
 import type { Card } from '../types';
 import { frameOf } from '../cardFrame';
 import { RARITY_CLASS, rarityIn } from '../rarity';
-import { AttributeIcon, TypeIcon, LevelIcon, AtkIcon, DefIcon } from './Icons';
+import { AttributeIcon, TypeIcon, LevelIcon, AtkIcon, DefIcon, BanIcon } from './Icons';
 
 export type SortKey = 'id' | 'name' | 'cardType' | 'attribute' | 'race' | 'level' | 'atk' | 'def' | 'banStatus' | 'rarity';
 
@@ -22,12 +22,12 @@ const COLUMNS: Column[] = [
   { key: 'id', label: '#', width: '64px', numeric: true },
   { key: 'name', label: 'Name', width: 'auto' },
   { key: 'cardType', label: 'Type', width: '150px' },
-  { key: 'attribute', label: 'Attr', width: '72px' },
+  { key: 'attribute', label: 'Attr', width: '96px' },
   { key: 'race', label: 'Monster type', width: '120px' },
   { key: 'level', label: 'Lv', width: '58px', numeric: true, icon: () => <LevelIcon /> },
   { key: 'atk', label: 'ATK', width: '74px', numeric: true, icon: () => <AtkIcon /> },
   { key: 'def', label: 'DEF', width: '74px', numeric: true, icon: () => <DefIcon /> },
-  { key: 'banStatus', label: 'Ban', width: '96px' },
+  { key: 'banStatus', label: 'Ban', width: '118px' },
 ];
 
 const ROW_HEIGHT = 30;
@@ -86,12 +86,15 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
                 <td className="num">{c.id}</td>
                 <td title={c.name}>{c.name}</td>
                 <td className={`frame-${frameOf(c)}`} title={subtype(c)}>{subtype(c)}</td>
-                <td><AttributeIcon attribute={c.attribute} /></td>
+                <td title={c.attribute ?? ''}>
+                  <AttributeIcon attribute={c.attribute} />{c.attribute ?? ''}
+                </td>
                 <td title={c.race ?? ''}><TypeIcon race={c.race} />{c.race ?? ''}</td>
                 <td className="num">{c.level ?? ''}</td>
                 <td className="num">{stat(c.atk)}</td>
                 <td className="num">{stat(c.def)}</td>
                 <td className={`ban ban-${c.banStatus}`}>
+                  <BanIcon status={c.banStatus} />
                   {c.banStatus === 'Unlimited' ? '—' : c.banStatus}
                 </td>
                 {pack && (() => {
