@@ -190,7 +190,42 @@ select.control {
 .count b { color: var(--text); }
 
 .scroll { flex: 1; overflow: auto; }
-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+/* Fixed columns total 884px. Rather than let Name absorb every pixel lost to
+   the detail panel - it drops to 56px on a 1280px screen with the panel open -
+   the table holds a floor and scrolls sideways instead. */
+table {
+  width: 100%; min-width: 1084px;
+  border-collapse: collapse; table-layout: fixed;
+}
+
+/* # and Name pin to the left, so the card you are reading stays put whenever
+   the table scrolls sideways - on a phone, or on desktop with the panel open.
+   A sticky cell paints its own background, and the row tint is semi-transparent,
+   so each pinned cell composites that tint over the solid page colour. */
+thead th:nth-child(1), thead th:nth-child(2),
+tbody td:nth-child(1), tbody td:nth-child(2) { position: sticky; }
+thead th:nth-child(1), tbody td:nth-child(1) { left: 0; }
+thead th:nth-child(2), tbody td:nth-child(2) { left: 64px; }
+
+thead th:nth-child(1), thead th:nth-child(2) { z-index: 3; background: var(--panel); }
+tbody td:nth-child(1), tbody td:nth-child(2) {
+  z-index: 2;
+  background-color: var(--bg);
+  background-image: linear-gradient(rgba(var(--row-rgb), .07), rgba(var(--row-rgb), .07));
+}
+/* The row's accent bar is an inset shadow on <tr>, which an opaque sticky cell
+   would paint over, so the first cell carries it instead. */
+tbody td:nth-child(1) { box-shadow: inset 3px 0 0 rgb(var(--row-rgb)); }
+tbody tr:hover td:nth-child(1), tbody tr:hover td:nth-child(2) {
+  background-image: linear-gradient(rgba(var(--row-rgb), .15), rgba(var(--row-rgb), .15));
+}
+tbody tr[aria-selected="true"] td:nth-child(1),
+tbody tr[aria-selected="true"] td:nth-child(2) {
+  background-image: linear-gradient(rgba(var(--row-rgb), .22), rgba(var(--row-rgb), .22));
+}
+thead th:nth-child(2), tbody td:nth-child(2) {
+  box-shadow: 7px 0 9px -7px rgba(0, 0, 0, .75);
+}
 thead th {
   position: sticky; top: 0; z-index: 1; text-align: left;
   background: var(--panel); border-bottom: 1px solid var(--line);
@@ -454,46 +489,9 @@ th .icon { margin-right: 5px; opacity: .8; }
   /* Covers the strip left above the overlay, so tapping there dismisses it. */
   .scrim { position: fixed; inset: 0; z-index: 30; background: rgba(0, 0, 0, .45); }
 
-  /* All columns stay; the table scrolls sideways instead of shedding them. */
-  .scroll { overflow: auto; -webkit-overflow-scrolling: touch; }
-  table { min-width: 1084px; }
-
-  /* # and Name pin to the left so you keep your place while scrolling
-     sideways through the other eight columns. A sticky cell has to paint its
-     own background, and the row tint is semi-transparent, so each pinned cell
-     composites that tint over the solid page colour to match its row. */
-  thead th:nth-child(1), thead th:nth-child(2),
-  tbody td:nth-child(1), tbody td:nth-child(2) { position: sticky; }
-  thead th:nth-child(1), tbody td:nth-child(1) { left: 0; }
-  thead th:nth-child(2), tbody td:nth-child(2) { left: 64px; }
-
-  thead th:nth-child(1), thead th:nth-child(2) { z-index: 3; background: var(--panel); }
-  tbody td:nth-child(1), tbody td:nth-child(2) {
-    z-index: 2;
-    background-color: var(--bg);
-    background-image: linear-gradient(rgba(var(--row-rgb), .07), rgba(var(--row-rgb), .07));
-  }
-  tbody tr:hover td:nth-child(1), tbody tr:hover td:nth-child(2) {
-    background-image: linear-gradient(rgba(var(--row-rgb), .15), rgba(var(--row-rgb), .15));
-  }
-  tbody tr[aria-selected="true"] td:nth-child(1),
-  tbody tr[aria-selected="true"] td:nth-child(2) {
-    background-image: linear-gradient(rgba(var(--row-rgb), .22), rgba(var(--row-rgb), .22));
-  }
-
-  /* Edge shadow so the pinned pair reads as floating over what scrolls under it. */
-  thead th:nth-child(2), tbody td:nth-child(2) {
-    box-shadow: 7px 0 9px -7px rgba(0, 0, 0, .75);
-  }
-
-  /* Touch targets: chips and controls need more than the desktop 3px. */
-  .chip { padding: 6px 12px; }
-  .filterhead .clear { padding: 7px 12px; }
-  .filterhead .done { color: var(--accent); border-color: var(--accent); }
-  .search, select.control, .range input { padding: 10px; }
-
-  tbody tr { height: 38px; }
-  td, thead th { padding: 8px 9px; }
+  /* All columns stay; the table scrolls sideways instead of shedding them.
+     The min-width, sticky columns and edge shadow are global rules now. */
+  .scroll { -webkit-overflow-scrolling: touch; }
 
   .packgrid { grid-template-columns: 1fr; }
   .packbanner { padding: 10px 12px; gap: 10px; }
