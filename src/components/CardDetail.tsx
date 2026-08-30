@@ -35,11 +35,6 @@ export default function CardDetail({ card, onClose, onSelectPack }: {
       <div className="id">
         <span className="num">#{card.id}</span>
         {card.gameOriginal && <span className="tag tag-accent">Game Original</span>}
-        {!card.hasGamePage && (
-          <span className="tag" title="Stats came from the card's general Yugipedia page, not a Tag Force 1 page">
-            generic wiki data
-          </span>
-        )}
       </div>
 
       <dl>
