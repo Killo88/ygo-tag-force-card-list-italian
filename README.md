@@ -31,7 +31,6 @@ figures: 2,473 cards − 22 Monster Tokens = 2,451, of which 20 are anime-only "
 | Packs, contents, rarity, unlocks | The 48 individual Booster Pack pages |
 | Non-pack sources | Initial Deck, tutorial rewards, Card Converter, Plain Sandwich, story completion, Konami downloads |
 | Ban lists | `Default Settings Lists` (default) and `Game Original Lists (Tag Force 1)` (alternate) |
-| Archetypes | YGOPRODeck bulk API |
 | Card and pack art | Yugipedia in-game screenshots, cropped and re-hosted locally |
 
 Card text is taken from the **in-game 2006 wording** wherever a Tag Force 1 page exists, rather
@@ -86,6 +85,21 @@ normalised card name and **fails the build** on any integrity problem:
 
 `data/overrides.json` holds the small set of hand-maintained corrections — card names that
 collide with Booster Pack names, and legacy 2006 spellings — each with a comment explaining why.
+
+### Why there is no archetype field
+
+An earlier version carried an `archetype` per card, sourced from YGOPRODeck. Sampling 123 cards
+against Yugipedia's own `Archseries` property showed it was **wrong or incomplete on ~25% of
+cards** — and misleading rather than merely sparse: *Toon Alligator* came back as `Alligator`
+rather than `Toon`, and *Guardian Angel Joan* as `Fairy`, which is a Type, not an archetype.
+
+Yugipedia's property is no cleaner for this purpose: it mixes real archetypes (`Toon`, `Darklord`)
+with wiki taxonomy that means nothing for deckbuilding (`Recolored counterpart`, `Type Booster`).
+
+The root cause is that archetypes barely existed as a mechanic in 2006; this is a modern
+classification retrofitted onto an old card pool. A filter that silently drops a quarter of its
+matches is worse than no filter, so the field was removed — which also removed the project's only
+third-party data dependency. The game's own `genres` tagging is the native equivalent.
 
 ### Compilation packs
 

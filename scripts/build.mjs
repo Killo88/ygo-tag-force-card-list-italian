@@ -10,11 +10,9 @@ const { tagForce, generic } = read('data/raw/card-pages.json');
 const packs = read('data/raw/packs.json');
 const bonus = read('data/raw/bonus.json');
 const banlists = read('data/raw/banlists.json');
-const ygopro = read('data/raw/ygoprodeck.json');
 const overrides = existsSync('data/overrides.json') ? read('data/overrides.json') : {};
 const pageOverrides = overrides.pageOverrides ?? {};
 const nameAliases = overrides.nameAliases ?? {};
-const ygoAliases = overrides.ygoprodeckAliases ?? {};
 
 /** Canonical comparison key for a card name, after applying known alias fixes. */
 const key = (name) => normName(nameAliases[name] ?? name);
@@ -57,10 +55,6 @@ function parseCard(wikitext) {
 }
 
 // ------------------------------------------------------------------- lookups
-const ygoByName = new Map();
-for (const c of ygopro) if (!ygoByName.has(normName(c.name))) ygoByName.set(normName(c.name), c);
-const lookupYgo = (name) => ygoByName.get(normName(ygoAliases[name] ?? name)) ?? null;
-
 const sourcesByCard = new Map();
 const addSource = (name, source) => {
   const k = key(name);
@@ -96,7 +90,6 @@ for (const entry of gallery) {
   const parsed = parseCard(wikitext);
   if (!parsed) { problems.push(`no card template on page for ${entry.name}`); continue; }
 
-  const ygo = lookupYgo(entry.name);
   const ban = banByName.get(key(entry.name)) ?? {};
 
   seen.set(entry.name, {
@@ -108,7 +101,6 @@ for (const entry of gallery) {
     ...parsed,
     isToken: / Token$/.test(entry.name),
     gameOriginal: parsed.genres.includes('Game Original'),
-    archetype: ygo?.archetype ?? null,
     sources: sourcesByCard.get(key(entry.name)) ?? [],
     banStatus: ban.default ?? 'Unlimited',
     banStatusGameOriginal: ban.gameOriginal ?? 'Unlimited',

@@ -43,7 +43,6 @@ export default function CardDetail({ card, onClose }: { card: Card; onClose: () 
             <dt>ATK / DEF</dt><dd>{stat(card.atk)} / {stat(card.def)}</dd>
           </>
         )}
-        {card.archetype && (<><dt>Archetype</dt><dd>{card.archetype}</dd></>)}
         <dt>Ban status</dt>
         <dd className={`ban ban-${card.banStatus}`}>{card.banStatus}</dd>
         {card.banStatusGameOriginal !== card.banStatus && (

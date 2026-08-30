@@ -2,7 +2,6 @@ import type { Filters } from '../filters';
 
 interface Facets {
   races: string[];
-  archetypes: string[];
   packs: string[];
   monsterTypes: string[];
   spellTrapTypes: string[];
@@ -42,9 +41,9 @@ function Range({ label, min, max, onMin, onMax }: {
     <>
       <h2>{label}</h2>
       <div className="range">
-        <input type="number" placeholder="MIN" value={min} onChange={(e) => onMin(e.target.value)} />
+        <input type="number" placeholder="min" value={min} onChange={(e) => onMin(e.target.value)} />
         <span>–</span>
-        <input type="number" placeholder="MAX" value={max} onChange={(e) => onMax(e.target.value)} />
+        <input type="number" placeholder="max" value={max} onChange={(e) => onMax(e.target.value)} />
       </div>
     </>
   );
@@ -68,7 +67,7 @@ export default function FilterPanel({ filters, facets, activeCount, onChange, on
       </div>
 
       <h2>Search</h2>
-      <input className="search" placeholder="Name or card text…" value={filters.q}
+      <input className="search" placeholder="name or card text…" value={filters.q}
         onChange={(e) => onChange({ q: e.target.value })} />
 
       <h2>Card type</h2>
@@ -90,12 +89,6 @@ export default function FilterPanel({ filters, facets, activeCount, onChange, on
       <select className="control" value={filters.race} onChange={(e) => onChange({ race: e.target.value })}>
         <option value="">Any</option>
         {facets.races.map((r) => <option key={r} value={r}>{r}</option>)}
-      </select>
-
-      <h2>Archetype</h2>
-      <select className="control" value={filters.archetype} onChange={(e) => onChange({ archetype: e.target.value })}>
-        <option value="">Any</option>
-        {facets.archetypes.map((a) => <option key={a} value={a}>{a}</option>)}
       </select>
 
       <h2>Packs</h2>
@@ -121,7 +114,7 @@ export default function FilterPanel({ filters, facets, activeCount, onChange, on
       <h2>Other</h2>
       <div className="chips">
         <button className="chip" aria-pressed={filters.gameOriginal}
-          onClick={() => onChange({ gameOriginal: !filters.gameOriginal })}>Game Original only</button>
+          onClick={() => onChange({ gameOriginal: !filters.gameOriginal })}>Game Original Cards</button>
       </div>
     </aside>
   );

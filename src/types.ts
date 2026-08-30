@@ -31,7 +31,6 @@ export interface Card {
   spellTrapType?: string;
   isToken: boolean;
   gameOriginal: boolean;
-  archetype: string | null;
   sources: CardSource[];
   banStatus: BanStatus;
   banStatusGameOriginal: BanStatus;
