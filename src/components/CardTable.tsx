@@ -18,12 +18,6 @@ interface Column {
 
 const RARITY_COLUMN: Column = { key: 'rarity', label: 'Rarity', width: '104px' };
 
-// On a phone the full 884px of fixed columns cannot fit, so drop to the few
-// that matter for scanning and let Name take the rest.
-const COMPACT_KEYS: SortKey[] = ['name', 'level', 'atk', 'banStatus'];
-const COMPACT_WIDTH: Partial<Record<SortKey, string>> = {
-  level: '44px', atk: '62px', banStatus: '46px',
-};
 
 const COLUMNS: Column[] = [
   { key: 'id', label: '#', width: '64px', numeric: true },
@@ -43,7 +37,7 @@ const stat = (v: number | null | undefined) => (v == null ? '' : v < 0 ? '?' : S
 const subtype = (c: Card) =>
   c.cardType === 'Monster' ? (c.monsterTypes ?? []).join(' / ') : `${c.spellTrapType} ${c.cardType}`;
 
-export default function CardTable({ cards, sort, desc, onSort, selected, onSelect, pack, compact }: {
+export default function CardTable({ cards, sort, desc, onSort, selected, onSelect, pack }: {
   cards: Card[];
   sort: SortKey;
   desc: boolean;
@@ -52,17 +46,9 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
   onSelect: (c: Card) => void;
   /** When filtered to a single pack, show that pack's rarity as a column. */
   pack: string | null;
-  /** Narrow viewport: fewer columns, and Ban shown as its icon alone. */
-  compact: boolean;
 }) {
   const scrollRef = useRef<HTMLDivElement>(null);
-  const full = pack ? [...COLUMNS, RARITY_COLUMN] : COLUMNS;
-  const columns = compact
-    ? COMPACT_KEYS.map((k) => {
-        const c = full.find((x) => x.key === k)!;
-        return { ...c, width: COMPACT_WIDTH[k] ?? c.width };
-      })
-    : full;
+  const columns = pack ? [...COLUMNS, RARITY_COLUMN] : COLUMNS;
 
   // 2451 rows is well past what the DOM handles comfortably, so only the
   // visible window is rendered; padding rows preserve the scrollbar geometry.
@@ -119,7 +105,7 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
                     case 'banStatus': return (
                       <td key="ban" className={`ban ban-${c.banStatus}`} title={c.banStatus}>
                         <BanIcon status={c.banStatus} />
-                        {compact ? '' : c.banStatus === 'Unlimited' ? '—' : c.banStatus}
+                        {c.banStatus === 'Unlimited' ? '—' : c.banStatus}
                       </td>);
                     case 'rarity': {
                       const r = rarityIn(c, pack);

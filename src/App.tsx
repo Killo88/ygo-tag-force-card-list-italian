@@ -104,9 +104,6 @@ export default function App() {
       <div className="body">
         {tab === 'cards' && (
           <>
-            {narrow && drawerOpen && (
-              <div className="scrim" onClick={() => setDrawerOpen(false)} aria-hidden="true" />
-            )}
             <div className={`filterhost${narrow ? ' is-drawer' : ''}${drawerOpen ? ' open' : ''}`}>
               <FilterPanel filters={filters} facets={facets} activeCount={activeCount}
                 onChange={update} onReset={() => setFilters(EMPTY_FILTERS)}
@@ -130,8 +127,7 @@ export default function App() {
                 <b>{visible.length.toLocaleString()}</b> of {CARDS.length.toLocaleString()} cards
               </div>
               <CardTable cards={visible} sort={sort} desc={desc} onSort={handleSort}
-                selected={selected} onSelect={setSelected} pack={filters.pack || null}
-                compact={narrow} />
+                selected={selected} onSelect={setSelected} pack={filters.pack || null} />
             </>
           ) : (
             <PackView packs={PACKS} onSelect={(name) => {
@@ -141,9 +137,6 @@ export default function App() {
           )}
         </main>
 
-        {tab === 'cards' && selected && narrow && (
-          <div className="scrim" onClick={() => setSelected(null)} aria-hidden="true" />
-        )}
         {tab === 'cards' && selected && (
           <CardDetail
             card={selected}
