@@ -1,0 +1,906 @@
+[
+  {
+    "num": 1,
+    "name": "Jaden Yuki",
+    "cards": [
+      {
+        "name": "Miracle Fusion",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 2,
+    "name": "Syrus Truesdale",
+    "cards": [
+      {
+        "name": "Steam Gyroid",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 3,
+    "name": "Chumley Huffington",
+    "cards": [
+      {
+        "name": "Dizzy Tiger",
+        "qty": 3,
+        "condition": null
+      },
+      {
+        "name": "Hot Sauce Bottle",
+        "qty": 3,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 4,
+    "name": "Alexis Rhodes",
+    "cards": [
+      {
+        "name": "Cyber Blader",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 5,
+    "name": "Chazz Princeton",
+    "cards": [
+      {
+        "name": "Ojamagic",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 6,
+    "name": "Bastion Misawa",
+    "cards": [
+      {
+        "name": "Swordsman of Doom Lithmus",
+        "qty": 3,
+        "condition": null
+      },
+      {
+        "name": "Ritual of Lithmus",
+        "qty": 3,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 7,
+    "name": "Zane Truesdale",
+    "cards": [
+      {
+        "name": "Power Bond",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 8,
+    "name": "Vellian Crowler",
+    "cards": [
+      {
+        "name": "Ancient Gear Castle",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 9,
+    "name": "Lyman Banner",
+    "cards": []
+  },
+  {
+    "num": 10,
+    "name": "Atticus Rhodes",
+    "cards": [
+      {
+        "name": "Red-Eyes Darkness Dragon",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 11,
+    "name": "Camula",
+    "cards": [
+      {
+        "name": "Vampire Genesis",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 12,
+    "name": "Tania",
+    "cards": [
+      {
+        "name": "Amazoness Arena",
+        "qty": 3,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 13,
+    "name": "Don Zaloog",
+    "cards": [
+      {
+        "name": "Dark Scorpion - Tragedy of Love",
+        "qty": 3,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 14,
+    "name": "Abidos the Third",
+    "cards": []
+  },
+  {
+    "num": 15,
+    "name": "Titan",
+    "cards": [
+      {
+        "name": "Archfiend Matador",
+        "qty": 3,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 16,
+    "name": "Amnael",
+    "cards": []
+  },
+  {
+    "num": 17,
+    "name": "Kagemaru",
+    "cards": [
+      {
+        "name": "Phantasmal Martyrs",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 18,
+    "name": "Damon",
+    "cards": [
+      {
+        "name": "Doron",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 19,
+    "name": "Jasmine",
+    "cards": [
+      {
+        "name": "Harpies' Feather Duster",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 20,
+    "name": "Mindy",
+    "cards": [
+      {
+        "name": "Getsu Fuhma",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 21,
+    "name": "Blair",
+    "cards": [
+      {
+        "name": "Maiden in Love",
+        "qty": 3,
+        "condition": "girl form"
+      },
+      {
+        "name": "Muka Muka",
+        "qty": 1,
+        "condition": "boy form"
+      }
+    ]
+  },
+  {
+    "num": 22,
+    "name": "Paradox Brothers - Para",
+    "cards": [
+      {
+        "name": "Gate Guardian",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 23,
+    "name": "Paradox Brothers - Dox",
+    "cards": [
+      {
+        "name": "Labyrinth Wall",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 24,
+    "name": "Dark Magician Girl",
+    "cards": []
+  },
+  {
+    "num": 25,
+    "name": "Jinzo",
+    "cards": []
+  },
+  {
+    "num": 26,
+    "name": "Sadie",
+    "cards": []
+  },
+  {
+    "num": 27,
+    "name": "Dorothy",
+    "cards": []
+  },
+  {
+    "num": 28,
+    "name": "Slade Princeton",
+    "cards": [
+      {
+        "name": "Divine Dragon Ragnarok",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 29,
+    "name": "Jagger Princeton",
+    "cards": [
+      {
+        "name": "Lord of D.",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 30,
+    "name": "Fonda Fontaine",
+    "cards": [
+      {
+        "name": "Rescue Cat",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 31,
+    "name": "The Gambler",
+    "cards": []
+  },
+  {
+    "num": 32,
+    "name": "Yasmin",
+    "cards": []
+  },
+  {
+    "num": 33,
+    "name": "Nightshroud",
+    "cards": []
+  },
+  {
+    "num": 34,
+    "name": "Mimicry",
+    "cards": []
+  },
+  {
+    "num": 35,
+    "name": "Wade",
+    "cards": []
+  },
+  {
+    "num": 36,
+    "name": "Georg",
+    "cards": [
+      {
+        "name": "Fire Darts",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 37,
+    "name": "Hose",
+    "cards": []
+  },
+  {
+    "num": 38,
+    "name": "Dean",
+    "cards": []
+  },
+  {
+    "num": 39,
+    "name": "Lioside",
+    "cards": []
+  },
+  {
+    "num": 40,
+    "name": "Gillian",
+    "cards": [
+      {
+        "name": "Skull Servant",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 41,
+    "name": "KENYoU",
+    "cards": [
+      {
+        "name": "Mushroom Man",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 42,
+    "name": "Moses",
+    "cards": [
+      {
+        "name": "Space Mambo",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 43,
+    "name": "Terence",
+    "cards": [
+      {
+        "name": "Neo the Magic Swordsman",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 44,
+    "name": "Ivan",
+    "cards": [
+      {
+        "name": "Giganto",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 45,
+    "name": "Giry",
+    "cards": [
+      {
+        "name": "Giant Mech-Soldier",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 46,
+    "name": "Michael",
+    "cards": [
+      {
+        "name": "Neckhunter",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 47,
+    "name": "Taku",
+    "cards": [
+      {
+        "name": "Rock Spirit",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 48,
+    "name": "Bawnji",
+    "cards": []
+  },
+  {
+    "num": 49,
+    "name": "Walter",
+    "cards": []
+  },
+  {
+    "num": 50,
+    "name": "Hayden",
+    "cards": [
+      {
+        "name": "Emergency Provisions",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 51,
+    "name": "Rei",
+    "cards": [
+      {
+        "name": "Battle Warrior",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 52,
+    "name": "Zanny",
+    "cards": []
+  },
+  {
+    "num": 53,
+    "name": "Nathan",
+    "cards": [
+      {
+        "name": "Yashinoki",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 54,
+    "name": "Alvaro",
+    "cards": [
+      {
+        "name": "Royal Guard",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 55,
+    "name": "Rio",
+    "cards": [
+      {
+        "name": "Harpie's Brother",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 56,
+    "name": "Tryston",
+    "cards": []
+  },
+  {
+    "num": 57,
+    "name": "Loggy",
+    "cards": []
+  },
+  {
+    "num": 58,
+    "name": "Kura",
+    "cards": []
+  },
+  {
+    "num": 59,
+    "name": "Aite",
+    "cards": []
+  },
+  {
+    "num": 60,
+    "name": "Sigthor",
+    "cards": [
+      {
+        "name": "The Graveyard in the Fourth Dimension",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 61,
+    "name": "Joshua",
+    "cards": [
+      {
+        "name": "Mataza the Zapper",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 62,
+    "name": "Hiro",
+    "cards": [],
+    "unknown": true
+  },
+  {
+    "num": 63,
+    "name": "Laurence",
+    "cards": [],
+    "unknown": true
+  },
+  {
+    "num": 64,
+    "name": "Khadim",
+    "cards": []
+  },
+  {
+    "num": 65,
+    "name": "Shannon",
+    "cards": [
+      {
+        "name": "The Emperor's Holiday",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 66,
+    "name": "Yan",
+    "cards": [
+      {
+        "name": "Magical Explosion",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 67,
+    "name": "Faty",
+    "cards": [
+      {
+        "name": "Viser Des",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 68,
+    "name": "Craig",
+    "cards": [
+      {
+        "name": "Cosmo Queen",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 69,
+    "name": "Pipin",
+    "cards": [
+      {
+        "name": "Shadow Ghoul",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 70,
+    "name": "Deron",
+    "cards": []
+  },
+  {
+    "num": 71,
+    "name": "Enzo",
+    "cards": [
+      {
+        "name": "Big Core",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 72,
+    "name": "Swin",
+    "cards": []
+  },
+  {
+    "num": 73,
+    "name": "Deloge",
+    "cards": []
+  },
+  {
+    "num": 74,
+    "name": "Vyga",
+    "cards": []
+  },
+  {
+    "num": 75,
+    "name": "Colin",
+    "cards": []
+  },
+  {
+    "num": 76,
+    "name": "Rune",
+    "cards": []
+  },
+  {
+    "num": 77,
+    "name": "Marcel",
+    "cards": []
+  },
+  {
+    "num": 78,
+    "name": "Ray",
+    "cards": []
+  },
+  {
+    "num": 79,
+    "name": "Bivin",
+    "cards": [
+      {
+        "name": "Freed the Matchless General",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 80,
+    "name": "Pablo",
+    "cards": [
+      {
+        "name": "Copycat",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 81,
+    "name": "Mathew",
+    "cards": []
+  },
+  {
+    "num": 82,
+    "name": "Corey",
+    "cards": []
+  },
+  {
+    "num": 83,
+    "name": "Simon",
+    "cards": [
+      {
+        "name": "Marie the Fallen One",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 84,
+    "name": "Nova",
+    "cards": []
+  },
+  {
+    "num": 85,
+    "name": "Rock",
+    "cards": [
+      {
+        "name": "Earth Chant",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 86,
+    "name": "Dante",
+    "cards": []
+  },
+  {
+    "num": 87,
+    "name": "Truly",
+    "cards": []
+  },
+  {
+    "num": 88,
+    "name": "Brown",
+    "cards": [
+      {
+        "name": "Two-Mouth Darkruler",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 89,
+    "name": "Seydina",
+    "cards": []
+  },
+  {
+    "num": 90,
+    "name": "Woody",
+    "cards": []
+  },
+  {
+    "num": 91,
+    "name": "Hide",
+    "cards": [
+      {
+        "name": "Raigeki",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 92,
+    "name": "Jaime",
+    "cards": []
+  },
+  {
+    "num": 93,
+    "name": "Syun",
+    "cards": [
+      {
+        "name": "Gogiga Gagagigo",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 94,
+    "name": "Anca",
+    "cards": [
+      {
+        "name": "Enchanted Javelin",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 95,
+    "name": "Rie",
+    "cards": []
+  },
+  {
+    "num": 96,
+    "name": "Maki",
+    "cards": [
+      {
+        "name": "Gift of the Martyr",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 97,
+    "name": "Celia",
+    "cards": []
+  },
+  {
+    "num": 98,
+    "name": "Disa",
+    "cards": []
+  },
+  {
+    "num": 99,
+    "name": "Masha",
+    "cards": [
+      {
+        "name": "Reinforcement of the Army",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 100,
+    "name": "Jewels",
+    "cards": []
+  },
+  {
+    "num": 101,
+    "name": "Andrea",
+    "cards": [
+      {
+        "name": "Gravedigger Ghoul",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 102,
+    "name": "Lily",
+    "cards": []
+  },
+  {
+    "num": 103,
+    "name": "Yumi",
+    "cards": [
+      {
+        "name": "Gravekeeper's Guard",
+        "qty": 1,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "num": 104,
+    "name": "Inoso",
+    "cards": []
+  },
+  {
+    "num": 105,
+    "name": "Emperor.Umiuma",
+    "cards": []
+  },
+  {
+    "num": 106,
+    "name": "Mokuma",
+    "cards": []
+  },
+  {
+    "num": 107,
+    "name": "Sanzyudai Yuki",
+    "cards": []
+  },
+  {
+    "num": 108,
+    "name": "Senjome",
+    "cards": []
+  },
+  {
+    "num": 109,
+    "name": "Sironos",
+    "cards": []
+  }
+]

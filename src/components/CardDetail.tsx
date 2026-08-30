@@ -8,7 +8,12 @@ const IMG = `${import.meta.env.BASE_URL}img/cards/`;
 /** ATK/DEF of "?" is stored as -1 by the build step. */
 const stat = (v: number | null | undefined) => (v == null ? '—' : v < 0 ? '?' : String(v));
 
-export default function CardDetail({ card, onClose }: { card: Card; onClose: () => void }) {
+export default function CardDetail({ card, onClose, onSelectPack }: {
+  card: Card;
+  onClose: () => void;
+  /** Filter the card list to a pack. Only pack sources are actionable. */
+  onSelectPack: (packName: string) => void;
+}) {
   const monsterLine = [card.race, ...(card.monsterTypes ?? [])].filter(Boolean).join(' / ');
 
   return (
@@ -56,12 +61,23 @@ export default function CardDetail({ card, onClose }: { card: Card; onClose: () 
       {card.text && <div className="cardtext">{card.text}</div>}
 
       <h4>How to obtain ({card.sources.length})</h4>
-      {card.sources.map((s, i) => (
-        <div className="source" key={i}>
-          <div className="nm">{s.name}{s.rarity ? ` · ${s.rarity}` : ''}</div>
-          {(s.unlock || s.detail) && <div className="meta">{s.unlock ?? s.detail}</div>}
-        </div>
-      ))}
+      {card.sources.map((s, i) => {
+        const body = (
+          <>
+            <div className="nm">{s.name}{s.rarity ? ` · ${s.rarity}` : ''}</div>
+            {(s.unlock || s.detail) && <div className="meta">{s.unlock ?? s.detail}</div>}
+          </>
+        );
+        return s.type === 'pack' ? (
+          <button className="source is-link" key={i} onClick={() => onSelectPack(s.name)}
+            title={`Show every card in ${s.name}`}>
+            {body}
+            <span className="go" aria-hidden="true">→</span>
+          </button>
+        ) : (
+          <div className="source" key={i}>{body}</div>
+        );
+      })}
 
       {card.genres.length > 0 && (
         <>

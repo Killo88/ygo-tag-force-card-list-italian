@@ -10,6 +10,7 @@ const { tagForce, generic } = read('data/raw/card-pages.json');
 const packs = read('data/raw/packs.json');
 const bonus = read('data/raw/bonus.json');
 const banlists = read('data/raw/banlists.json');
+const rewards = existsSync('data/raw/rewards.json') ? read('data/raw/rewards.json') : [];
 const overrides = existsSync('data/overrides.json') ? read('data/overrides.json') : {};
 const pageOverrides = overrides.pageOverrides ?? {};
 const nameAliases = overrides.nameAliases ?? {};
@@ -66,6 +67,19 @@ for (const pack of packs) {
 }
 for (const src of bonus) {
   for (const c of src.cards) addSource(c.name, { type: 'bonus', name: src.label, detail: c.note ?? src.detail });
+}
+// Character rewards: given at maximum trust, or after ten wins against them.
+for (const r of rewards) {
+  const who = r.num ? `#${r.num} ${r.name}` : r.name;
+  for (const c of r.cards) {
+    addSource(c.name, {
+      type: 'bonus',
+      name: `Reward from ${r.name}`,
+      detail: [`Awarded by ${who} at best relation, or after ten wins`,
+               c.condition ? `player is ${c.condition.replace(/ form$/, '')}` : null,
+               c.qty > 1 ? `${c.qty} copies` : null].filter(Boolean).join(' · '),
+    });
+  }
 }
 
 const banByName = new Map();
@@ -126,6 +140,11 @@ for (const c of playable) {
 }
 
 const known = new Set(all.map((c) => key(c.name)));
+for (const r of rewards) {
+  for (const c of r.cards) {
+    if (!known.has(key(c.name))) problems.push(`character reward for "${r.name}" names unknown card "${c.name}"`);
+  }
+}
 for (const pack of packs) {
   for (const c of pack.cards) {
     if (!known.has(key(c.name))) problems.push(`pack "${pack.name}" lists unknown card "${c.name}"`);
@@ -154,6 +173,8 @@ console.log(`  ${playable.filter((c) => c.hasGamePage).length} from Tag Force 1 
 console.log(`  ${playable.filter((c) => c.gameOriginal).length} Game Original`);
 console.log(`  ${playable.filter((c) => c.banStatus !== 'Unlimited').length} on the default ban list`);
 console.log(`  ${playable.length - unobtainable.length} with a known source, ${unobtainable.length} without`);
+const rewarded = playable.filter((c) => c.sources.some((s) => s.name.startsWith('Reward from')));
+console.log(`  ${rewarded.length} obtainable as a character reward (${rewards.filter((r) => r.cards.length).length} characters give cards)`);
 
 if (unobtainable.length) {
   console.log(`\n  cards with no known source (${unobtainable.length}):`);

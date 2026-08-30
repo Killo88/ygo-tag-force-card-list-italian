@@ -207,9 +207,18 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   color: var(--muted); margin: 0 0 7px; font-weight: 600;
 }
 .source {
+  display: block; width: 100%; text-align: left;
   border: 1px solid var(--line); background: var(--panel-2);
   border-radius: var(--radius); padding: 8px 10px; margin-bottom: 6px;
 }
+/* Pack sources filter the list to that pack; other sources are not actionable. */
+button.source.is-link { cursor: pointer; position: relative; padding-right: 26px; }
+button.source.is-link:hover { border-color: var(--accent); background: #1d2735; }
+button.source.is-link .go {
+  position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+  color: var(--muted);
+}
+button.source.is-link:hover .go { color: var(--accent); }
 .source .nm { font-weight: 600; }
 .source .meta { color: var(--muted); font-size: 12px; margin-top: 2px; }
 .links { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }

@@ -30,6 +30,7 @@ figures: 2,473 cards − 22 Monster Tokens = 2,451, of which 20 are anime-only "
 | Card stats and in-game text | `<Name> (Tag Force 1)` pages (988), falling back to the generic card page (1,463) |
 | Packs, contents, rarity, unlocks | The 48 individual Booster Pack pages |
 | Non-pack sources | Initial Deck, tutorial rewards, Card Converter, Plain Sandwich, story completion, Konami downloads |
+| Character rewards | MagicMaster87's Deck Recipe Guide (`data/manual/deck-recipe.txt`) |
 | Ban lists | `Default Settings Lists` (default) and `Game Original Lists (Tag Force 1)` (alternate) |
 | Card and pack art | Yugipedia in-game screenshots, cropped and re-hosted locally |
 
@@ -91,6 +92,17 @@ normalised card name and **fails the build** on any integrity problem:
 
 `data/overrides.json` holds the small set of hand-maintained corrections — card names that
 collide with Booster Pack names, and legacy 2006 spellings — each with a comment explaining why.
+
+### Character rewards
+
+Yugipedia records *that* characters award cards at best relation or after ten wins, but its
+"Victory bonus" page is a red link — the per-character mapping isn't there. `scripts/parse-rewards.mjs`
+reads it instead from MagicMaster87's Deck Recipe Guide, kept at `data/manual/deck-recipe.txt`.
+
+109 characters, 57 of whom award a card, 60 card entries — every one validated against the card
+list, and the build fails if any name doesn't resolve. Two quirks are handled explicitly: Blair's
+reward depends on player gender (`Maiden in Love` / `Muka Muka`), and the guide marks two
+characters' rewards as "Unknown", which is a gap in the source rather than a card.
 
 ### Why there is no archetype field
 

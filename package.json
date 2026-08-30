@@ -12,7 +12,8 @@
     "data:packs": "node scripts/fetch-packs.mjs",
     "data:bonus": "node scripts/fetch-bonus.mjs",
     "data:banlist": "node scripts/fetch-banlist.mjs",
-    "data:fetch": "npm run data:gallery && npm run data:cards && npm run data:packs && npm run data:bonus && npm run data:banlist",
+    "data:fetch": "npm run data:gallery && npm run data:cards && npm run data:packs && npm run data:bonus && npm run data:banlist && npm run data:rewards",
+    "data:rewards": "node scripts/parse-rewards.mjs",
     "data:build": "node scripts/build.mjs",
     "data:images": "node scripts/fetch-images.mjs",
     "data:all": "npm run data:fetch && npm run data:build"

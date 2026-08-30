@@ -93,7 +93,11 @@ export default function App() {
         </main>
 
         {tab === 'cards' && selected && (
-          <CardDetail card={selected} onClose={() => setSelected(null)} />
+          <CardDetail
+            card={selected}
+            onClose={() => setSelected(null)}
+            onSelectPack={(name) => setFilters({ ...EMPTY_FILTERS, pack: name })}
+          />
         )}
       </div>
     </div>
