@@ -60,7 +60,7 @@ body {
 button, input, select { font: inherit; color: inherit; }
 
 /* ---------------------------------------------------------------- layout */
-.app { display: flex; flex-direction: column; height: 100vh; }
+.app { display: flex; flex-direction: column; height: 100vh; height: 100dvh; }
 
 .topbar {
   display: flex; align-items: center; gap: 10px;
@@ -393,3 +393,71 @@ th .icon { margin-right: 5px; opacity: .8; }
 
 /* Separates the ATK and DEF pair on one line. */
 .detail dd .sep { display: inline-block; width: 12px; }
+
+
+/* ====================================================================
+   Narrow screens (<= 900px)
+
+   The desktop layout needs about 1664px: a 260px filter rail, a 340px
+   detail panel and ~1064px of table. Below the breakpoint the two side
+   panels become overlays so the table gets the full width, and the
+   table itself drops to four columns.
+   ==================================================================== */
+@media (max-width: 900px) {
+  .topbar { gap: 8px; padding: 9px 12px; flex-wrap: nowrap; }
+  .topbar h1 { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .topbar .sub { display: none; }
+
+  .filterbtn { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .filterbtn .n {
+    padding: 0 6px; border-radius: 999px; font-size: 11px; font-weight: 700;
+    background: var(--accent); color: #08111f;
+  }
+
+  /* Filters slide in from the left, over the table. */
+  .filterhost.is-drawer {
+    position: fixed; z-index: 40; inset: 0 auto 0 0;
+    width: min(310px, 88vw);
+    transform: translateX(-100%);
+    transition: transform .18s ease-out;
+    box-shadow: 0 0 0 100vmax transparent;
+  }
+  .filterhost.is-drawer.open { transform: none; box-shadow: 2px 0 18px rgba(0, 0, 0, .5); }
+  .filterhost.is-drawer .filters { width: 100%; height: 100%; border-right: 1px solid var(--line); }
+
+  /* The card panel becomes a bottom sheet rather than a side rail. */
+  .detail {
+    position: fixed; z-index: 40; inset: auto 0 0 0;
+    width: auto; max-height: 82dvh;
+    border-left: none; border-top: 1px solid var(--line);
+    border-radius: 12px 12px 0 0;
+    box-shadow: 0 -8px 24px rgba(0, 0, 0, .5);
+    padding-bottom: max(16px, env(safe-area-inset-bottom));
+  }
+  .detail .close { font-size: 24px; padding: 0 4px; }
+
+  .scrim {
+    position: fixed; inset: 0; z-index: 30;
+    background: rgba(0, 0, 0, .5);
+  }
+
+  /* Touch targets: chips and controls need more than the desktop 3px. */
+  .chip { padding: 6px 12px; }
+  .filterhead .clear { padding: 7px 12px; }
+  .filterhead .done { color: var(--accent); border-color: var(--accent); }
+  .search, select.control, .range input { padding: 10px; }
+
+  tbody tr { height: 38px; }
+  td, thead th { padding: 8px 9px; }
+
+  .packgrid { grid-template-columns: 1fr; }
+  .packbanner { padding: 10px 12px; gap: 10px; }
+  .packbanner .art { width: 48px; height: 96px; }
+}
+
+/* Very small phones: reclaim the remaining horizontal space. */
+@media (max-width: 420px) {
+  .topbar h1 { font-size: 12px; }
+  .applogo { width: 18px; height: 18px; }
+  .cardart, .cardart-missing { width: 132px; }
+}

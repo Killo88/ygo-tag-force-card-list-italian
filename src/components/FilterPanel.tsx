@@ -15,6 +15,8 @@ interface Props {
   activeCount: number;
   onChange: (patch: Partial<Filters>) => void;
   onReset: () => void;
+  /** Present only when the panel is a drawer, i.e. on narrow screens. */
+  onDone?: () => void;
 }
 
 const ATTRIBUTES = ['LIGHT', 'DARK', 'EARTH', 'WATER', 'FIRE', 'WIND'];
@@ -63,7 +65,7 @@ function Range({ label, min, max, onMin, onMax }: {
   );
 }
 
-export default function FilterPanel({ filters, facets, activeCount, onChange, onReset }: Props) {
+export default function FilterPanel({ filters, facets, activeCount, onChange, onReset, onDone }: Props) {
   const searchRef = useRef<HTMLInputElement>(null);
 
   // "/" focuses search, the usual shortcut for it. Ignored while the user is
@@ -97,6 +99,7 @@ export default function FilterPanel({ filters, facets, activeCount, onChange, on
         <button className="clear" onClick={onReset} disabled={activeCount === 0}>
           Clear all
         </button>
+        {onDone && <button className="clear done" onClick={onDone}>Done</button>}
       </div>
 
       <h2>Search</h2>

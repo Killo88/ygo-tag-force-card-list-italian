@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import cardsData from './data/cards.json';
 import packsData from './data/packs.json';
 import type { Card, Pack } from './types';
+import { useMediaQuery, NARROW } from './useMediaQuery';
 import { applyFilters, countActive, EMPTY_FILTERS, filtersFromParams, filtersToParams, type Filters } from './filters';
 import FilterPanel from './components/FilterPanel';
 import CardTable, { type SortKey } from './components/CardTable';
@@ -22,6 +23,12 @@ export default function App() {
   const [desc, setDesc] = useState(false);
   const [selected, setSelected] = useState<Card | null>(null);
   const [tab, setTab] = useState<'cards' | 'packs'>('cards');
+  const narrow = useMediaQuery(NARROW);
+  const [drawerOpen, setDrawerOpen] = useState(false);
+
+  // The drawer is a narrow-screen affordance; leaving that width closes it so
+  // it can never stay open as a stuck overlay on the desktop layout.
+  useEffect(() => { if (!narrow) setDrawerOpen(false); }, [narrow]);
 
   // Keep the URL in step with the filters so a view can be bookmarked or shared.
   useEffect(() => {
@@ -63,6 +70,7 @@ export default function App() {
     });
   }, [filters, sort, desc]);
 
+  const activeCount = countActive(filters);
   const update = (patch: Partial<Filters>) => setFilters((f) => ({ ...f, ...patch }));
 
   useEffect(() => {
@@ -82,6 +90,11 @@ export default function App() {
         <h1>Yu-Gi-Oh! GX Tag Force — Card List</h1>
         <span className="sub">{CARDS.length} cards · {PACKS.length} packs</span>
         <div className="spacer" />
+        {tab === 'cards' && narrow && (
+          <button className="tab filterbtn" onClick={() => setDrawerOpen(true)}>
+            Filters{activeCount > 0 && <span className="n">{activeCount}</span>}
+          </button>
+        )}
         <div className="tabs" role="tablist">
           <button className="tab" role="tab" aria-selected={tab === 'cards'} onClick={() => setTab('cards')}>Cards</button>
           <button className="tab" role="tab" aria-selected={tab === 'packs'} onClick={() => setTab('packs')}>Packs</button>
@@ -90,8 +103,16 @@ export default function App() {
 
       <div className="body">
         {tab === 'cards' && (
-          <FilterPanel filters={filters} facets={facets} activeCount={countActive(filters)}
-            onChange={update} onReset={() => setFilters(EMPTY_FILTERS)} />
+          <>
+            {narrow && drawerOpen && (
+              <div className="scrim" onClick={() => setDrawerOpen(false)} aria-hidden="true" />
+            )}
+            <div className={`filterhost${narrow ? ' is-drawer' : ''}${drawerOpen ? ' open' : ''}`}>
+              <FilterPanel filters={filters} facets={facets} activeCount={activeCount}
+                onChange={update} onReset={() => setFilters(EMPTY_FILTERS)}
+                onDone={narrow ? () => setDrawerOpen(false) : undefined} />
+            </div>
+          </>
         )}
 
         <main className="main">
@@ -109,7 +130,8 @@ export default function App() {
                 <b>{visible.length.toLocaleString()}</b> of {CARDS.length.toLocaleString()} cards
               </div>
               <CardTable cards={visible} sort={sort} desc={desc} onSort={handleSort}
-                selected={selected} onSelect={setSelected} pack={filters.pack || null} />
+                selected={selected} onSelect={setSelected} pack={filters.pack || null}
+                compact={narrow} />
             </>
           ) : (
             <PackView packs={PACKS} onSelect={(name) => {
@@ -119,6 +141,9 @@ export default function App() {
           )}
         </main>
 
+        {tab === 'cards' && selected && narrow && (
+          <div className="scrim" onClick={() => setSelected(null)} aria-hidden="true" />
+        )}
         {tab === 'cards' && selected && (
           <CardDetail
             card={selected}
