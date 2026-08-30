@@ -130,7 +130,7 @@ export default function FilterPanel({ filters, facets, activeCount, onChange, on
       <ChipGroup options={facets.spellTrapTypes} selected={filters.spellTrapTypes} onToggle={toggle('spellTrapTypes')}
         icon={(o) => <PropIcon prop={o} />} />
 
-      <h2>Ban status</h2>
+      <h2>Ban Status</h2>
       <ChipGroup options={BAN_STATUSES} selected={filters.banStatuses} onToggle={toggle('banStatuses')}
         icon={(o) => <BanIcon status={o} />}
         className={(o) => `chip-ban-${o}`} />

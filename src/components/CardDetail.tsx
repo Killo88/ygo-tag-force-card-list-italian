@@ -93,7 +93,6 @@ export default function CardDetail({ card, onClose, onSelectPack }: {
           <button className="source is-link" key={i} onClick={() => onSelectPack(s.name)}
             title={`Show every card in ${s.name}`}>
             {body}
-            <span className="go" aria-hidden="true">→</span>
           </button>
         ) : (
           <div className="source" key={i}>{body}</div>
