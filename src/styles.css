@@ -450,7 +450,7 @@ th .icon { margin-right: 5px; opacity: .8; }
 
   /* All columns stay; the table scrolls sideways instead of shedding them. */
   .scroll { overflow: auto; -webkit-overflow-scrolling: touch; }
-  table { min-width: 1080px; }
+  table { min-width: 1084px; }
 
   /* # and Name pin to the left so you keep your place while scrolling
      sideways through the other eight columns. A sticky cell has to paint its

@@ -28,6 +28,7 @@ const COLUMNS: Column[] = [
   { key: 'atk', label: 'ATK', width: '74px', numeric: true, icon: () => <AtkIcon /> },
   { key: 'def', label: 'DEF', width: '74px', numeric: true, icon: () => <DefIcon /> },
   { key: 'banStatus', label: 'Ban', width: '118px' },
+  { key: 'rarity', label: 'Rarity', width: '104px' },
 ];
 
 const ROW_HEIGHT = 30;
