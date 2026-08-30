@@ -1,11 +1,8 @@
 name: Deploy to GitHub Pages
 
-# Manual only for now, so pushing to main does not publish the site.
-# To deploy automatically, uncomment the push trigger and enable Pages in
-# Settings -> Pages (Source: GitHub Actions).
 on:
-  # push:
-  #   branches: [main]
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
