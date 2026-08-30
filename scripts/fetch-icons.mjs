@@ -17,9 +17,19 @@ const RACES = [...new Set(
   JSON.parse(readFileSync('src/data/cards.json', 'utf8')).map((c) => c.race).filter(Boolean),
 )].sort();
 
+// Card-frame and Spell/Trap property icons, both from Tag Force 1's own set.
+// Together they cover every card: monsters get a frame, Spells and Traps get
+// their property.
+const FRAMES = ['Normal', 'Effect', 'Fusion', 'Ritual'];
+const SPELLS = ['Normal', 'Continuous', 'Equip', 'Quick-Play', 'Field', 'Ritual'];
+const TRAPS = ['Normal', 'Continuous', 'Counter'];
+
 const wanted = [
   ...ATTRIBUTES.map((a) => ({ file: `${a}.svg`, out: `attr-${slug(a)}.svg` })),
   ...RACES.map((r) => ({ file: `${r}-TF06.svg`, out: `type-${slug(r)}.svg` })),
+  ...FRAMES.map((f) => ({ file: `${f}-frame-GX02.png`, out: `frame-${slug(f)}.png` })),
+  ...SPELLS.map((p) => ({ file: `${p}_Spell-icon-GX02.png`, out: `spell-${slug(p)}.png` })),
+  ...TRAPS.map((p) => ({ file: `${p}_Trap-icon-GX02.png`, out: `trap-${slug(p)}.png` })),
   { file: 'Level.png', out: 'level.png' },
 ];
 
@@ -53,7 +63,8 @@ for (const w of wanted) {
 }
 
 console.log(`icons: ${ok}/${wanted.length} downloaded into ${DIR}`);
-console.log(`  ${ATTRIBUTES.length} attributes, ${RACES.length} types, 1 level`);
+console.log(`  ${ATTRIBUTES.length} attributes, ${RACES.length} types, ${FRAMES.length} frames, ` +
+            `${SPELLS.length} spell + ${TRAPS.length} trap properties, 1 level`);
 if (failed.length) {
   console.warn(`  ! ${failed.length} failed:`);
   for (const f of failed) console.warn(`      ${f}`);

@@ -1,3 +1,6 @@
+import type { Card } from '../types';
+import { frameOf } from '../cardFrame';
+
 const ICONS = `${import.meta.env.BASE_URL}img/icons/`;
 
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -17,6 +20,36 @@ export function TypeIcon({ race, size = 16 }: { race?: string | null; size?: num
   return (
     <img className="icon" src={`${ICONS}type-${slug(race)}.svg`}
       alt="" title={race} width={size} height={size} loading="lazy" />
+  );
+}
+
+/**
+ * The card's own kind: Spells and Traps get their property icon (Continuous,
+ * Quick-Play, Counter…), monsters get their frame (Normal, Effect, Fusion,
+ * Ritual). Both halves come from Tag Force 1's own icon set, so the Type
+ * column is iconified consistently rather than only for one card type.
+ */
+export function CardTypeIcon({ card, size = 16 }: { card: Card; size?: number }) {
+  let file: string;
+  let label: string;
+
+  if (card.cardType === 'Spell' || card.cardType === 'Trap') {
+    const prop = card.spellTrapType ?? 'Normal';
+    file = `${card.cardType.toLowerCase()}-${slug(prop)}.png`;
+    label = `${prop} ${card.cardType}`;
+  } else {
+    const frame = frameOf(card);
+    // Flip/Toon/Spirit/Union are Effect monsters and share its frame.
+    const name = frame === 'normal' ? 'Normal'
+      : frame === 'ritual' ? 'Ritual'
+      : frame === 'fusion' ? 'Fusion' : 'Effect';
+    file = `frame-${slug(name)}.png`;
+    label = `${name} Monster`;
+  }
+
+  return (
+    <img className="icon" src={`${ICONS}${file}`} alt="" title={label}
+      width={size} height={size} loading="lazy" />
   );
 }
 
