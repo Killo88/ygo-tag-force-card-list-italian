@@ -276,7 +276,6 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   background: color-mix(in srgb, currentColor 14%, transparent);
 }
 .badge .icon { margin: 0; }
-.badge.ban-Unlimited { border-color: var(--line); background: var(--panel-2); }
 .detail dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0 0 14px; }
 .detail dt { color: var(--muted); }
 .detail dd { margin: 0; }

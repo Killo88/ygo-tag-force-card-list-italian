@@ -58,19 +58,15 @@ export default function CardDetail({ card, onClose, onSelectPack }: {
             <dd><AtkIcon />{stat(card.atk)}<span className="sep" /><DefIcon />{stat(card.def)}</dd>
           </>
         )}
-        <dt>Ban status</dt>
-        <dd>
-          <span className={`badge ban-${card.banStatus}`}>
-            <BanIcon status={card.banStatus} />{card.banStatus}
-          </span>
+        <dt>Ban Status</dt>
+        <dd className={`ban ban-${card.banStatus}`}>
+          <BanIcon status={card.banStatus} />{card.banStatus}
         </dd>
         {card.banStatusGameOriginal !== card.banStatus && (
           <>
             <dt title="The alternate in-game Forbidden/Limited list">Alt list</dt>
-            <dd>
-              <span className={`badge ban-${card.banStatusGameOriginal}`}>
-                <BanIcon status={card.banStatusGameOriginal} />{card.banStatusGameOriginal}
-              </span>
+            <dd className={`ban ban-${card.banStatusGameOriginal}`}>
+              <BanIcon status={card.banStatusGameOriginal} />{card.banStatusGameOriginal}
             </dd>
           </>
         )}
