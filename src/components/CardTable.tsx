@@ -1,6 +1,7 @@
 import { useRef } from 'react';
 import { useVirtualizer } from '@tanstack/react-virtual';
 import type { Card } from '../types';
+import { frameOf } from '../cardFrame';
 
 export type SortKey = 'id' | 'name' | 'cardType' | 'attribute' | 'race' | 'level' | 'atk' | 'def' | 'banStatus';
 
@@ -75,7 +76,9 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
                 aria-selected={selected?.id === c.id} onClick={() => onSelect(c)}>
                 <td className="num">{c.id}</td>
                 <td title={c.name}>{c.name}</td>
-                <td className={`type-${c.cardType}`} title={subtype(c)}>{subtype(c)}</td>
+                <td className={`frame-${frameOf(c)}`} title={subtype(c)}>
+                  <span className="swatch" aria-hidden="true" />{subtype(c)}
+                </td>
                 <td>{c.attribute ?? ''}</td>
                 <td title={c.race ?? ''}>{c.race ?? ''}</td>
                 <td className="num">{c.level ?? ''}</td>

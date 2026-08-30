@@ -1,0 +1,2436 @@
+===============================================================================
+"Yu-Gi-Oh! GX: Tag Force" Recipe Guide
+Written by MagicMaster87
+===============================================================================
+Table of Contents:
+1.  Introduction  [INTR]
+2.  Recipes  [RCPS]
+    2.a Character Recipes  [CRCP]
+    2.b Download Recipes  [DRCP]
+3.  F.A.Q.s  [QNAS]
+4.  Credits  [CRDT]
+5.  Version History  [VHIS]
+6.  Contact Information  [CINF]
+7.  Copyright Information [CPYR]
+
+You can jump to a specific section by pressing CRTL+F (or whatever you use to
+search a page) and entering the four-letter keycode after the section's name.
+===============================================================================
+*Introduction* [INTR]
+Hey all!  Welcome to my first-ever guide, a Deck Recipe guide for the game,
+"Yu-Gi-Oh! GX: Tag Force"!  This guide lists all of the duelists, the cards
+they give out, and their deck recipes they give you.  You can search for a
+specific deck or duelist by using CTRL+F.  Hope this guide helps, and thank you
+for using it!  ^_^
+===============================================================================
+*Recipes* [RCPS]
+To look up a specific recipe or character in this guide, press CTRL+F and type
+in the character's name or the deck's name.  The format of the guide is as
+follows:
+
+Character: [name]
+Card: [card name]
+Deck: [name]
+Monsters: [list of card names]
+Spells:   [list of card names]
+Traps:    [list of card names]
+Fusions:  [list of card names]
+Side:*    [list of card names]
+
+*Only student #54: Alvaro, student #79: Bivin, #103: Inoso, and Chazz
+Princton's "Awakening of the Beasts" deck have a side deck.
+
+EXAMPLE:
+Character: #61 Joshua
+Card: Mataza the Zapper
+Deck: Samurai Spirit
+Monsters: 3x Darkfire Soldier #2; 3x Hero of the East; 2x Kagemusha of the
+          Blue Flame; 3x Masaki the Legendary Swordsman; 1x Zanki; 2x King of
+          the Swamp; 2x Mataza the Zapper; 1x Mirage Knight; 3x Tenkabito
+          Shien; 1x Total Defense Shogun
+Spells:   1x Armed Changer; 1x Banner of Courage; 3x Fusion Sword Murasame
+          Blade; 1x Last Will; 2x Order to Charge; 2x Polymerization; 1x Pot
+          of Greed; 1x Premature Burial; 2x Reinforcement of the Army; 1x
+          Shien's Spy; 3x The A. Forces
+Traps:    1x Call of the Haunted
+Fusions:  3x Dark Flare Knight; 3x Flame Swordsman
+
+Each character is listed in numerical order by the listing in the in-game
+database. You can see this listing by going to your room in the game, stand
+next to your desk, and press X.  Then choose Database, press X, choose List of
+Duelists, and press X one last time.  This brings you to the list of all the
+people you have dueled against, listed by number and separated into three
+categories. Press Square to look at the different categories.
+###############################################################################
+**Character Recipes** [CRCP]
+The following recipes are used or are given to you by characters in the game in
+Part 1, Part 2, or Part 3.
+
+Character: #1 Jaden Yuki
+Card: Miracle Fusion
+Deck: New Hero Summon
+Monsters: 2x Elemental Hero Avian; 2x Elemental Hero Burstinatrix; 2x Elemental
+          Hero Clayman; 2x Elemental Hero Sparkman; 1x Cyber Jar; 1x Dark
+          Catapulter; 1x Elemental Hero Bladedge; 1x Elemental Hero Bubbleman;
+          1x Morphing Jar; 1x Winged Kuriboh; 1x Winged Kuriboh LV10; 1x
+          Wroughtweiler
+Spells:   1x Creature Swap; 1x Dark Factory of Mass Production; 1x Dark Hole;
+          1x De-Fusion; 1x Fusion Sage; 1x Heavy Storm; 1x Mystical Space
+          Typhoon; 3x Polymerization; 1x Pot of Avarice; 1x Pot of Greed; 1x
+          Premature Burial; 2x Reinforcement of the Army; 2x Skyscraper; 1x The
+          Warrior Returning Alive; 1x Transcendent Wings
+Traps:    1x Call of the Haunted; 2x Hero Signal; 1x Magic Cylinder; 2x
+          Sakuretsu Armor; 1x Solemn Judgment
+Fusions:  3x Elemental Hero Flame Wingman; 2x Elemental Hero Madballman; 1x
+          Elemental Hero Steam Healer; 1x Elemental Hero Tempest; 3x Elemental
+          Hero Thunder Giant
+---
+Deck: Ultimate Hero
+Monsters: 1x Elemental Hero Avian; 1x Elemental Hero Burstinatrix; 2x Elemental
+          Hero Clayman; 2x Elemental Hero Sparkman; 1x Cyber Jar; 1x Elemental
+          Hero Bladedge; 1x Elemental Hero Bubbleman; 3x Elemental Hero
+          Wildheart; 2x King of the Swamp; 1x Morphing Jar; 1x Winged Kuriboh
+Spells:   1x Creature Swap; 1x De-Fusion; 2x Fusion Recovery; 1x Fusion Sage;
+          1x Heavy Storm; 1x Mystical Space Typhoon; 3x Polymerization; 1x Pot
+          of Avarice; 1x Pot of Greed; 1x Premature Burial; 2x Reinforcement of
+          the Army; 2x Skyscraper; 1x The Warrior Returning Alive
+Traps:    1x Call of the Haunted; 2x Hero Signal; 1x Magic Cylinder; 2x
+          Sakuretsu Armor; 1x Solemn Judgment; 1x Torrential Tribute
+Fusions:  2x Elemental Hero Flame Wingman; 1x Elemental Hero Madballman; 1x
+          Elemental Hero Rampart Blaster; 1x Elemental Hero Steam Healer; 1x
+          Elemental Hero Tempest; 3x Elemental Hero Thunder Giant; 1x Elemental
+          Hero Wildedge
+---
+Deck: Comradery
+Monsters: 1x Elemental Hero Avian; 1x Elemental Hero Burstinatrix; 1x Elemental
+          Hero Clayman; 1x Elemental Hero Sparkman; 1x Cyber Jar; 1x Elemental
+          Hero Bladedge; 1x Elemental Hero Bubbleman; 3x Elemental Hero
+          Wildheart; 3x King of the Swamp; 1x Morphing Jar; 1x Winged Kuriboh
+Spells:   1x Creature Swap; 1x Cyclone Boomerang; 1x Dark Hole; 1x De-Fusion;
+          2x Fusion Recovery; 1x Heavy Storm; 1x Mystical Space Typhoon; 3x
+          Polymerization; 1x Pot of Avarice; 1x Pot of Greed; 1x Premature
+          Burial; 2x Reinforcement of the Army; 2x Skyscraper; 1x The Warrior
+          Returning Alive
+Traps:    1x Call of the Haunted; 2x Hero Signal; 2x Sakuretsu Armor; 1x Solemn
+          Judgment; 1x Torrential Tribute
+Fusions:  2x Elemental Hero Erikshieler; 2x Elemental Hero Flame Wingman; 3x
+          Elemental Hero Thunder Giant; 2x Elemental Hero Wild Wingman; 2x
+          Elemental Hero Wildedge
+---
+Deck: Power of Slifer Red
+Monsters: 2x Elemental Hero Clayman; 2x Elemental Hero Sparkman; 1x Cyber Jar;
+          1x Elemental Hero Bladedge; 3x Elemental Hero Wildheart; 3x King of
+          the Swamp; 1x Morphing Jar
+Spells:   1x Dark Hole; 1x De-Fusion; 3x E-Emergency Call; 2x Fusion Recovery;
+          1x Heavy Storm; 2x Miracle Fusion; 1x Mystical Space Typhoon; 3x
+          Polymerization; 1x Pot of Greed; 1x Premature Burial; 2x R-Righteous
+          Justice; 2x Reinforcement of the Army
+Traps:    1x Call of the Haunted; 1x Magic Cylinder; 2x Sakuretsu Armor; 2x
+          Solemn Judgment; 1x Torrential Tribute
+Fusions:  3x Elemental Hero Shining Flare Wingman; 3x Elemental Hero Thunder
+          Giant; 3x Elemental Hero Wildedge
+---
+Deck: Former Master
+Monsters: 2x Elemental Hero Avian; 2x Elemental Hero Clayman; 2x Elemental Hero
+          Sparkman; 1x Cyber Jar; 2x Elemental Hero Bubbleman; 3x Elemental
+          Hero Wildheart; 1x Morphing Jar; 1x The Dark - Hex-Sealed Fusion; 1x
+          The Earth - Hex-Sealed Fusion; 1x The Light - Hex-Sealed Fusion
+Spells:   1x Dark Hole; 3x E-Emergency Call; 3x Fusion Gate; 2x Fusion Weapon;
+          1x Heavy Storm; 1x Miracle Fusion; 1x Mystical Space Typhoon; 1x Pot
+          of Greed; 2x R-Righteous Justice; 2x Reinforcement of the Army; 2x
+          Skyscraper; 1x The Warrior Returning Alive
+Traps:    2x Bottomless Trap Hole; 2x Draining Shield; 2x Sakuretsu Armor; 2x
+          Solemn Judgment; 1x Torrential Tribute
+Fusions:  3x Elemental Hero Madballman; 3x Elemental Hero Mariner; 3x Elemental
+          Hero Necroid Shaman; 3x Elemental Hero Tempest; 3x Elemental Hero
+          Thunder Giant; 3x Elemental Hero Wild Wingman
+---
+Deck: Hero Omen
+Monsters: 3x Elemental Hero Neos; 1x Cyber Jar; 2x Dandylion; 3x Kaiser Sea
+          Horse; 1x Morphing Jar; 3x Mother Grizzly; 2x Neo-Spacian Aqua
+          Dolphin; 1x Neo-Spacian Dark Panther; 1x Neo-Spacian Flare Scarab; 1x
+          Winged Kuriboh
+Spells:   1x Card Destruction; 3x E-Emergency Call; 2x Fake Hero; 3x Foolish
+          Burial; 1x Last Will; 1x Mystical Space Typhoon; 3x Neo Space; 2x
+          O-Oversoul; 1x Pot of Greed; 1x Premature Burial; 1x Terraforming
+Traps:    1x Call of the Haunted; 2x Raigeki Break; 2x Sakuretsu Armor
+Fusions:  3x Elemental Hero Aqua Neos; 3x Elemental Hero Dark Neos; 3x
+          Elemental Hero Flare Neos
+
+Character: #2 Syrus Truesdale
+Card: Steam Gyroid
+Deck: Heart of Gold
+Monsters: 3x Bokoichi The Freightening Car; 3x Cycroid; 2x Dekoichi the
+          Battlechanted Locomotive; 3x Gyroid; 3x Patroid; 3x Steamroid; 1x
+          Thunder Nyan Nyan
+Spells:   3x 7 Completed; 1x Limiter Removal; 1x Mystical Space Typhoon; 2x
+          Nitro Unit; 3x Polymerization; 1x Pot of Greed; 1x Premature Burial;
+          1x Scapegoats; 1x Swords of Revealing Light
+Traps:    1x Call of the Haunted; 2x Dust Tornado; 1x Just Desserts; 2x
+          Malfunction; 2x Trap Hole
+Fusions:  3x Steam Gyroid
+---
+Deck: Flying Discus
+Monsters: 2x Dekoichi the Battlechanted Locomotive; 2x Gyroid; 2x Jetroid; 2x
+          Patroid; 3x Rocket Warrior; 3x Steamroid; 1x Thunder Nyan Nyan; 3x
+          UFOroid
+Spells:   2x 7 Completed; 1x Bait Doll; 1x Heavy Storm; 1x Limiter Removal; 1x
+          Mystical Space Typhoon; 3x Polymerization; 1x Pot of Greed; 1x
+          Premature Burial; 1x Scapegoats; 1x Swords of Revealing Lights; 1x
+          United We Stand
+Traps:    1x Call of the Haunted; 1x Covering Fire; 2x Dust Tornado; 1x Just
+          Desserts; 1x Magic Cylinders; 2x Malfunction; 2x Trap Hole
+Fusions:  3x Steam Gyroid; 3x UFOroid Fighter
+---
+Deck: Together
+Monsters: 3x Drillroid; 2x Gyroid; 2x Jetroid; 2x Patroid; 2x Rocket Warrior;
+          3x Steamroid; 1x Thunder Nyan Nyan; 3x UFOroid
+Spells:   1x Bait Doll; 1x Heavy Storm; 1x Limiter Removal; 1x Mystical Space
+          Typhoon; 3x Polymerization; 1x Pot of Greed; 1x Premature Burial; 1x
+          Scapegoats; 1x Swords of Revealing Light; 1x United We Stand
+Traps:    1x Call of the Haunted; 1x Covering Fire; 2x Dust Tornado; 1x Just
+          Deserts; 1x Magic Cylinder; 2x Malfunction; 2x Trap Hole
+Fusions:  3x Steam Gyroid; 3x UFOroid Fighter
+---
+Deck: Machinery
+Monsters: 2x Ambulanceroid; 2x Decoyroid; 3x Drillroid; 2x Gyroid; 2x
+          Rescueroid; 1x Rocket Warrior; 2x Steamroid; 2x Submarineroid; 1x
+          Thunder Nyan Nyan; 2x UFOroid
+Spells:   1x Bait Doll; 1x Heavy Storm; 1x Limiter Removal; 1x Mystical Space
+          Typhoon; 1x Pot of Greed; 2x Power Bond; 1x Scapegoats; 1x Swords of
+          Revealing Light; 1x United We Stand
+Traps:    1x Call of the Haunted; 1x Covering Fire; 2x Dust Tornado; 1x Just
+          Desserts; 1x Magic Cylinders; 1x Malfunction; 1x Supercharge; 1x
+          Trap Hole; 1x Wonder Garage
+Fusions:  3x Ambulance Rescueroid; 3x Steam Gyroid; 3x Super Vehicroid Jumbo
+          Drill; 3x UFOroid Fighter
+---
+Deck: The Same Way
+Monsters: 3x Bokoichi The Freightening Car; 3x Cyber Commander; 3x Cycroid;
+          3x Dharma Cannon; 3x Dekoichi the Battlechanted Locomotive; 3x
+          Drillroid; 1x Thunder Nyan Nyan
+Spells:   1x Book of Moon; 1x Limiter Removal; 1x Mystical Space Typhoon; 2x
+          Order to Charge; 1x Pot of Greed; 1x Premature Burial; 1x Swords of
+          Revealing Light
+Traps:    1x Call of the Haunted; 2x Covering Fire; 1x Crush Card Virus; 3x
+          Human-Wave Tactics; 1x Just Deserts; 1x Magic Cylinder; 2x Order to
+          Smash; 2x The League of Uniform Nomenclature
+Fusions:  None
+---
+Deck: Salutation from the Abyss
+Monsters: 2x Ambulanceroid; 3x Amphibious Bugroth MK-3; 2x Catapult Turtle;
+          3x Mother Grizzly; 3x Servant of Catabolism; 3x Submarineroid
+Spells:   3x A Legendary Ocean; 1x Heavy Storm; 2x Level Limit - Area B; 1x
+          Limiter Removal; 1x Mystical Space Typhoon; 1x Pot of Greed; 1x
+          Premature Burial; 2x Salvage; 1x Swords of Revealing Light; 2x
+          Terraforming
+Traps:    1x Call of the Haunted; 2x Gravity Bind; 3x Robbin' Goblin; 3x
+          Solemn Judgment; 1x Torrential Tribute
+Fusions:  None
+
+Character: #3 Chumley Huffington
+Card: 3x Dizzy Tiger; 3x Hot Sauce Bottle
+Deck: Wrath of Nature
+Monsters: 3x Big Koala; 3x Frenzied Panda; 3x Bubonic Vermin; 3x Des
+          Kangaroo; 3x Des Koala; 2x Kangaroo Champ; 3x Maji-Gire Panda;
+          1x Second Goblin
+Spells:   1x De-Fusion; 1x Dian Keto the Cure Master; 2x Forest; 1x Mystical
+          Space Typhoon; 3x Polymerization; 1x Pot of Greed; 1x Premature
+          Burial; 2x Silent Fiend; 2x Stray Lambs
+Traps:    1x Call of the Haunted; 2x Castle Walls; 2x Destruction Punch; 2x
+          Michizure
+Fusions:  3x Master of Oz
+---
+Deck: Animal Mayhem
+Monsters: 3x Big Koala; 3x Bubonic Vermin; 3x Des Kangaroo; 3x Des Koala; 2x
+          Kangaroo Champ; 3x Maji-Gire Panda; 3x Nimble Momonga
+Spells:   1x De-Fusion; 1x Dian Keto the Cure Master; 2x Forest; 1x Last
+          Will; 1x Mystical Space Typhoon; 3x Polymerization; 1x Pot of
+          Greed; 1x Premature Burial; 1x Scapegoat; 2x Silent Fiend; 1x
+          United We Stand
+Traps:    1x Call of the Haunted; 2x Castle Walls; 2x Destruction Punch; 2x
+          Michizure
+Fusions:  3x Master of Oz
+---
+Deck: Beast Tamer
+Monsters: 3x Big Koala; 3x Bubonic Vermin; 3x Des Kangaroo; 3x Des Koala; 3x
+          Gyaku-Gire Panda; 1x Kangaroo Champ; 3x Nimble Momonga
+Spells:   1x De-Fusion; 1x Dian Keto the Cure Master; 2x Forest; 1x Heavy
+          Storm; 1x Last Will; 1x Mystical Space Typhoon; 3x Polymerization;
+          1x Pot of Greed; 1x Premature Burial; 1x Scapegoat; 2x Silent
+          Fiend; 2x The Reliable Guardian; 1x United We stand
+Traps:    1x Call of the Haunted; 2x Destruction Punch; 2x Michizure
+Fusions:  3x Master of Oz
+---
+Deck: New Journey
+Monsters: 3x Soul Tiger; 3x Dizzy Angel; 3x Dizzy Tiger; 3x Forest Guard
+          Green Baboon; 3x King Tiger Wanghu; 3x Maji-Gire Panda; 3x Nimble
+          Momonga
+Spells:   1x Book of Moon; 3x Flipping the Table; 1x Heavy Storm; 3x Hot
+          Sauce Bottle; 1x Last Will; 1x Mystical Space Typhoon; 1x Pot of
+          Greed; 1x Premature Burial; 1x Scapegoat; 1x United We Stand; 1x
+          Wild Nature's Release
+Traps:    1x Call of the Haunted
+Fusions:  None
+---
+Deck: Satsuma Dimension Style
+Monsters: 3x Big Koala; 3x Bubonic Vermin; 3x Des Kangaroo; 3x Des Koala; 3x
+          Gyaku-Gire Panda; 3x Nimble Momonga
+Spells:   2x Ayer's Rock Sunshine; 1x De-Fusion; 1x Dian Keto the Cure
+          Master; 1x Heavy Storm; 1x Last Will; 1x Mystical Space Typhoon;
+          3x Polymerization; 1x Pot of Greed; 1x Premature Burial; 1x
+          Scapegoat; 1x Silent Fiend; 1x United We Stand; 1x Wild Nature's
+          Release
+Traps:    2x Beast Soul Swap; 1x Call of the Haunted; 2x Destruction Punch
+Fusions:  3x Master of Oz
+---
+Deck: Stir of Nature
+Monsters: 3x Des Kangaroo; 3x Des Koala; 3x Forest Guard Green Baboon; 3x
+          Giant Rat; 3x Nimble Momonga; 3x The Earth - Hex-Sealed Fusion
+Spells:   2x Ayer's Rock Sunshine; 1x Card Destruction; 1x Dark Hole; 1x
+          Megamorph; 1x Mystical Space Typhoon; 2x Polymerization; 1x Pot of
+          Greed; 1x Premature Burial; 1x Snatch Steal; 1x Swords of Revealing
+          Light; 2x Wild Nature's Release
+Traps:    2x Beast Soul Swap; 1x Call of the Haunted; 1x Meteorain; 2x Solemn
+          Judgment; 1x Torrential Tribute
+Fusions:  3x Master of Oz
+
+Character: #4 Alexis Rhodes
+Card: Cyber Blader
+Deck: Raising the Curtains
+Monsters: 3x Blade Skater; 2x Command Knight; 1x D.D. Warrior Lady; 3x Etoile
+          Cyber; 1x Magician of Faith; 1x Mind on Air; 2x Princess of Tsurugi;
+          2x Queen's Double; 3x Warrior Lady of the Wasteland
+Spells:   1x Fusion Gate; 1x Fusion Recovery; 1x Heavy Storm; 2x Malevolent
+          Nuzzler; 1x Monster Gate; 1x Mystical Space Typhoon; 2x
+          Polymerization; 1x Pot of Greed; 1x Premature Burial; 1x Raregold
+          Armor; 2x Reinforcement of the Army; 1x Snatch Steal; 1x The Warrior
+          Returning Alive
+Traps:    2x Astral Barrier; 3x Attack and Receive; 1x Judgment of Anubis; 2x
+          Sakuretsu Armor
+Fusions:  3x Cyber Blader
+---
+Deck: Star of the Silver Screen
+Monsters: 3x Blade Skater; 3x Command Knight; 1x D.D. Warrior Lady; 3x Etoile
+          Cyber; 1x Magician of Faith; 1x Mind on Air; 2x Princess of Tsurugi;
+          3x Warrior Lady of the Wasteland
+Spells:   1x Fusion Gate; 1x Heavy Storm; 2x Malevolent Nuzzler; 1x Mystical
+          Space Typhoon; 2x Polymerization; 1x Pot of Greed; 1x Premature
+          Burial; 2x Reinforcement of the Army; 1x Scapegoat; 1x Snatch Steal
+Traps:    3x Attack and Receive; 1x Call of the Haunted; 2x Dimension Wall; 1x
+          Divine Wrath; 1x Forced Back; 1x Hallowed Life Barrier; 1x Judgment
+          of Anubis; 2x Sakuretsu Armor
+Fusions:  3x Cyber Blader
+---
+Deck: Roundelay
+Monsters: 3x Blade Skater; 3x Command Knight; 2x Cyber Gymnast; 2x Cyber Prima;
+          2x Cyber Tutu; 1x D.D. Warrior Lady; 3x Etoile Cyber; 1x Magician of
+          Faith; 2x Warrior Lady of the Wasteland
+Spells:   1x Heavy Storm; 1x Lightning Vortex; 2x Malevolent Nuzzler; 1x
+          Mystical Space Typhoon; 2x Polymerization; 1x Pot of Greed; 1x
+          Premature Burial; 2x Reinforcement of the Army; 1x Snatch Steal
+Traps:    1x Call of the Haunted; 2x Dimension Wall; 1x Divine Wrath; 1x Forced
+          Back; 1x Hallowed Life Barrier; 1x Judgment of Anubis; 1x Magic
+          Cylinder; 1x Magic Drain; 2x Sakuretsu Armor; 1x Synthetic Syraphym
+Fusions:  3x Cyber Blader
+---
+Deck: Beauty is Strength
+Monsters: 2x Blade Skater; 3x Command Knight; 2x Cyber Gymnast; 1x Cyber Jar;
+          2x Cyber Prima; 2x Cyber Tutu; 1x D.D. Warrior Lady; 2x Etoile Cyber;
+          2x Magician of Faith; 2x Warrior Lady of the Wasteland
+Spells:   1x Heavy Storm; 1x Lightning Vortex; 2x Malevolent Nuzzler; 1x
+          Mystical Space Typhoon; 1x Polymerization; 1x Pot of Greed; 1x
+          Premature Burial; 2x Reinforcement of the Army; 1x Scapegoat; 1x
+          Snatch Steal
+Traps:    1x Barrel Behind the Door; 1x Call of the Haunted; 1x Divine Wrath;
+          1x Forced Back; 1x Judgment of Anubis; 1x Magic Drain; 2x Sakuretsu
+          Armor; 1x Solemn Judgment; 1x Synthetic Syraphym; 1x Torrential
+          Tribute
+Fusions:  3x Cyber Blader
+---
+Deck: Exquisite Performers
+Monsters: 3x Blade Skater; 3x Command Knight; 1x D.D. Warrior Lady; 3x Etoile
+          Cyber; 2x Magician of Faith; 3x UFO Turtle
+Spells:   3x Black Pendant; 1x Book of Moon; 2x Dark Room of Nightmare; 1x
+          Mystical Space Typhoon; 2x Nobleman of Crossout; 2x Polymerization;
+          1x Pot of Greed; 1x Premature Burial; 2x Reinforcement of the Army
+Traps:    1x Call of the Haunted; 2x Dimension Wall; 2x Divine Wrath; 1x
+          Judgment of Anubis; 2x Magic Drain; 2x Shadow of Eyes
+Fusions:  3x Cyber Balder
+---
+Deck: Queen of the Academy
+Monsters: 2x Blade Skater; 3x Command Knight; 3x D.D. Assailant; 1x D.D.
+          Warrior Lady; 3x Etoile Cyber; 2x Magician of Faith; 2x Warrior Lady
+          of the Wasteland
+Spells:   1x Heavy Storm; 1x Lightning Vortex; 1x Mage Power; 1x Mystical Space
+          Typhoon; 2x Nobleman of Crossout; 2x Polymerization; 1x Pot of Greed;
+          1x Premature Burial; 2x Reinforcement of the Army; 1x Shrink; 1x
+          Snatch Steal; 2x The A. Forces
+Traps:    2x Bottomless Trap Hole; 1x Call of the Haunted; 1x Judgment of
+          Anubis; 2x Sakuretsu Armor; 2x Solemn Judgment; 1x Torrential Tribute
+Fusions:  3x Cyber Blader
+
+Character: #5 Chazz Princeton
+Card: Ojamagic
+Deck: Quintuple Combine VWXYZ
+Monsters: 3x V-Tiger Jet; 3x X-Head Cannon; 3x Shining Angel; 3x W-Wing
+          Catapult; 3x Y-Dragon Head; 3x Z-Metal Tank
+Spells:   2x Combination Attack; 2x Frontline Base; 1x Fusion Weapon;
+          1x Inferno Tempest; 1x Limiter Removal; 2x Luminous Spark; 1x
+          Mystical Space Typhoon; 1x Premature Burial; 1x Silent Fiend;
+          1x Swords of Revealing Light
+Traps:    2x Bottomless Trap Hole; 1x Call of the Haunted; 2x Formation
+          Union; 2x Return from the Different Dimension; 2x Roll Out!
+Fusions:  3x VW-Tiger Catapult; 3x VWXYZ-Dragon Catapult Cannon; 3x
+          XY-Dragon Cannon; 3x XYZ-Dragon Cannon; 3x XZ-Tank Cannon; 3x
+          YZ-Tank Dragon
+---
+Deck: The Weak and Strong
+Monsters: 2x Ojama Black; 2x Ojama Green; 2x Ojama Yellow; 3x Armed
+          Dragon LV3; 3x Armed Dragon LV5; 3x Armed Dragon LV7; 1x Cyber
+          Jar; 3x Flying Kamakiri #1; 3x Masked Dragon
+Spells:   1x Creature Swap; 1x Dark Hole; 1x Heavy Storm; 1x Level
+          Modulation; 1x Level Up!; 1x Lightning Vortex; 1x Mystical
+          Space Typhoon; 2x Ojamagic; 1x Ojamuscle; 1x Polymerization;
+          1x Pot of Avarice; 1x Pot of Greed; 1x Premature Burial; 1x
+          Snatch Steal; 1x Stamping Destruction; 1x Swords of Revealing
+          Light
+Traps:    1x Call of the Haunted; 2x Magic Jammer; 1x Ojama Trio; 1x
+          Raigeki Break
+Fusions:  3x Ojama King
+---
+Deck: Resurrected Dragon
+Monsters: 3x Luster Dragon; 2x Armed Dragon LV10; 3x Armed Dragon LV3;
+          3x Armed Dragon LV5; 2x Armed Dragon LV7; 3x Flying Kamakiri
+          #1; 3x Masked Dragon
+Spells:   2x Creature Swap; 1x Dark Hole; 1x Heavy Storm; 1x Level Up!;
+          1x Lightning Vortex; 1x Megamorph; 1x Mystical Space Typhoon;
+          1x Pot of Avarice; 1x Pot of Greed; 1x Premature Burial; 1x
+          Snatch Steal; 3x Stamping Destruction; 1x Swords of Revealing
+          Light
+Traps:    1x Call of the Haunted; 2x Light of Intervention; 2x Raigeki
+          Break
+Fusions:  None
+---
+Deck: Ending Interference
+Monsters: 3x Charcoal Inpachi; 3x Ojama Black; 3x Ojama Green; 3x Ojama
+          Yellow; 2x A Cat of Ill Omen; 1x Castle Gate; 3x Chaos
+          Necromancer; 1x Copycat; 2x Magician of Faith
+Spells:   Dark Hole; 2x Final Countdown; 1x Fusion Gate; 2x Ground
+          Collapse; 1x Heavy Storm; 1x Lightning Vortex; 1x
+          Metamorphosis; 1x Mystical Space Typhoon; 1x Ojama Delta
+          Hurricane!!; 1x Ojamuscle; 1x Opti-Camouflage Armor; 1x Pot of
+          Greed; 1x Scapegoats
+Traps:    3x Human-Wave Tactics; 2x Ojama Trio; 1x Torrential Tribute
+Fusions:  3x Ojama King; 1x Thousand-Eyes Retrict
+---
+Deck: Persistent Pester
+Monsters: 3x Ojama Black; 3x Ojama Green; 3x Ojama Yellow
+Spells:   2x Back to Square One; 1x De-Fusion; 3x Ground Collapse; 1x
+          Lightning Vortex; 2x Magical Mallet; 1x Mystical Space Typhoon;
+          1x Ojama Delta Hurricane!!; 2x Ojamagic; 2x Polymerization; 1x
+          Pot of Greed
+Traps:    2x Backup Soldier; 2x Bottomless Trap Hole; 3x Michizure; 3x
+          Ojama Trio; 3x Raigeki Break; 2x Xing Zhen Hu
+Fusions:  3x Ojama King
+---
+Deck: Awakening of the Beasts
+Minsters: 2x Gazelle the King of Mythical Beasts; 2x Berfomet; 3x Phantom
+          Beast Cross-Wing; 2x Phantom Beast Rock Lizard; 3x Phantom
+          Beast Thunder-Pegasus; 3x Phantom Beast Wild-Horn; 3x
+          Pitch-Black Warwolf
+Spells:   1x Dark Hole; 1x Heavy Storm; 1x Mage Power; 1x Megamorph; 1x
+          Mystical Space Typhoon; 2x Polymerization; 1x Pot of Greed; 1x
+          Premature Burial; 1x Snatch Steal; 1x United We Stand; 2x Wild
+          Nature's Release
+Traps:    1x Call of the Haunted; 2x Ojama Trio; 2x Raigeki Break; 2x
+          Sakuretsu Armor; 2x Solemn Judgment; 1x Torrential Tribute; 1x
+          Waboku
+Fusions:  3x Chimera the Flying Mythical Beast
+Side:     1x Millenium Golem; 1x Millenium Shield; 1x Sengenjin; 1x The
+          13th Grave; 1x Thunder Kid; 1x Sasuke Samurai #4; 1x Thunder
+          Dragon; 1x Elegent Egotist; 1x The Big March of Animals; 1x
+          Thunder Crash; 1x Raigeki Break; 1x The Regulation of Tribe
+
+Character: #6 Bastion Misawa
+Card: 3x Swordsman of Doom Lithmus, 3x Ritual of Lithmus
+Deck: Stirless Earth
+Monsters: 3x Alpha the Magnet Warrior; 3x Beta the Magnet Warrior; 3x Gamma the
+          Magnet Warrior; 3x Gemini Elf; 3x Insect Warrior; 3x Sabersaurus; 1x
+          Cyber Jar; 2x Valkyrion the Magnet Warrior
+Spells:   3x Heart of the Underdog; 1x Lightning Vortex; 1x Mystical Space
+          Typhoon; 1x Pot of Avarice; 1x Pot of Greed; 1x Premature Burial; 1x
+          Snatch Steal; 2x Two-Man Cell Battle
+Traps:    1x Call of the Haunted; 2x Dimension Wall; 1x Magic Cylinder; 2x
+          Sakuretsu Armor; 1x Spiritual Earth Art - Kurogane
+Fusions:  None
+---
+Deck: Brilliant Radiance
+Monsters: 1x Asura Priest; 2x Blade Knight; 1x Copycat; 3x Disciple of the
+          Forbidden Spell; 1x Electromagnetic Bagworm; 2x Freed the Brave
+          Wanderer; 2x Jowgen the Spiritualist; 2x Kaiser Glider; 1x
+          Marshmallon; 2x Ninja Grandmaster Sasuke; 1x Reflect Bounder; 1x
+          White Magician Pikeru
+Spells:   1x Heavy Storm; 1x Lightning Vortex; 2x Luminous Spark; 1x Mystical
+          Space Typhoon; 1x Pot of Greed; 2x Special Hurricane; 1x Swords of
+          Revealing Light
+Traps:    2x Bottomless Trap Hole; 2x Magic Jammer; 2x Non-Fusion Area; 1x
+          Really Eternal Rest; 2x Seven Tools of the Bandit; 1x Torrential
+          Tribute; 2x Widespread Ruin
+Fusions:  None
+---
+Deck: Water of Tranquility
+Monsters: 2x Abyss Soldier; 3x Bitelon; 3x Hydrogeddon; 3x Nightmare Penguin;
+          3x Oxygeddon; 2x Penguin Soldier; 2x Star Boy; 1x Tribe-Infecting
+          Virus; 1x Water Dragon
+Spells:   2x Bonding - H2O; 1x Book of Moon; 1x Heavy Storm; 1x Lightning
+          Vortex; 2x Mistobody; 1x Mystical Space Typhoon; 1x Pot of Avarice;
+          1x Pot of Greed; 1x Premature Burial; 1x Snatch Steal; 3x Umiiruka
+Traps:    1x Call of the Haunted; 2x Dust Tornado; 1x Spiritual Water Art -
+          Aoi; 1x Torrential Tribute
+Fusions:  None
+---
+Deck: Pitch Darkness
+Monsters: 3x Mad Dog of Darkness; 1x Breaker the Magical Warrior; 1x Ebon
+          Magician Curran; 1x Invader of Darkness; 3x Kycoo the Ghost
+          Destroyer; 3x Manju of the Ten-Thousand Hands; 1x Mask of Darkness;
+          1x Sangan; 3x Spirit Reaper; 3x Swordsman of Doom Lithmus;
+Spells:   1x Lightning Vortex; 1x Mystical Space Typhoon; 1x Pot of Greed; 1x
+          Premature Burial; 3x Ritual of Lithmus; 1x Snatch Steal
+Traps:    1x Call of the Haunted; 1x Crush Card Virus; 2x Final Attack Orders;
+          2x Light of Intervention; 3x Spell Shield Type-8; 2x Spirit Barrier;
+          1x Torrential Tribute
+Fusions:  None
+---
+Deck: Allegro Airs
+Monsters: 2x Ancient Lamp; 2x Lady Ninja Yae; 3x Little-Winguard; 1x Roc from
+          the Valley of Haze; 1x Simorgh, Bird of Divinity; 3x Slate Warrior;
+          2x Tornado Bird; 1x Whirlwind Prodigy; 2x Whirlwind Weasel
+Spells:   1x Book of Moon; 2x Giant Trunade; 1x Mystical Space Typhoon; 1x Pot
+          of Greed; 1x Premature Burial; 2x Rush Recklessly; 2x Shrink; 1x
+          Snatch Steal; 1x Swords of Revealing Light
+Traps:    1x Call of the Haunted; 2x Dark Spirit of the Silent; 2x Dust
+          Dust Tornado; 1x Magic Cylinder; 2x Magical Arm Shield; 1x Spiritual
+          Wind Art - Miyabi; 2x Windstorm of Etaqua
+Fusions:  None
+---
+Deck: Invasion of Flames
+Monsters: 2x A-Team: Trap Disposal Unit; 2x Iron Blacksmith Kotetsu; 3x Little
+          Chimera; 3x Raging Flame Sprite; 2x Rigras Leever; 2x UFO Turtle; 3x
+          Ultimate Baseball Kid
+Spells:   1x Dark Hole; 1x Heavy Storm; 2x Level Limit - Area B; 1x Mage Power;
+          2x Molten Destruction; 1x Mystical Space Typhoon; 1x Premature
+          Burial; 1x Swords of Revealing Light; 2x Twin Swords of Flashing
+          Light - Tryce; 1x United We Stand
+Traps:    1x Call of the Haunted; 2x Gravity Bind; 1x Magic Jammer; 2x Raigeki
+          Break; 1x Seven Tools of the Bandit; 2x Solemn Judgment; 1x Spritual
+          Fire Art - Kurenai
+Fusions:  None
+
+Character: #7 Zane Truesdale
+Card: Power Bond
+Deck: Ultimate Mecha-Dragon
+Monsters: 2x Blowback Dragon; 3x Cyber Dragon; 1x Cyber Jar; 2x Cyber Raider;
+          2x Drillago; 2x Heavy Mech Support Platform; 1x Jinzo; 2x
+          Nanobreaker; 1x Reflect Bounder; 2x The Light - Hex-Sealed Fusion
+Spells:   1x Dark Hole; 1x De-Fusion; 2x Different Dimension Capsule; 1x Heavy
+          Storm; 1x Limiter Removal; 1x Mystical Space Typhoon; 2x Nobleman of
+          Crossout; 2x Polymerization; 1x Pot of Greed; 1x Power Bond; 1x
+          Premature Burial; 1x Snatch Steal; 1x Swords of Revealing Light
+Traps:    1x Call of the Haunted; 2x Dust Tornado; 1x Magic Cylinder; 2x Magic
+          Jammer; 2x Raigeki Break
+Fusions:  3x Cyber End Dragon; 3x Cyber Twin Dragon; 1x Gatling Dragon
+---
+Deck: Supreme Mecha-Dragon
+Monsters: 1x Cyber Barrier Dragon; 3x Cyber Dragon; 1x Cyber Jar; 1x Cyber
+          Laser Dragon; 1x Cyber-Stein; 2x Drillago; 1x Jinzo; 1x Magician of
+          Faith; 2x Nanobreaker; 2x Proto-Cyber Dragon; 1x Reflect Bounder; 2x
+          The Light - Hex-Sealed Fusion
+Spells:   1x Dark Hole; 1x De-Fusion; 1x Heavy Storm; 1x Lightning Vortex; 1x
+          Limiter Removal; 1x Metamorphosis; 1x Mystical Space Typhoon; 2x
+          Nobleman of Crossout; 1x Photon Generator Unit; 1x Polymerization; 1x
+          Pot of Greed; 2x Power Bond; 1x Premature Burial; 1x Snatch Steal; 1x
+          Swords of Revealing Light
+Traps:    1x Attack Reflector Unit; 1x Call of the Haunted; 1x Magic Cylinder;
+          2x Metal Reflect Slime
+Fusions:  3x Cyber End Dragon; 3x Cyber Twin Dragon
+---
+Deck: New Mecha-Dragon
+Monsters: 2x Blowback Dragon; 3x Cyber Dragon; 1x Cyber Jar; 1x Cyber Phoenix;
+          1x Cyber-Stein; 1x Jinzo; 1x Magician of Faith; 3x Proto-Cyber
+          Dragon; 1x Reflect Bounder; 2x The Light - Hex-Sealed Fusion
+Spells:   1x Dark Hole; 1x De-Fusion; 2x Future Fusion; 1x Heavy Storm; 1x
+          Lightning Vortex; 1x Limiter Removal; 1x Metamorphosis; 1x Mystical
+          Space Typhoon; 2x Nobleman of Crossout; 1x Polymerization; 1x Pot of
+          Greed; 2x Power Bond; 1x Premature Burial; 1x Swords of Revealing
+          Light
+Traps:    1x Call of the Haunted; 3x Metal Reflect Slime; 1x Raigeki Break; 2x
+          Solemn Judgment
+Fusions:  3x Cyber End Dragon; 3x Cyber Twin Dragon; 1x Gatling Dragon
+---
+Deck: Final Fusion
+Monsters: 2x Blowback Dragon; 3x Cyber Dragon; 1x Cyber Jar; 1x Cyber Phoenix;
+          1x Cyber-Stein; 1x Jinzo; 1x Magician of Faith; 1x Morphing Jar; 3x
+          Proto-Cyber Dragon; 1x Reflect Bounder; 2x The Light - Hex-Sealed
+          Fusion
+Spells:   1x Dark Hole; 1x De-Fusion; 2x Future Fusion; 1x Heavy Storm; 1x
+          Lightning Vortex; 1x Limiter Removal; 1x Metamorphosis; 1x Mystical
+          Space Typhoon; 2x Nobleman of Crossout; 1x Polymerization; 1x Pot of
+          Greed; 2x Power Bond; 1x Premature Burial; 1x Swords of Revealing
+          Light
+Traps:    1x Call of the Haunted2x Metal Reflect Slime; 1x Raigeki Break; 2x
+          Solemn Judgment
+Fusions:  3x Cyber End Dragon; 3x Cyber Twin Dragon; 3x Gatling Dragon
+---
+Deck: Emperor's Accomplice
+Monsters: 1x Barrel Dragon; 2x Blowback Dragon; 3x Cyber Dragon; 1x Cyber Jar;
+          2x Drillago; 2x Nanobreaker; 2x Proto-Cyber Dragon; 1x Reflect
+          Bounder; 2x The Dark - Hex-Sealed Fusion; 2x The Light - Hex-Sealed
+          Fusion
+Spells:   1x Emergency Provisions; 1x Heavy Storm; 1x Limiter Removal; 1x
+          Metamorphosis; 1x Mystical Space Typhoon; 2x Mystic Wok; 2x Nobleman
+          of Crossout; 2x Polymerization; 1x Pot of Greed; 1x Premature Burial
+Traps:    1x Call of the Haunted; 1x Ceasefire; 2x Metal Reflect Slime; 2x
+          Sakuretsu Armor; 2x Seven Tools of the Bandit; 1x The Spell Absorbing
+          Life
+Fusions:  3x Cyber End Dragon; 3x Cyber Twin Dragon; 3x Gatling Dragon
+---
+Deck: Emperor Glory
+Monsters: 2x Blowback Dragon; 3x Cyber Dragon; 1x Cyber Jar; 2x Cyber Phoenix;
+          1x Cyber-Stein; 1x Jinzo; 1x Magician of Faith; 1x Morphing Jar; 2x
+          Proto-Cyber Dragon; 1x Reflect Bounder; 2x The Light - Hex-Sealed
+          Fusion
+Spells:   1x Dark Hole; 2x Future Fusion; 1x Heavy Storm; 1x Lightning Vortex;
+          1x Limiter Removal; 1x Metamorphosis; 1x Mystical Space Typhoon; 2x
+          Nobleman of Crossout; 2x Overload Fusion; 1x Pot of Greed; 2x Power
+          Bond; 1x Premature Burial; 1x Swords of Revealing Light
+Traps:    1x Call of the Haunted; 2x Metal Reflect Slime; 1x Raigeki Break; 2x
+          Solemn Judgment
+Fusions:  3x Chimeratech Overdragon; 3x Cyber End Dragon; 3x Cyber Twin Dragon;
+          3x Gatling Dragon
+
+Character: #8 Vellian Crowler
+Card: Ancient Gear Castle
+Deck: Skill Leader (Beg)
+Monsters: 2x Battle Footballer; 3x Mechanicalchaser; 3x Robotic Knight; 2x
+          Ancient Gear Beast; 2x Ancient Gear Golem; 2x Ancient Gear Soldier;
+          1x Emes the Infinity; 2x Gear Golem the Moving Fortress; 2x
+          Searchlightman; 1x The Trojan Horse
+Spells:   2x Autonomous Action Unit; 1x Block Attack; 1x Confiscation; 1x
+          Heavy Storm; 1x Limiter Removal; 1x Monster Reincarnation; 1x
+          Mystical Space Typhoon; 1x Pot of Greed; 1x Premature Burial
+Traps:    1x Call of the Haunted; 2x Level Conversion Lab; 2x Rare Metalmorph;
+          1x Seven Tools of the Bandit; 1x Spell Shield Type-8; 3x Statue of
+          the Wicked; 2x Widespread Ruin
+Fusions:  None
+---
+Deck: Skill Leader (Int)
+Monsters: 3x Ancient Gear; 2x Ancient Gear Beast; 2x Ancient Gear Cannon; 2x
+          Ancient Gear Golem; 2x Ancient Gear Soldier; 1x Emes the Infinity; 2x
+          Gear Golem the Moving Fortress; 2x Heavy Mech Support Platform; 2x
+          The Trojan Horse
+Spells:   2x Ancient Gear Castle; 1x Ancient Gear Factory; 1x Confiscation; 1x
+          Heavy Storm; 1x Last Will; 1x Limiter Removal; 2x Machine
+          Duplication; 2x Magnet Circle LV2; 1x Monster Reincarnation; 1x
+          Mystical Space Typhoon; 1x Pot of Greed; 1x Premature Burial
+Traps:    1x Call of the Haunted; 2x Damage Condenser; 2x Seven Tools of the
+          Bandit; 2x Spell Shield Type-8; 2x Widespread Ruin
+Fusions:  None
+---
+Deck: Skill Leader (Adv)
+Monsters: 2x Ancient Gear Beast; 2x Ancient Gear Cannon; 2x Ancient Gear Golem;
+          2x Ancient Gear Soldier; 1x Emes the Infinity; 3x Gear Golem the
+          Moving Fortress; 2x Heavy Mech Support Platform; 3x The Trojan Horse
+Spells:   2x Ancient Gear Castle; 1x Ancient Gear Drill; 1x Autonomous Action
+          Unit; 1x Confiscation; 1x Heavy Storm; 1x Last Will; 1x Limiter
+          Removal; 1x Monster Reincarnation; 1x Mystical Space Typhoon; 1x Pot
+          of Greed; 1x Premature Burial; 2x Wave-Motion Cannon
+Traps:    1x Call of the Haunted; 2x Damage Condenser; 2x Seven Tools of the
+          Bandit; 2x Spell Shield Type-8; 2x Widespread Ruin
+Fusions:  None
+---
+Deck: Future Chancellor
+Monsters: 3x Ancient Gear Beast; 2x Ancient Gear Cannon; 3x Ancient Gear Golem;
+          2x Ancient Gear Soldier; 1x Emes the Infinity; 2x Gear Golem the
+          Moving Fortress; 2x Heavy Mech Support Platform; 2x The Trojan Horse
+Spells:   3x Ancient Gear Castle; 1x Autonomous Action Unit; 1x Confiscation;
+          1x Heavy Storm; 1x Last Will; 1x Limiter Removal; 1x Monster
+          Reincarnation; 1x Mystical Space Typhoon; 1x Pot of Greed; 1x
+          Premature Burial; 2x Wave-Motion Cannon
+Traps:    1x Call of the Haunted; 1x Damage Condenser; 2x Seven Tools of the
+          Bandit; 2x Spell Shield Type-8; 3x Widespread Ruin
+Fusions:  None
+---
+Deck: Medieval Murk
+Monsters: 2x Adhesive Explosive; 2x Ancient Gear Beast; 2x Ancient Gear Cannon;
+          1x Ancient Gear Golem; 3x Ancient Gear Soldier; 3x Blast Sphere; 2x
+          Searchlightman; 2x The Trojan Horse
+Spells:   2x Ancient Gear Castle; 1x Confiscation; 1x Heavy Storm; 1x Limiter
+          Removal; 1x Mystical Space Typhoon; 1x Pot of Greed; 1x Premature
+          Burial
+Traps:    1x Call of the Haunted; 1x Ceasefire; 2x Compulsory Evacuation
+          Device; 2x Damage Condenser; 3x Drop Off; 3x Time Seal; 3x Widespread
+          Ruin
+Fusions:  None
+---
+Deck: Tic-Toc Gears
+Monsters: 2x Ancient Gear Beast; 3x Ancient Gear Golem; 3x Green Gadget; 3x Red
+          Gadget; 3x Yellow Gadget
+Spells:   2x Ancient Gear Castle; 2x Brain Control; 1x Confiscation; 1x Dark
+          Hole; 1x Heavy Storm; 1x Last Will; 1x Limiter Removal; 1x Mystical
+          Space Typhoon; 2x Offerings to the Doomed; 1x Pot of Avarice; 1x Pot
+          of Greed; 1x Premature Burial; 2x Shield Crash
+Traps:    1x Call of the Haunted; 2x Sakuretsu Armor; 2x Seven Tools of the
+          Bandit; 2x Spell Shield Type-8; 2x Ultimate Offering
+Fusions:  None
+
+Character: #9 Lyman Banner
+Card: None
+Deck: Source-less Existence
+Monsters: 1x A Cat of Ill Omen; 1x Cobra Jar; 1x Copycat; 1x Cyber Jar; 1x Dark
+          Cat with White Tail; 1x Dice Jar; 1x Dimension Jar; 2x Grave
+          Protector; 1x Morphing Jar; 1x Morphing Jar #2; 1x Parasite Ticky
+Spells:   1x Book of Moon; 2x Chain Energy; 2x Emergency Provisions; 1x Fiend's
+          Sanctuary; 1x Heavy Storm; 1x Mystical Space Typhoon; 1x
+          Opti-Camouflage Armor; 1x Pot of Greed; 1x Riryoku; 1x Scapegoat; 2x
+          Stray Lambs; 2x Stumbling; 1x Swords of Revealing Light; 2x Toll
+Traps:    2x Anti-Spell Frangrance; 1x Chain Burst; 1x Clone Duplication; 1x
+          Curse of Darkness; 1x Magic Cylinder; 1x Magic Thorn; 2x Mask of
+          Restrict; 1x Physical Double; 1x Statue of the Wicked
+Fusions:  None
+---
+Deck: Finite Entity
+Monsters: 3x Cobra Jar; 3x Copycat; 1x Cyber Jar; 1x Morphing Jar; 2x Morphing
+          Jar #2; 3x The Tricky
+Spells:   1x Card Destruction; 3x Chain Energy; 2x Emergency Provisions; 1x
+          Heavy Storm; 1x Metamorphosis; 1x Mystical Space Typhoon; 2x
+          Opti-Camouflage Armor; 1x Pot of Greed; 1x Scapegoat; 1x Swords of
+          Revealing Light
+Traps:    2x Chain Burst; 2x Curse of Darkness; 1x Magic Cylinder; 1x Magic
+          Jammer; 2x Magical Thorn; 1x Seven Tools of the Bandit; 2x Solemn
+          Judgment; 2x Solemn Wishes
+Fusions:  1x Thousand-Eyes Restrict
+
+Character: #10 Atticus Rhodes
+Card: Red-Eyes Darkness Dragon
+Deck: Handsome Prince
+Monsters: 3x Vorse Raider; 2x Chiron the Mage; 3x Enraged Battle Ox; 2x
+          Exarion Universe; 3x Indomitable Fighter Lei Lei; 2x Lady Panther;
+          2x Mask of Darkness; 1x Mystical Knight of Jackal; 3x Panther
+          Warrior; 2x Pitch-Black Warwolf
+Spells:   1x Dark Hole; 2x Gaia Power; 1x Heavy Storm; 1x Mystical Space
+          Typhoon; 1x Pot of Greed; 1x Premature Burial; 1x Stray Lambs; 2x
+          Wild Nature's Release
+Traps:    1x Call of the Haunted; 1x Driving Snow; 2x Dust Tornado; 2x Light
+          of Intervention; 2x Solemn Judgment
+Fusions:  None
+---
+Deck: Dance Partner
+Monsters: 3x Vorse Raider; 2x Chiron the Mage; 3x Enraged Battle Ox; 3x
+          Indomitable Fighter Lei Lei; 2x Manticore of Darkness; 1x Mystical
+          Knight of Jackal; 2x Panther Warrior; 2x Pitch-Black Warwolf
+Spells:   1x Dark Hole; 2x Gaia Power; 1x Heavy Storm; 1x Mystical Space
+          Typhoon; 1x Pot of Greed; 1x Premature Burial; 2x Stray Lambs; 2x
+          Wild Nature's Release
+Traps:    1x Call of the Haunted; 1x Driving Snow; 2x Dust Tornado; 2x Light of
+          Intervention; 2x Solemn Judgment
+Fusions:  None
+---
+Deck: Escort Prince
+Monsters: 2x Chiron the Mage; 3x Enraged Battle Ox; 3x Exarion Universe; 3x
+          Indomitable Fighter Lei Lei; 2x Manticore of Darkness; 1x Mystical
+          Knight of Jackal; 2x Panther Warrior; 2x Pitch-Black Warwolf
+Spells:   1x Dark Hole; 2x Gaia Power; 1x Heavy Storm; 1x Mage Power; 1x
+          Mystical Space Typhoon; 1x Pot of Greed; 1x Premature Burial; 1x Rush
+          Recklessly; 2x Stray Lambs; 1x United We Stand; 2x Wild Nature's
+          Release
+Traps:    1x Call of the Haunted; 1x Driving Snow; 2x Dust Tornado; 2x Light of
+          Intervention; 2x Solemn Judgment
+Fusions:  None
+---
+Deck: Prince's Smile
+Monsters: 3x Vorse Raider; 3x Wolf Axewielder; 2x Chiron the Mage; 3x Enraged
+          Battle Ox; 2x Exarion Universe; 3x Indomitable Fighter Lei Lei; 2x
+          Lady Panther; 1x Mystical Knight of Jackal; 3x Panther Warrior; 2x
+          Pitch-Black Warwolf
+Spells:   1x Dark Hole; 2x Gaia Power; 1x Heavy Storm; 1x Mystical Space
+          Typhoon; 1x Pot of Greed; 1x Premature Burial; 2x Stray Lambs; 2x
+          Wild Nature's Release
+Traps:    1x Call of the Haunted; 1x Driving Snow; 2x Dust Tornado; 2x Light of
+          Intervention; 1x Solemn Judgment
+Fusions:  None
+---
+Deck: Blizzard Prince
+Monsters: 3x Chiron the Mage; 3x Enraged Battle Ox; 3x Exarion Universe; 3x
+          Indomitable Fighter Lei Lei; 2x Manticore of Darkness; 1x Mystical
+          Knight of Jackal; 3x Pitch-Black Warwolf
+Spells:   1x Dark Hole; 1x Heavy Storm; 1x Mage Power; 2x Megamorph; 1x
+          Mystical Space Typhoon; 1x Pot of Greed; 1x Premature Burial; 2x Rush
+          Recklessly; 1x Snatch Steal; 1x United We Stand; 2x Wild Nature's
+          Release
+Traps:    1x Call of the Haunted; 1x Judgment of Anubis; 2x Light of
+          Intervention; 1x Magic Jammer; 1x Sevent Tools of the Bandit; 2x
+          Solem Judgment
+Fusions:  None
+
+Character: #11 Camula
+Card: Vampire Genesis
+Deck: Immortal Ones
+Monsters: 2x Curse of Vampire; 1x Despair from the Dark; 1x Double Coston; 1x
+          Fear from the Dark; 1x Patrician of Darkness; 3x Pyramid Turtle; 2x
+          Spirit Reaper; 2x The Dark - Hex-Sealed Fusion; 2x Vampire Genesis;
+          2x Vampire Lady; 2x Vampire Lord
+Spells:   3x Book of Life; 2x Call of the Mummy; 2x Giant Trunade; 1x Heavy
+          Storm; 1x Illusion Gate; 1x Mystical Space Typhoon; 2x Overpowering
+          Eye; 1x Premature Burial; 2x Shield Crash
+Traps:    1x Call of the Haunted; 2x Magic Jammer; 2x Raigeki Break; 1x
+          Torrential Tribute
+Fusions:  3x Reaper on the Nightmare
+
+Character: #12 Tania
+Card: 3x Amazoness Arena
+Deck: Pride of the Amazon
+Monsters: 1x Amazon Archer; 2x Amazoness Blowpiper; 2x Amazoness Chainmaster;
+          2x Amazoness Fighter; 3x Amazoness Paladin; 3x Amazoness Swords
+          Woman; 2x Amazoness Tiger; 2x Giant Rat
+Spells:   3x Amazoness Arena; 2x Amazoness Spellcaster; 1x Heavy Storm; 1x
+          Mystical Space Typhoon; 1x Pot of Greed; 1x Scapegoat; 2x Shield
+          Crash; 2x Shrink
+Traps:    2x Amazoness Archers; 2x Blast with Chain; 2x Dramatic Rescue; 2x
+          Kunai with Chain; 2x Light of Intervention
+Fusions:  None
+
+Character: #13 Don Zaloog
+Card: 3x Dark Scorpion - Tragedy of Love
+Deck: Dark Scorpion Burglars
+Monsters: 2x Cliff the Trap Remover; 1x Cyber Jar; 2x Dark Scorpion - Chick the
+          Yellow; 1x Dark Scorpion - Gorg the Strong; 3x Dark Scorpion - Meanae
+          the Thorn; 3x Don Zaloog; 1x Exiled Force; 3x Golem Sentry; 1x Night
+          Assailant; 1x Sangan
+Spells:   2x Dark Scorpion - Tragedy of Love; 1x Lightning Vortex; 1x Mustering
+          of the Dark Scorpions; 1x Mystical Space Typhoon; 1x Pot of Greed; 1x
+          Premature Burial; 2x Reinforcement of the Army; 1x Snatch Steal; 1x
+          Timidity; 1x United We Stand
+Traps:    3x Begone, Knave!; 1x Call of the Haunted; 1x Dark Scorpion
+          Combination; 1x Dark Scorpion Retreat; 1x Needle Wall; 2x Robbin'
+          Goblin; 2x Sakuretsu Armor; 1x Trap Dustshoot
+Fusions:  None
+
+Character: #14 Abidos the Third
+Card: None
+Deck: Majesty
+Monsters: 3x Pharaoh's Servant; 3x Pharaoh's Protector; 2x Giant Axe Mummy; 2x
+          Guardian Sphinx; 3x Pyramid Turtle; 2x Royal Keeper; 1x Spirit of the
+          Pharaoh; 3x Spirit Reaper
+Spells:   3x Book of Life; 1x Heavy Storm; 1x Mystical Space Typhoon; 1x Pot of
+          Greed; 1x Premature Burial; 1x The Second Sarcophagus; 1x The Third
+          Sarcophagus; 2x Thousand Energy; 2x Tribute to the Doomed
+Traps:    1x Call of the Haunted; 1x Human-Wave Tactics; 3x The First
+          Sarcophagus; 1x The League of Uniform Nomenclature; 2x Tutan Mask
+Fusions:  None
+
+Character: #15 Titan
+Card: 3x Archfiend Matador
+Deck: Dark Duelist
+Monsters: 2x Archfiend Soldier; 2x Summoned Skull; 3x Darkbishop Archfiend; 1x
+          Infernalqueen Archfiend; 1x Shadowknight Archfiend; 2x Skull
+          Archfiend of Lightning; 2x Terrorking Archfiend; 3x Vilepawn
+          Archfiend
+Spells:   1x Archfiend's Oath; 2x Axe of Despair; 1x Heavy Storm; 1x Makiu; 1x
+          Mystical Space Typhoon; 3x Pandemonium; 1x Pot of Greed; 1x Premature
+          Burial; 2x The Puppet Magic of Dark Ruler
+Traps:    2x Archfiend's Roar; 2x Battle-Scarred; 1x Call of the Haunted; 2x
+          Hidden Soldiers; 2x Soul Demolition
+Fusions:  None
+---
+Deck: Dark Pillar
+Monsters: 3x Archfiend Soldier; 1x Summoned Skull; 2x Darkbishop Archfiend; 2x
+          Desrook Archfiend; 2x Shadowknight Archfiend; 2x Skull Archfiend of
+          Lightning; 2x Terrorking Archfiend; 2x Vilepawn Archfiend
+Spells:   2x Axe of Despair; 2x Checkmate; 2x Falling Down; 1x Heavy Storm; 1x
+          Mystical Space Typhoon; 3x Pandemonium; 1x Pot of Greed; 1x Premature
+          Burial; 1x The Puppet Magic of Dark Ruler
+Traps:    1x Archfiend's Roar; 2x Bark of Dark Ruler; 2x Battle-Scarred; 1x
+          Call of the Haunted; 1x Hidden Soldiers; 1x Soul Demolition
+Fusions:  None
+---
+Deck: Dark Duelist of Truth
+Monsters: 3x Archfiend Soldier; 1x Summoned Skull; 2x Infernalqueen Archfiend;
+          3x Shadowknight Archfiend; 2x Skull Archfiend of Lightning; 3x
+          Terrorking Archfiend; 3x Archfiend Matador
+Spells:   2x Axe of Despair; 3x Dark Arena; 2x Falling Down; 1x Heavy Storm; 1x
+          Mystical Space Typhoon; 1x Pot of Greed; 1x Premature Burial; 3x
+          Ritual of the Matador; 1x Archfiend's Roar; 2x Bark of Dark Ruler; 2x
+          Battle-Scarred; 1x Call of the Haunted; 1x Deck Devastation Virus; 2x
+          Final Attack Orders
+Fusions:  None
+
+Character: #16 Amnael
+Card: None
+Deck: Destruction Brings Life
+Monsters: 1x Cyber Jar; 3x D.D. Survivor; 3x Golden Homunculus; 3x Gren Maju da
+          Eiza; 3x Homunculus the Alchemic Being; 2x Magical Merchant; 1x
+          Morphing Jar; 2x Morphing Jar #2
+Spells:   3x Alchemic Kettle - Chaos Distill; 1x Card Destruction; 2x Chaos
+          End; 1x Chaos Greed; 1x Dark Hole; 2x Fiend's Sanctuary; 1x Heavy
+          Storm; 1x Mystical Space Typhoon; 1x Pot of Greed; 1x Premature
+          Burial; 1x Scapegoat; 1x Soul Release; 1x Swords of Revealing Light
+Traps:    1x Call of the Haunted; 2x Solemn Judgment; 2x Wall of Revealing
+          Light
+Fusions:  None
+---
+Deck: Beat of Eternity
+Monsters: 2x Banisher of the Light; 2x Banisher of the Radiance; 3x D.D.
+          Assailant; 3x D.D. Survivor; 1x D.D. Warrior Lady; 2x Helios - The
+          Primordial Sun; 2x Helios Duo Megistus; 1x Helios Tris Megistus
+Spells:   Card Destruction; 1x Chaos Greed; 1x Dark Hole; 3x Grand Convergence;
+          1x Heavy Storm; 1x Mystical Space Typhoon; 2x Nobleman of Crossout;
+          1x Pot of Greed; 1x Premature Burial; 1x Scapegoat; 1x Soul Release;
+          1x Swords of Revealing Light
+Traps:    1x Call of the Haunted; 1x Karma Cut; 3x Macro Cosmos; 2x Solemn
+          Judgment; 2x Wall of Revealing Light
+Fusions:  None
+
+Character: #17 Kagemaru
+Card: 1x Phantasmal Martyrs
+Deck: Phantasm's Pulse
+Monsters: 1x Cyber Jar; 3x Giant Germ; 3x Hamon, Lord of Striking Thunder; 1x
+          Morphing Jar; 3x Newdoria; 2x Raviel, Lord of Phantasms; 1x Sangan;
+          3x Wall of Illusion
+Spells:   2x Burning Land; 1x Dark Hole; 3x Ground Collapse; 1x Heavy Storm; 2x
+          Level Limit - Area B; 1x Lightning Vortex; 3x Messenger of Peace; 1x
+          Mystical Space Typhoon; 1x Pot of Greed; 2x Spell Absorption; 2x
+          Swords of Revealing Light; 2x Wave-Motion Cannon
+Traps:    1x Crush Card Virus; 2x Dust Tornado; 2x Raigeki Break
+Fusions:  None
+---
+Deck: Phantasm's Roar
+Monsters: 3x Giant Germ; 3x Newdoria; 2x Raviel, Lord of Phantasms; 1x Sangan;
+          3x Uria, Lord of Searing Flames; 3x Wall of Illusion
+Spells:   1x Card Destruction; 1x Dark Hole; 1x Lightning Vortex; 1x Mystical
+          Space Typhoon; 1x Pot of Greed; 1x Scapegoats
+Traps:    1x Crush Card Virus; 3x Fairy Box; 2x Judgment of Anubis; 3x Light of
+          Intervention; 3x Metal Reflect Slime; 3x Ordeal of a Traveler; 3x
+          Robbin' Goblin; 3x Solemn Wishes
+Fusions:  None
+
+Character: #18 Damon
+Card: Doron
+Deck: Soul Draw
+Monsters: 1x Doron; 1x Dorover; 1x Goblin Calligrapher; 2x Airknight Parshath;
+          2x Dark Mimic LV1; 2x Dekoichi the Battlechanted Locomotive; 3x Flash
+          Assailant; 2x Masked Sorcerer; 1x Morphing Jar; 2x Skelengel
+Spells:   1x Archfiend's Oath; 1x Card of Sanctity; 1x Dragged Down Into the
+          Grave; 2x Final Destiny; 1x Offerings to the Doomed; 1x Pot of
+          Avarice; 1x Pot of Greed; 2x Upstart Goblin
+Traps:    3x Corpse of Yata-Garasu; 2x Good Goblin Housekeeping; 3x Jar of
+          Greed; 1x Reckless Greed; 3x Reverse Trap
+Fusions:  None
+
+Character: #19 Jasmine
+Card: Harpies' Feather Duster
+Deck: Harpies' Dance
+Monsters: 3x Harpie Girl; 3x Harpie's Brother; 3x Birdface; 3x Cyber Harpie
+          Lady; 2x Harpie Lady Sisters; 2x Harpie's Pet Dragon
+Spells:   2x Cyber Shield; 2x Elegant Egotist; 2x Follow Wind; 1x Heavy Storm;
+          2x Mountain; 1x Mystical Space Typhoon; 1x Pot of Greed; 1x Premature
+          Burial; 2x Reload; 1x Swords of Revealing Light
+Traps:    1x Call of the Haunted; 2x Dust Tornado; 2x Gorgon's Eye; 2x Shadow
+          of Eyes; 2x Windstorm of Etaqua
+Fusions:  None
+---
+Deck: Harpie's Revolt
+Monsters: 3x Birdface; 3x Flying Kamakiri #1; 2x Garuda the Wind Spirit; 1x
+          Harpie Lady #1; 1x Harpie Lady #2; 1x Harpie Lady #3; 2x Harpie Lady
+          Sisters; 3x Harpie's Pet Baby Dragon; 2x Winged Sage Falcos
+Spells:   1x Dark Hole; 2x Elegant Egotist; 3x Harpies' Hunting Grounds; 1x
+          Heavy Storm; 1x Lightning Vortex; 1x Mystical Space Typhoon; 1x Pot
+          of Greed; 1x Premature Burial; 1x Snatch Steal; 1x Triange Ecstasy
+          Spark
+Traps:    1x Call of the Haunted; 3x Hysteric Party; 3x Icarus Attack; 2x
+          Mirror Wall; 2x Sakuretsu Armor
+Fusions:  3x Crimson Sunbird; 3x Punished Eagle; 3x Skullbird
+
+Character: #20 Mindy
+Card: Getsu Fuhma
+Deck: Hot Dude!
+Monsters: 2x Dark Magician; 1x Green Phantom King; 1x Harpie's Brother; 1x Neo
+          the Magic Swordsman; 2x Sealmaster Meisei; 3x Chain Thrasher; 1x
+          Cybernetic Magician; 1x Dark Magician Knight; 1x Fairy King
+          Truesdale; 1x Getsu Fuhma; 1x Kaibaman; 1x Mid Shield Gardna; 1x
+          Obnoxious Celtic Guard; 1x Rapid-Fire Magician; 1x Sand Gambler; 1x
+          Silpheed; 1x Sorcerer of Dark Magic; 1x Tactical Espionage Expert; 1x
+          Whirlwind Prodigy
+Spells:   3x Ante; 1x Dark Magic Attack; 1x Dark Magic Curtain; 2x Knight's
+          Title; 2x Talisman of Trap Sealing
+Traps:    1x Fairy's Hand Mirror; 1x Fiend's Hand Mirror; 2x Light of
+          Intervention; 2x Mirror Wall; 2x Talisman of Spell Sealing
+Fusions:  1x Alkana Knight Joker; 1x Dark Paladin; 1x Vermillion Sparrow
+---
+Deck: Totally Hot Dude!!
+Monsters: 1x Airknight Parshath; 1x Breaker the Magical Warrior; 1x D.D.
+          Survivor; 1x Getsu Fuhma; 1x Holy Knight Ishzark; 1x Mataza the
+          Zapper; 1x Mid Shield Gardna; 1x Mystic Swordsman LV2; 1x Mystic
+          Swordsman LV4; 1x Mystic Swordsman LV6; 1x Nanobreaker; 1x Obnoxious
+          Celtic Guard; 1x Rapid-Fire Magician; 1x Silent Swordsman LV3; 1x
+          Silent Swordsman LV5; 1x Silent Swordsman LV7; 1x Tactical Espionage
+          Expert; 1x Vampire Lord
+Spells:   3x Ante; 1x Dark Hole; 1x Heavy Storm; 2x Mistobody; 1x Mystical
+          Space Typhoon; 2x Nobleman of Crossout; 1x Premature Burial; 2x
+          Reinforcement of the Army; 1x Swords of Revealing Light; 2x The A.
+          Forces; 1x United We Stand
+Traps:    1x Call of the Haunted; 1x Fairy's Hand Mirror; 1x Fiend's Hand
+          Mirror; 2x Mirror Wall
+Fusions:  1x Alkana Knight Joker; 1x Dark Paladin; 1x Vermillion Sparrow
+
+Character: #21 Blair
+Card: 3x Maiden in Love (girl form)/Muka Muka (boy form)
+Deck: Serene Silence
+Monsters: 2x Doma the Angel of Silence; 2x Mystical Elf; 2x Apprentice
+          Magician; 2x Magician of Faith; 2x Royal Magical Library; 2x Silent
+          Insect; 3x Silent Magician LV4; 2x Silent Magician LV8; 3x Silent
+          Swordsman LV3; 3x Silent Swordsman LV5
+Spells:   1x Card Destruction; 2x Level Modulation; 2x Level Up!; 1x Mystical
+          Space Typhoon; 1x Pot of Greed; 1x Premature Burial; 2x Silent Fiend;
+          1x Swords of Revealing Light
+Traps:    1x Call of the Haunted; 2x Dark Spirit of the Silent; 2x Magician's
+          Circle; 1x Pitch-Black Power Stone
+Fusions:  None
+---
+Deck: The Power of Love
+Monsters: 2x Apprentice Magician; 1x Cyber Jar; 1x D.D. Warrior Lady; 2x
+          Magician of Faith; 3x Maiden in Love; 3x Shining Angel; 3x White
+          Magician Pikeru
+Spells:   3x Cupid Kiss; 1x Happy Marriage; 1x Mystical Space Typhoon; 1x Pot
+          of Greed; 1x Premature Burial; 1x Snatch Steal
+Traps:    3x Bottomless Trap Hole; 1x Call of the Haunted; 3x Defense Maiden;
+          3x Magician's Circle; 2x Solemn Wishes; 3x Spell Shield Type-8; 2x
+          The Spell Absorbing Life
+Fusions:  None
+
+Character: #22 Paradox Brothers - Para
+Card: Gate Guardian
+Deck: Wandering Gatekeeper
+Monsters: 1x Labyrinth Wall; 2x Arsenal Summoner; 2x Cannon Soldier; 3x Flying
+          Kamakiri #1; 1x Gate Guardian; 1x Girai Gumo; 2x Kazejin; 2x Mystic
+          Tomato; 2x The Dark - Hex-Sealed Fusion; 2x Whirlwind Prodigy
+Spells:   2x Brain Control; 1x Foolish Burial; 1x Heavy Storm; 1x Limiter
+          Removal; 1x Magical Dimension; 1x Mystical Space Typhoon; 2x
+          Polymerization; 1x Premature Burial; 1x Silent Fiend; 1x Snatch
+          Steal; 1x Soul Exchange; 1x The Warrior Returning Alive; 2x Tribute
+          Doll
+Traps:    1x Call of the Haunted; 2x Magic Jammer; 1x Solemn Judgment; 2x
+          Widespread Ruin
+Fusions:  3x Labyrinth Tank
+
+Character: #23 Paradox Brothers - Dox
+Card: Labyrinth Wall
+Deck: Drifting Gatekeeper
+Monsters: 1x Labyrinth Wall; 1x Jirai Gumo; 3x Kaiser Sea Horse; 3x Mother
+          Grizzly; 2x Sanga of the Thunder; 2x Spear Cretin; 1x Spirit Reaper;
+          2x Suijin; 2x Shaven Angler; 1x Wall of Illusion
+Spells:   1x A Legendary Ocean; 1x Axe of Despair; 2x Brain Control; 1x Foolish
+          Burial; 1x Heavy Storm; 1x Mystical Space Typhoon; 2x Nobleman of
+          Crossout; 1x Premature Burial; 1x Scapegoats; 1x Shrink; 1x Snatch
+          Steal; 2x Tribute Doll
+Traps:    1x Call of the Haunted; 2x Seven Tools of the Bandit; 1x Solemn
+          Judgment; 1x Soul Ressurection; 2x Widespread Ruin
+Fusions:  3x Labyrinth Tank
+
+Character: #24 Dark Magician Girl
+Card: None
+Deck: Magicians
+Monsters: 1x Dark Magician; 2x Apprentice Magician; 1x Breaker the Magical
+          Warrior; 2x Chaos Sorcerer; 3x Dark Magician Girl; 1x Dark Magician
+          of Chaos; 2x Magician of Faith; 3x Magician's Valkyria; 2x Old
+          Vindictive Magician; 3x Skilled Dark Magician; 1x Tsukuyomi
+Spells:   1x Dark Hole; 1x Dark Magician's Tome of Black Magic; 2x Magical
+          Dimension; 1x Metamorphosis; 1x Mystical Space Typhoon; 2x Nobleman
+          of Crossout; 1x Offerings to the Doomed; 1x Pot of Greed; 1x
+          Premature Burial; 1x Sage's Stone; 1x Scapegoat; 1x Snatch Steal; 1x
+          Swords of Revealing Light
+Traps:    2x Bottomless Trap Hole; 1x Call of the Haunted; 1x Crush Card Virus;
+          2x Magician's Circle
+Fusions:  1x Dark Paladin; 1x Sanwitch; 1x Skull Knight; 1x Thousand-Eyes
+          Restrict
+
+Character: #25 Jinzo
+Card: None
+Deck: Sacrificial Regenesis
+Monsters: 3x Armored Zombie; 3x D.D. Trainer; 1x Cyber Jar; 3x Emissary of the
+          Afterlife; 3x Fusilier Dragon, the Dual-Mode Beast; 1x Jinzo; 3x
+          Malice Doll of Demise; 1x Morphing Jar; 1x Reflect Bounder; 1x
+          Sangan; 3x Spirit Caller
+Spells:   2x Brain Control; 1x Dark Hole; 3x Ectoplasmer; 1x Mystical Space
+          Typhoon; 1x Pot of Greed; 1x Premature Burial; 1x Scapegoat; 1x
+          Snatch Steal; 1x Swords of Revealing Light
+Traps:    1x Call of the Haunted; 1x Crush Card Virus; 1x Mind Crush; 1x Mind
+          Haxorz
+Fusions:  None
+
+Character: #26 Sadie
+Card: None
+Deck: The Duel Has Begun!
+Monsters: 2x Bowganian; 2x Des Lacooda; 2x Lava Golem; 3x Solar Flare Dragon;
+          3x Stealth Bird; 2x Swarm of Locusts; 2x Swarm of Scarabs; 3x UFO
+          Turtle
+Spells:   1x Dark Hole; 2x Dark Room of Nightmare; 1x Heavy Storm; 2x Level
+          Limit - Area B; 2x Messenger of Peace; 1x Mystical Space Typhoon; 1x
+          Pot of Greed; 1x Premature Burial; 1x Swords of Revealing Light; 1x
+          Wave-Motion Cannon
+Traps:    1x Call of the Haunted; 2x Gravity Bind; 3x Nightmare Wheel; 2x
+          Solemn Judgment
+Fusions:  None
+
+Character: #27 Dorothy
+Card: None
+Deck: D.D.G.
+Monsters: 1x Amazon of the Seas; 1x Ancient Elf; 3x Ancient One of the Deep
+          Forest; 3x Beautiful Beast Trainer; 1x Beautiful Headhuntress; 1x
+          Curtain of the Dark Ones; 3x Dark Witch; 1x Enchanting Mermaid; 1x
+          Fairy Dragon; 1x Giant Soldier of Stone; 3x Gyakutenno Megami; 1x
+          Hibikime; 3x Ill Witch; 1x Lady of Faith; 3x LaMoon; 1x Mystical Elf;
+          1x Mystical Sheep #2; 3x Nekogal #2; 3x Orion the Battle King; 1x
+          Petit Angel; 3x Queen of Autumn Leaves; 3x Rainbow Marine Mermaid; 1x
+          Robolady; 1x Roboyarou; 3x Rock Spirit; 3x Spirit of the Winds; 3x
+          Succubus Knight; 3x Winged Egg of New Life; 3x Dark Magician Girl; 1x
+          Queen's Double; 1x Sangan; 1x Zone Eater
+Spells:   3x De-Fusion; 3x Fusion Gate; 3x Fusion Recovery; 3x Fusion Sage; 3x
+          Mooyan Curry; 3x Polymerization
+Fusions:  3x Aqua Dragon; 3x Empress Judge; 3x Fusionist; 3x Kamionwizard; 3x
+          Musician King; 3x Mystical Sand; 3x Rare Fish; 3x Sanwitch; 3x Super
+          Robolady; 3x Warrior of Tradition
+
+Character: #28 Slade Princeton
+Card: Divine Dragon Ragnarok
+Deck: Colossal Power
+Monsters: 3x Divine Dragon Ragnarok; 1x Hyozanryu; 3x Luster Dragon; 1x Luster
+          Dragon #2; 1x Cyber Dragon; 3x Lord of D.; 1x Morphing Jar; 2x Rancer
+          Dragonute; 1x Sangan; 3x The Dark - Hex Sealed Fusion
+Spells:   1x Card Destruction; 1x Dark Hole; 3x Dragon's Mirror; 1x Heavy
+          Storm; 1x Lightning Vortex; 2x Megamorph; 1x Mystical Space Typhoon;
+          2x Polymerization; 1x Pot of Greed; 1x Premature Burial; 1x Snatch
+          Steal; 2x Stamping Destruction; 1x Swords of Revealing Light; 1x
+          United We Stand
+Traps:    1x Call of the Haunted; 1x Crush Card Virus; 1x Dust Tornado; 1x
+          Magic Cylinder
+Fusions:  3x F.G.D.; 3x King Dragun
+
+Character: #29 Jagger Princeton
+Card: Lord of D.
+Deck: Rolling in Money
+Monsters: 1x Hyozanryu; 3x Luster Dragon; 1x Luster Dragon #2; 2x Meteor
+          Dragon; 3x Axe Dragonute; 1x Cyber Jar; 3x Lord of D.; 1x Morphing
+          Jar; 1x Sangan; 3x The Dark - Hex-Sealed Fusion
+Spells:   1x Card Destruction; 1x Dark Hole; 2x Dragon's Mirror; 1x Heavy
+          Storm; 1x Lightning Vortex; 1x Mystical Space Typhoon; 2x
+          Polymerization; 1x Pot of Greed; 1x Premature Burial; 1x Snatch
+          Steal; 3x Stamping Destruction; 1x Swords of Revealing Light; 1x
+          United We Stand
+Traps:    1x Call of the Haunted; 1x Crush Card Virus; 3x Dragon's Rage; 1x
+          Dust Tornado
+Fusions:  3x F.G.D.; 3x King Dragun; 3x Meteor B. Dragon
+
+Character: #30 Fonda Fontaine
+Card: Rescue Cat
+Deck: Cutie Deck
+Monsters: 3x Archfiend Marmot of Nefariousness; 2x Happy Lover; 2x Petit Angel;
+          2x Shining Friendship; 2x Catnipped Kitty; 1x Injection Fairy Lily;
+          2x Mecha-Dog Marron; 2x Milus Radiant; 3x Nimble Momonga; 2x
+          Outstanding Dog Marron; 2x Rescue Cat
+Spells:   2x Back to Square One; 2x Banner of Courage; 2x Messenger of Peace;
+          1x Swords of Revealing Light
+Traps:    2x Backup Soldier; 2x Enchanted Javelin; 2x Light of Intervention; 2x
+          Respect Play; 2x The League of Uniform Nomenclature
+Fusions:  None
+
+Character: #31 The Gambler
+Card: None
+Deck: Gamble
+Monsters: 3x Abare Ushione; 1x Barrel Dragon; 2x Blowback Dragon; 2x Goddess of
+          Whim; 2x Jirai Gumo; 2x Roulette Barrel; 3x Sand Gambler; 2x Sasuke
+          Samurai #4; 1x Time Wizard
+Spells:   1x Dangerous Machine Type-6; 1x Heavy Storm; 1x Mystical Space
+          Typhoon; 1x Polymerization; 1x Premature Burial; 3x Second Coin Toss;
+          1x Swords of Revealing Light
+Traps:    2x Blind Destruction; 1x Call of the Haunted; 2x Dice Re-Roll; 3x
+          Fairy Box; 2x Fiend Comedian; 2x Gamble
+Fusions:  2x Gatling Dragon
+
+Character: #32 Yasmin
+Card: None
+Deck: Gatekeeper's Deck
+Monsters: Cobraman Sakuzy; 3x Gravekeeper's Assailant; 2x Gravekeeper's
+          Cannonholder; 2x Gravekeeper's Chief; 1x Gravekeeper's Curse; 2x
+          Gravekeeper's Guard; 3x Gravekeeper's Spear Soldier; 3x Gravekeeper's
+          Spy; 1x Gravekeeper's Vassal; 1x Gravekeeper's Watcher
+Spells:   1x Heavy Storm; 1x Mage Power; 1x Monster Reincarnation; 1x Mystical
+          Space Typhoon; 3x Necrovalley; 1x Pot of Greed; 1x Premature Burial;
+          2x Royal Tribute; 2x The Reliable Guardian; 1x Tribute to the Doomed
+Traps:    1x Call of the Haunted; 2x Magic Jammer; 2x Ready for Intercepting;
+          2x Rite of Spirit
+Fusions:  None
+
+Character: #33 Nightshroud
+Card: None
+Deck: Masked Darkness Dragon
+Monsters: 3x Red-Eyes B. Dragon; 3x Masked Dragon; 3x Mirage Dragon; 3x Mystic
+          Tomato; 2x Red-Eyes B. Chick; 2x Red-Eyes Darkness Dragon; 3x Spear
+          Dragon; 1x Twin-Headed Behemoth
+Spells:   1x Burning Land; 2x Creature Swap; 1x Dark Hole; 1x Flint; 1x Heavy
+          Storm; 2x Inferno Fire Blast; 1x Mystical Space Typhoon; 1x Pot of
+          Greed; 1x Premature Burial; 3x Stamping Destruction
+Traps:    1x Call of the Haunted; 2x Dragon's Rage; 2x Solemn Judgment; 2x Soul
+          Resurrection
+Fusions:  None
+
+Character: #34 Mimicry
+Card: None
+Deck: State of Nothingness
+Monsters: 2x Ancient Lamp; 3x Copycat; 2x Des Koala; 2x Gyaku-Gire Panda; 2x
+          Jowls of Dark Demise; 1x Memory Crusher; 2x Princess of Tsurugi; 2x
+          The Agent of Force - Mars; 2x The Agent of Judgment - Saturn
+Spells:   2x Autonomous Action Unit; 2x Brain Control; 1x Enchanted Arrow; 1x
+          Pot of Greed; 2x Restructer Revolution; 1x Snatch Steal; 2x Spell
+          Economics; 2x The Sanctuary in the Sky
+Traps:    1x Ceasefire; 2x Draining Shield; 2x Graverobber; 2x Just Desserts;
+          2x Secret Barrel; 2x The Spell Absorbing Life
+Fusions:  None
+
+Character: #35 Wade
+Card: None
+Deck: Spellcaster's Savaki
+Monsters: 1x Dark Magician; 2x Apprentice Magician; 2x Blast Magician; 1x
+          Breaker the Magical Warrior; 1x Buster Blader; 1x Hannibal
+          Necromancer; 2x Magical Marionette; 2x Magical Plant Mandragola; 2x
+          Magician of Faith; 2x Royal Magical Library; 2x Skilled Dark
+          Magician; 2x Skilled White Magician
+Spells:   1x Card Destruction; 1x Dark Hole; 1x Mega Ton Magical Cannon; 1x
+          Mystical Space Typhoon; 2x Nobleman of Crossout; 2x Polymerization;
+          1x Pot of Greed; 1x Premature Burial; 1x Snatch Steal, 1x Swords of
+          Revealing Light
+Traps:    2x Bottomless Trap Hole; 1x Call of the Haunted; 1x Magical
+          Dimension; 2x Pitch-Black Power Stone; 2x Sakuretsu Armor; 2x Tower
+          of Babel
+Fusions:  3x Dark Paladin
+
+Character: #36 Georg
+Card: Fire Darts
+Deck: Mediocre Insect
+Monsters: 2x Anteatereatingant; 2x Chainsaw Insect; 3x Doom Dozer; 3x Giant
+          Rat; 2x Gigantes; 3x Howling Insect; 3x Man-Eater Bug; 2x Pinch
+          Hopper; 2x Saber Beetle; 3x Silent Insect
+Spells:   2x Big Bang Shot; 2x Creature Swap; 1x Dark Hole; 2x Gaia Power; 1x
+          Heavy Storm; 2x Megamorph; 1x Mystical Space Typhoon; 1x Pot of
+          Greed; 1x Premature Burial; 1x Snatch Steal
+Traps:    1x Call of the Haunted; 2x Solemn Judgment
+Fusions:  None
+
+Character: #37 Hose
+Card: None
+Deck: Flesh Daemon
+Monsters: 3x Dark Ruler Ha Des; 3x Giant Orc; 3x Goblin Elite Attack Force; 3x
+          Grave Protector; 1x Mefist the Infernal General; 1x Night Assailant;
+          2x The End of Anubis; 3x Wall of Illusion
+Spells:   3x Brain Control; 1x Dark Hole; 1x Giant Trunade; 1x Heavy Storm; 1x
+          Lightning Vortex; 2x Megamorph; 1x Mystical Space Typhoon; 1x Pot of
+          Avarice; 1x Pot of Greed; 1x Premature Burial
+Traps:    2x Bottomless Trap Hole; 1x Call of the Haunted; 1x Crush Card Virus;
+          2x Sakuretsu Armor; 2x Solemn Judgment
+Fusions:  None
+
+Character: #38 Dean
+Card: None
+Deck: Fiery Teacher
+Monsters: 3x Bountiful Artemis; 3x Dark Ruler Vandalgyon; 3x Kelbek; 2x
+          Magician of Faith; 1x Marshmallon; 1x Mask of Darkness; 1x Morphing
+          Jar; 1x Night Assailant; 2x Voltanis the Adjudicator
+Spells:   1x Dark Hole; 1x Heavy Storm; 1x Lightning Vortex; 1x Mystical Space
+          Typhoon; 2x Nobleman of Crossout; 1x Pot of Greed; 1x Premature
+          Burial
+Traps:    1x Call of the Haunted; 1x Curse of Royal; 1x Curse of the Forbidden
+          Spell; 2x Divine Wrath; 2x Forced Back; 1x Judgment of Anubis; 2x
+          Negate Attack; 3x Solemn Judgment; 2x Spell Shield Type-8; 2x
+          Synthetic Seraphim
+Fusions:  None
+
+Character: #39 Lioside
+Card: None
+Deck: Winning Ceremony
+Monsters: 2x Chaos Sorcerer; 2x Magician of Faith; 3x Manju of the Ten Thousand
+          Senju of the Thousand Hands; 3x Sonic Bird; 3x Dark Master - Zorc; 3x
+          Demise, King of Armageddon; 2x Ruin, Queen of Oblivion
+Spells:   1x Card Destruction; 3x Contract with the Abyss; 1x Dark Hole; 3x End
+          of the World; 1x Heavy Storm; 1x Mystical Space Typhoon; 1x Pot of
+          Greed; 1x Premature Burial; 1x Sebek's Blessing; 1x Snatch Steal
+Traps:    1x Call of the Haunted; 2x Dark Coffin; 2x Statue of the Wicked
+Fusions:  None
+
+Character: #40 Gillian
+Card: Skull Servant
+Deck: Essential Basics
+Monsters: 2x Amphibian Beast; 1x Aqua Madoor; 2x Bolt Penguin; 2x Fiend Kraken;
+          2x Flying Penguin; 1x Gagagigo; 1x Giant Red Seasnake; 2x Humanoid
+          Slime; 2x Jellyfish; 2x Kappa Avenger; 1x Night Lizard; 1x Sea
+          Serpent Warrior of Darkness; 1x Waterdragon Fairy; 1x Cannonball
+          Spear Shellfish; 1x Maiden of the Aqua; 1x Mother Grizzly; 1x
+          Nightmare Penguin; 1x Orca Mega-Fortress of Darkness; 1x Star Boy; 1x
+          Torpedo Fish; 1x Yomi Ship
+Spells:   1x Back to Square One; 1x Dian Keto the Cure Master; 1x Giant
+          Trunade; 1x Nightmare's Steelcage; 1x Power of Kaishin; 1x Salvage;
+          1x Share the Pain; 1x Steel Shell; 1x Stim-Pack; 1x Umi
+Traps:    1x Divine Wrath; 1x Dust Tornado; 1x Negate Attack; 1x Waboku
+Fusions:  None
+
+Character: #41 KENYoU
+Card: Mushroom Man
+Deck: The Mushroom Man
+Monsters: 3x Bokoichi the Freightening Car; 2x Earthbound Spirit; 3x Jerry
+          Beans Man; 3x Mushroom Man; 3x Togex; 1x Anteatereatingant; 3x
+          Crimson Ninja; 3x Dekoichi the Battlechanted Locomotive; 3x Karate
+          Man; 3x Mushroom Man #2
+Spells:   1x Final Flame; 3x Mooyan Curry; 1x Rain of Mercy
+Traps:    3x Blast Held by a Tribute; 1x Michizure; 1x Penalty Game!; 1x Rope
+          of Life; 1x Shadow of Eyes; 1x Spellbinding Circle; 1x The Emperor's
+          Holiday; 1x Two-Pronged Attack
+Fusions:  None
+
+Character: #42 Moses
+Card: Space Mambo
+Deck: Healing Boom
+Monsters: 2x Dunames Dark Witch; 2x Maiden of the Moonlight; 3x Mystical Elf;
+          2x Absorbing Kid From the Sky; 2x Magician of Faith; 3x Nimble
+          Momonga; 3x Shining Angel
+Spells:   2x Cestus of Dagla; 1x Soul Absorption; 3x Spell Absorption
+Traps:    2x Draining Shield; 3x Enchanted Javelin; 3x Gift of the Mystical
+          Elf; 3x Option Hunter; 2x Ray of Hope; 1x Solar Ray; 2x Solemn
+          Wishes; 1x Waboku
+Fusions:  None
+
+Character: #43 Terence
+Card: Neo the Magic Swordsman
+Deck: Fare Play
+Monsters: 3x Battle Ox; 2x Great Angus; 2x Mad Dog of Darkness; 3x Mystic
+          Horseman; 2x Nin-Ken Dog; 1x Skull Dog Marron; 1x Slot Machine; 2x
+          Sonic Duck; 1x Stone D.; 2x Vorse Raider; 2x Wolf Axwielder; 2x Beserk
+          Gorilla; 3x Ceremonial Bell
+Spells:   2x Dark Factory of Mass Production; 2x Heart of the Underdog; 3x
+          Polymerization; 1x Re-Fusion; 2x Two-Man Cell Battle
+Traps:    2x Arsenal Robber; 2x Respect Play
+Fusions:  3x Rabid Horseman
+
+Character: #44 Ivan
+Card: Giganto
+Deck: My Fairyland
+Monsters: 3x Fairy of the Fountain; 3x Fairy's Gift; 2x Rock Spirit; 3x Spirit
+          of the Books; 2x Spirit of the Mountain; 2x Spirit of the Winds; 2x
+          Aqua Spirit; 3x Dancing Fairy; 3x Dreamsprite; 2x Fairy King
+          Truesdale; 2x Garuda the Wind Spirit; 3x Prickle Fairy; 3x Raging
+          Flame Sprite; 3x Spirit of Flames; 3x Spirit of the Pot of Greed; 2x
+          The Rock Spirit
+Spells:   3x Elf's Light; 1x Fairy of the Spring
+Traps:    None
+Fusions:  None
+
+Character: #45 Giry
+Card: Giant Mech-Soldier
+Deck: Almighty Queen
+Monsters: 3x Beautiful Headhuntress; 3x Hibikime; 3x Kanan the Swordmistress;
+          3x Protector of the Throne; 3x Sonic Maid; 3x Succubus Knight; 3x
+          Vishwar Randi; 3x Invader of the Throne; 3x Princess of Tsurugi; 3x
+          Queen's Double; 3x The Earth - Hex-Sealed Fusion
+Spells:   3x Heart of the Underdog; 3x Polymerization; 3x The A. Forces
+Traps:    None
+Fusions:  3x Empress Judge; 3x Warrior of Tradition
+
+Character: #46 Michael
+Card: Neckhunter
+Deck: Total Destruction
+Monsters: 3x Adhesive Explosive; 3x Blast Sphere; 3x Bombardment Beetle; 1x
+          Jowgen the Spiritualist; 3x Kryuel; 3x Man-Eater Bug; 3x Newdoria;
+          2x Nobleman-Eater Bug; 3x Old Vindictive Magician; 2x Steel
+          Scorpion; 3x Yomi Ship
+Spells:   1x Acid Rain; 1x Eradicating Aerosol; 1x Eternal Rest; 1x Exile of
+          the Wicked; 1x Fissure; 1x Hammer Shot; 1x Last Day of Witch; 1x
+          Smashing Ground; 1x Special Hurricane; 1x Warrior Elimination
+Traps:    2x Cthonian Blast; 3x Michizure; 1x Really Eternal Rest
+Fusions:  None
+
+Character: #47 Taku
+Card: Rock Spirit
+Deck: Roaring Nights
+Monsters: 3x Axe Raider; 2x Jack's Knight; 2x M-Warrior #1; 2x M-Warrior #2;
+          3x Queen's Knight; 3x Gearfried the Iron Knight; 3x Gearfried the
+          Swordmaster; 1x Gilford the Legend; 1x Gilford the Lightning; 3x
+          King's Knight
+Spells:   1x Divine Sword - Phoenix Blade; 1x Fusion Sword Murasame Blade; 1x
+          Legendary Sword; 1x Lightning Blade; 3x Polymerization; 2x
+          Reinforcement of the Army; 3x Release Restraint; 1x Sword of Dark
+          Destruction; 1x The Warrior Returning Alive
+Traps:    2x A Hero Emerges; 1x Backup Soldier
+Fusions:  3x Alkana Knight Joker; 3x Karbonala Warrior
+
+Character: #48 Bawnji
+Card: None
+Deck: Zombie Ressurection
+Monsters: 3x Dokuroizo the Grim Reaper; Fire Reaper; 3x Skull Servant; 3x The
+          13th Grave; 3x The Wandering Doomed; 3x King of Skull the Servants;
+          3x Spirit Caller; 3x The Dark - Hex-Sealed Fusion
+Spells:   3x Book of Life; 2x Miracle Dig; 3x Polymerization; 1x Premature
+          Burial; 3x Silent Fiend
+Traps:    2x Blasting the Ruins; 1x Call of the Haunted; 3x Human-Wave Tactics;
+          3x Soul Resurrection
+Fusions:  3x Flame Ghost; 3x Zombie Warrior
+
+Character: #49 Walter
+Card: None
+Deck: Envoy from Another Planet
+Monsters: 3x Great Angus; 3x Alien Grey; 3x Alien Hunter; 2x Alien Mother; 3x
+          Alien Skull; 3x Alien Warrior; 2x Cosmic Horror Gangi'el
+Spells:   2x Autonomous Action Unit; 3x Brain Control; 1x Final Destiny
+Traps:    2x Beast Soul Swap; 2x Blind Destruction; 3x Brainwashing Beam; 3x
+          Crop Circles; 2x Micro Ray; 3x Orbital Bombardment
+Fusions:  None
+
+Character: #50 Hayden
+Card: Emergency Provisions
+Deck: Ultimate Ninja
+Monsters: 2x Armed Ninja; 2x Crimson Ninja; 3x D.D. Scout Plane; 2x Lady Ninja
+          Yae; 3x Ninja Grandmaster Sasuke; 3x Strike Ninja; 3x Ultimate Insect
+          LV3; 2x Ultimate Insect LV5; 1x Ultimate Insect LV7; 2x White Ninja
+Spells:   3x Fuhma Shuriken; 1x Insect Imitation; 2x Reinforcement of the Army;
+          2x The Warrior Returning Alive
+Traps:    2x Michizure; 2x Ninjitsu Art of Decoy; 2x Ninjitsu Art of
+          Transformation; 2x Ready For Intercepting; 1x Waboku
+Fusions:  None
+
+Character: #51 Rei
+Card: Battle Warrior
+Deck: Ruler of Machines
+Monsters: 3x Cyber Soldier; 3x Mechanicalchaser; 3x Robotic Knight; 3x Cannon
+          Soldier; 3x Heavy Mech Support Platform; 2x Machine King; 3x Machine
+          King Prototype; 3x Mystic Tomato; 1x Perfect Machine King
+Spells:   2x 7 Completed; 1x Autonomous Action Unit; 2x Machine Coversion
+          Factory; 1x Machine Duplication
+Traps:    2x Blind Destruction; 2x Covering Fire; 2x Metalmorph; 2x Rare
+          Metalmorph; 2x Roll Out!
+Fusions:  None
+
+Character: #52 Zanny
+Card: None
+Deck: Trap Runner
+Monsters: 3x Mask of Darkness; 3x Mystical Beast Serket
+Spells:   3x Cathedral of Nobles
+Traps:    1x Calamity of the Wicked; 3x Corpse of Yata-Garasu; 3x Dimension
+          Wall; 3x Embodiment of Apophis; 2x Good Goblin Housekeeping; 3x Jar
+          of Greed; 1x Magic Cylinder; 3x Metal Reflect Slime; 3x Seven Tools
+          of the Bandit; 3x Skull Zoma; 3x Statue of the Wicked; 3x Stronghold
+Fusions:  1x Thousand-Eyes Restrict
+
+Character: #53 Nathan
+Card: Yashinoki
+Deck: Spatiotemporal War
+Monsters: 3x Gradius; 3x Ground Attacker Bugroth; 2x B.E.S. Covered Core;
+          2x B.E.S. Crystal Core; 2x B.E.S. Tetran; 2x Big Core; 2x Gradius'
+          Option; 3x King of the Swamp; 2x Manticore of Darkness; 3x Victory
+          Viper XX03
+Spells:   3x A Legendary Ocean; 1x Boss Rush; 2x Cost Down; 2x Dark Core; 3x
+          Polymerization; 1x Power Capsule; 1x Premature Burial
+Traps:    1x Call of the Haunted; 2x Option Hunter
+Fusions:  3x Amphibious Bugroth
+
+Character: #54 Alvaro
+Card: Royal Guard
+Deck: Evolving Threat
+Monsters: 3x Petit Moth; 3x Cocoon of Evolution; 3x Gokipon; 2x Great Moth;
+          3x Howling Insect; 2x Larvae Moth; 2x Perfectly Ultimate Greath
+          Moth; 3x Pinch Hopper
+Spells:   3x Chorus of Sanctuary; 2x Monster Reincarnation; 2x Shrink; 3x The
+          Reliable Guardian; 3x Yellow Luster Shield
+Traps:    3x Castle Walls; 3x Light of Intervention
+Fusions:  None
+Side:     1x Behemoth the King of All Animals; 1x Big-Tusked Mammoth; 1x Sand
+          Moth
+
+Character: #55 Rio
+Card: Harpie's Brother
+Deck: Back of a Front
+Monsters: 2x 8-Claws Scorpion; 2x Cobraman Sakuzy; 2x Des Lacooda; 2x Fushioh
+          Richie; 2x Giant Axe Mummy; 2x Golem Sentry; 2x Great Dezard; 2x
+          Great Spirit; 2x Guardian Statue; 2x Medusa Worm; 2x Mid Shield
+          Gardna; 2x Moai Interceptor Cannons; 2x Royal Keeper; 2x Stealth
+          Bird; 2x Swarm of Locusts; 2x Swarm of Scarabs; 2x Wandering Mummy
+Spells:   3x Chorus of Sanctuary; 2x Shifting Shadows; 3x The Reliable
+          Guardian; 2x Yellow Luster Shield
+Traps:    1x Curse of Anubis
+Fusions:  None
+
+Character: #56 Tryston
+Card: None
+Deck: Clown Brigade
+Monsters: 2x Clown Zombie; 2x Masked Clown; 2x Ryu-Kishin; 2x Ryu-Kishin
+          Powered; 3x Saggi the Dark Clown; 2x Whiptail Crow; 2x Wood Clown;
+          3x Crass Clown; 3x Dream Clown; 3x Peten the Dark Clown; 3x
+          Ryu-Kishin Clown; 3x The Dark - Hex-Sealed Fusion
+Spells:   2x Heart of the Underdog; 3x Polymerization; 2x Reinforcement of
+          the Army
+Traps:    3x Fiend Comedian
+Fusions:  3x Barox; 3 Bickuribox
+
+Character: #57 Loggy
+Card: None
+Deck: Mysterious Masquerade
+Monsters: 2x Amazon of the Seas; 3x Grand Tiki Elder; 2x Gruesome Goo; 3x
+          Melchid the Four-Face Beast; 3x Sea Kamen; 3x Mask of Darkness; 3x
+          Masked Sorcerer; 3x The Masked Beast
+Spells:   3x Curse of the Masked Beast; 3x Mask of Brutality; 3x Mask of
+          Dispel; 3x Mask of the Accursed; 3x Polymerization
+Traps:    2x Mask of Restrict; 3x Mask of Weakness
+Fusions:  3x Man-Eating Shark
+
+Character: #58 Kura
+Card: None
+Deck: Steel Beauty
+Monsters: 3x Crawling Dragon #2; 3x Enchanting Mermaid; 3x Mystical Sheep #2;
+          3x Robolady; 3x Roboyarou; 3x Two-Headed King Rex; 3x Blast Juggler;
+          3x Rare Metal Dragon; 3x The Earth - Hex-Sealed Fusion
+Spells:   3x Polymerization; 3x Raregold Armor; 2x Re-Fusion
+Traps:    2x Hidden Soldiers; 2x Monster Relief; 3x Rare Metalmorph
+Fusions:  3x Bracchio-Raidus; 3x Cyber Saurus; 3x Fusionist; 3x Rare Fish; 3x
+          Super Robolady; 3x Super Roboyarou
+
+Character: #59 Aite
+Card: None
+Deck: Halloween Corpse
+Monsters: 2x Armored Zombie; 2x Blue-Eyed Silver Zombie; 2x Clown Zombie; 3x
+          Dragon Zombie; 2x Mech Mole Zombie; 3x The Snake Hair; 2x
+          Three-Legged Zombies; 2x Castle of Dark Illusions; 2x Decayed
+          Commander; 2x Goblin Zombie; 2x Molten Zombie; 2x Pumpking the King
+          of Ghosts; 2x Reborn Zombie; 2x Return Zombie; 3x The Dark -
+          Hex-Sealed Fusion; 2x Zombie Tiger
+Spells:   3x Book of Life; 3x Polymerization; 2x Violet Crystal
+Traps:    2x Robbin' Zombie
+Fusions:  3x Great Mammoth of Goldfine; 3x Skelegon
+
+Character: #60 Sigthor
+Card: The Graveyard in the Fourth Dimension
+Deck: Third Dragon
+Monsters: 3x Alligator's Sword; 2x Amazon of the Seas; 3x Baby Dragon; 3x Dark
+          Blade; 3x Fairy Dragon; 3x Firegrass; 3x Petit Dragon; 3x Winged
+          Dragon, Guardian of the Fortress #1; 3x Kiryu; 3x Pitch-Dark Dragon;
+          2x Time Wizard; 2x Zone Eater
+Spells:   3x Fusion Gate; 3x Heart of the Underdog
+Traps:    3x Roll Out!
+Fusions:  3x Alligator's Sword Dragon; 3x Aqua Dragon; 3x Dark Blade the Dragon
+          Knight; 3x Darkfire Dragon; 3x Kaiser Dragon; 3x Thousand Dragon
+
+Character: #61 Joshua
+Card: Mataza the Zapper
+Deck: Samurai Spirit
+Monsters: 3x Darkfire Soldier #2; 3x Hero of the East; 2x Kagemusha of the
+          Blue Flame; 3x Masaki the Legendary Swordsman; 1x Zanki; 2x King of
+          the Swamp; 2x Mataza the Zapper; 1x Mirage Knight; 3x Tenkabito
+          Shien; 1x Total Defense Shogun
+Spells:   1x Armed Changer; 1x Banner of Courage; 3x Fusion Sword Murasame
+          Blade; 1x Last Will; 2x Order to Charge; 2x Polymerization; 1x Pot
+          of Greed; 1x Premature Burial; 2x Reinforcement of the Army; 1x
+          Shien's Spy; 3x The A. Forces
+Traps:    1x Call of the Haunted
+Fusions:  3x Dark Flare Knight; 3x Flame Swordsman
+
+Character: #62 Hiro
+Card: Unknown
+Deck: Horror of Black Light
+Monsters: 3x Giant Flea; 3x Gokibore; 2x Korogashi; 2x Cockroach Knight; 3x
+          Gokipon; 3x Parasite Paracide; 2x Parasitic Ticky
+Spells:   3x Book of Taiyou; 3x Eradicating Aerosol; 3x Insect Barrier; 3x
+          Jade Insect Whistle; 2x Multiplication of Ants; 3x Nightmare's
+          Steelcage; 1x The Shallow Grave
+Traps:    3x Desert Sunlight; 3x Waboku
+Fusions:  None
+
+Character: #63 Laurence
+Card: Unknown
+Deck: Dangerous Pair
+Monsters: 3x D.D. Trainer; 3x Coach Goblin; 3x D.D. Crazy Beast; 3x Giant Orc;
+          3x Goblin of Greed; 3x Second Goblin
+Spells:   2x Dark Factory of Mass Production; 3x Goblin Thief; 1x Jar Robber;
+          1x Pot of Greed; 1x Second Coin Toss; 2x Upstart Goblin
+Traps:    1x Appropriate; 1x Bubble Crash; 2x Gamble; 3x Goblin out of the
+          Frying Pan; 2x Good Goblin Housekeeping; 1x Heavy Slump; 2x Jar of
+          Greed
+Fusions:  None
+
+Character: #64 Khadim
+Card: None
+Deck: Royal Revolution
+Monsters: 3x Oppressed People; 3x People Running About; 3x United Resistance;
+          3x Elephant Statue of Blessing; 3x Elephant Statue of Disaster
+Spells:   1x Ballista of Rampart Smashing; 1x Confiscation; 2x Dark Room of
+          Nightmare; 1x Inspection; 3x Nightmare's Steelcage; 2x Restructor
+          Revolution; 3x Toll; 1x United We Stand
+Traps:    1x Begone, Knave!; 1x Conscription; 2x Huge Revolution; 2x Nightmare
+          Wheel; 2x Rock Bombardment; 2x Royal Surrender; 1x Tragedy
+Fusions:  None
+
+Character: #65 Shannon
+Card: The Emperor's Holiday
+Deck: World of Insects
+Monsters: 3x Girochin Kuwagata; 3x Hercules Beetle; 3x Kuwagata A; 3x Howling
+          Insect; 3x King of the Swamp; 2x Saber Beetle; 3x Javelin Beetle
+Spells:   2x Fulfillment of the Contract; 2x Gaia Power; 2x Insect Armor with
+          Laser Cannon; 2x Insect Imitation; 3x Javelin Beetle Pact; 2x Laser
+          Cannon Armor; 3x Polymerization; 1x Premature Burial; 2x Re-Fusion
+Traps:    1x Call of the Haunted
+Fusions:  3x Kwagar Hercules
+
+Character: #66 Yan
+Card: Magical Explosion
+Deck: Heaven and Hell
+Monsters: 3x Warrior of Zera; 3x Archlord Zerato; 2x Magician of Faith; 3x
+          Manju of the Ten Thousand Hands; 3x Mazera DeVille; 3x Pandemonium
+          Watchbear; 3x Senju of the Thousand Hands; 3x Zera the Mant
+Spells:   2x Fulfillment of the Contract; 1x Mystical Space Typhoon; 3x
+          Pandemonium; 1x Pot of Greed; 1x Premature Burial; 2x Reinforcement
+          of the Army; 3x Terraforming; 3x The Sanctuary in the Sky; 2x The
+          Warrior Returning Alive; 3x Zera Ritual
+Traps:    1x Call of the Haunted
+Fusions:  None
+
+Character: #67 Faty
+Card: Viser Des
+Deck: Wing Beasts' Scherzo
+Monsters: 3x Blue-Winged Crown; 3x Faith Bird; 3x Niwatori; 3x Skull Red Bird;
+          3x Takuhee; 3x Temple of Skulls; 3x Tyhone
+Spells:   1x Dark Hole; 3x Fusion Gate; 2x Fusion Weapon; 3x Heart of the
+          Underdog; 1x Heavy Storm; 1x Lightning Vortex; 1x Mystical Space
+          Typhoon; 2x Non-Spellcasting Area; 1x Pot of Greed; 1x Premature
+          Burial; 2x Re-Fusion
+Traps:    1x Call of the Haunted; 2x Curse of Anubis
+Fusions:  3x Crimson Sunbird; 3x Mavelus; 3x Punished Eagle; 3x Skullbird
+
+Character: #68 Craig
+Card: Cosmo Queen
+Deck: The SF Set
+Monsters: 3x Commander Covington; 3x Giant Rat; 3x Machiners Defender; 1x
+          Machiners Force; 3x Machiners Sniper; 3x Machiners Soldier
+Spells:   2x Gaia Power; 1x Heavy Storm; 1x Limiter Removal; 2x Mistobody; 1x
+          Mystical Space Typhoon; 3x Nightmare's Steelcage; 2x Nobleman of
+          Crossout; 1x Pot of Greed; 1x Premature Burial; 1x Swords of
+          Revealing Light
+Traps:    2x Bottomless Trap Hole; 1x Call of the Haunted; 2x Dust Tornado; 2x
+          Sakuretsu Armor; 2x Widespread Ruin
+Fusions:  None
+
+Character: #69 Pipin
+Card: Shadow Ghoul
+Deck: Fortress of Fists
+Monsters: 3x Chu-Ske the Mouse Fighter; 3x Millenium Shield; 3x Legendary
+          Jujitsu Master; 3x Master Monk; 3x Monk Fighter
+Spells:   2x Canyon; 1x Heavy Storm; 3x Kaminote Blow; 3x Legendary Black Belt;
+          1x Mystical Space Typhoon; 1x Pot of Avarice; 1x Premature Burial; 3x
+          Shield Crash; 3x Smashing Ground; 2x The Shallow Grave
+Traps:    1x Call of the Haunted; 3x Rock Bombardment; 3x Waboku
+Fusions:  None
+
+Character: #70 Deron
+Card: None
+Deck: Deron Special
+Monsters: 1x Aussa the Earth Charmer; 1x D.D. Warrior Lady; 1x Dark Magician
+          Girl; 2x Ebon Magician Curran; 1x Eria the Water Charmer; 1x
+          Familiar-Possessed - Aussa; 1x Familiar-Possessed - Eria; 1x
+          Familiar-Possessed - Hiita; 1x Familiar-Possessed - Wynn; 1x Hiita
+          the Fire Charmer; 1x Injection Fairy Lily; 1x Magician of Faith; 3x
+          Magician's Valkyria; 1x Princess Curran; 1x Princess Pikeru; 1x
+          Thunder Nyan Nyan; 2x White Magician Pikeru; 1x Wynn the Wind
+          Charmer; 1x Elemental Mistress Doriado
+Spells:   1x Creature Swap; 1x Doriado's Blessing; 1x Mage Power; 1x Magical
+          Dimension; 1x Magician's Unite; 1x Mystical Space Typhoon; 1x Pot of
+          Greed; 1x Smashing Ground; 2x Trial of the Princesses
+Traps:    1x A Rival Appears!; 2x Dust Tornado; 1x Magic Cylinder; 1x
+          Magician's Circle; 1x Raigeki Break; 1x Sakuretsu Armor
+Fusions:  None
+
+Character: #71 Enzo
+Card: Big Core
+Deck: Living It Up
+Monsters: 1x Aqua Madoor; 1x Elemental Hero Clayman; 1x Giant Soldier of Stone;
+          1x Island Turtle; 1x Mystical Elf; 1x Skull Dog Marron; 1x Cure
+          Mermaid; 2x Dancing Fairy; 1x Destiny Hero - Defender; 1x Fire
+          Princess; 1x Morphing Jar; 3x Nimble Momonga; 3x Skull-Mark Ladybug;
+          1x White Magician Pikeru
+Spells:   1x Blessings of the Nile; 1x Dark Hole; 3x Dian Keto the Cure Master;
+          1x Goblin Thief; 1x Heavy Storm; 1x Mystical Space Typhoon; 3x Poison
+          of the Old Man; 1x Pot of Greed; 3x Soul of the Pure; 1x Swords of
+          Revealing Light
+Traps:    1x Des Counterblow; 3x Draining Shield; 1x Elemental Recharge; 1x
+          Magic Cylinder; 3x Numinous Healer; 1x Nutrient Z; 3x Solemn Wishes;
+          3x Trap Hole
+Fusions:  None
+
+Character: #72 Swin
+Card: None
+Deck: Absolute Spell Defense
+Monsters: 2x Giant Red Seasnake; 2x Catapult Turtle; 3x Deepsea Warrior; 2x
+          Guardian Kay'est; 1x Maiden of the Aqua; 3x Mother Grizzly; 2x
+          Nightmare Penguin; 2x Penguin Soldier; 1x Star Boy; 3x The Legendary
+          Fisherman; 1x Tribe-Infecting Virus
+Spells:   3x A Legendary Ocean; 1x Dark Hole; 2x Level Limit - Area B; 1x
+          Lightning Vortex; 3x Messenger of Peace; 1x Mystical Space Typhoon;
+          1x Pot of Greed; 1x Salvage; 1x Terraforming; 2x The Warrior
+          Returning Alive
+Traps:    1x Call of the Haunted; 2x Spirit Barrier; 1x Torrential Tribute
+Fusions:  None
+
+Character: #73 Deloge
+Card: None
+Deck: True Path Trap Removal
+Monsters: 3x Little Chimera; 3x Masked Dragon; 3x Tenkabito Shien; 2x The Thing
+          in the Crater; 3x UFO Turtle; 1x Ultimate Obedient Fiend
+Spells:   1x Lightning Vortex; 2x Molten Destruction; 1x Mystical Space Typhoon;
+          1x Pot of Greed; 1x Premature Burial; 2x The Warrior Returning Alive
+Traps:    2x Begone, Knave!; 2x Blind Destruction; 1x Call of the Haunted; 2x
+          Curse of Anubis; 2x D.D. Trap Hole; 2x Gravity Bind; 1x Judgment of
+          Anubis; 2x Magic Jammer; 3x Needle Ceiling; 1x Torrential Tribute; 1x
+          Two-Pronged Attack
+Fusions:  None
+
+Character: #74 Vyga
+Card: None
+Deck: Chinese Spirits
+Monsters: 3x Blade Knight; 3x Freed the Brave Wanderer; 3x Freed the Matchless
+          General; 3x Gearfried the Iron Knight; 2x Magician of Faith; 3x
+          Marauding Captain; 1x Obnoxious Celtic Guard
+Spells:   2x Fusion Sword Murasame Blade; 1x Heavy Storm; 1x Lightning Vortex;
+          1x Mage Power; 1x Mystical Space Typhoon; 2x Nobleman of Crossout;
+          1x Pot of Greed; 1x Premature Burial; 2x Reinforcement of the Army;
+          2x The A. Forces
+Traps:    1x Call of the Haunted; 2x Draining Shield; 2x Sakuretsu Armor; 2x
+          Solemn Judgment; 1x Torrential Tribute
+Fusions:  None
+
+Character: #75 Colin
+Card: None
+Deck: Idol Deck 1
+Monsters: 1x Archfiend Marmot of Nefariousness; 1x Dryad; 1x Gigobyte; 1x Lady
+          of Faith; 1x Petit Dragon; 2x Aussa the Earth Charmer; 2x Eria the
+          Water Charmer; 1x Familiar-Possessed - Aussa; 1x Familiar-Possessed -
+          Eria; 1x Familiar-Possessed - Hiita; 1x Familiar-Possessed - Wynn;
+          1x Fox Fire; 2x Hiita the Fire Charmer; 1x Injection Fairy Lily; 2x
+          Wynn the Wind Charmer; 2x Elemental Mistress Doriado
+Spells:   1x Chorus of Sanctuary; 2x Doriado's Blessing
+Traps:    1x Fuh-Rin-Ka-Zan; 3x Negate Attack; 2x Spiritual Earth Art -
+          Kurogane; 2x Spiritual Fire Art - Kurenai; 2x Spiritual Water Art -
+          Aoi; 2x Spiritual Wind Art - Miyabi; 3x Waboku; 1x Weed Out
+Fusions:  None
+---
+Deck: Idol Deck 2
+Monsters: 2x Dancing Fairy; 3x Ebon Magician Curran; 3x Fire Princess; 3x Fire
+          Sorcerer; 2x Magician of Faith; 1x Princess Curran; 1x Princess of
+          Tsurugi; 1x Princess Pikeru; 1x Queen's Double; 3x White Magician
+          Pikeru;
+Spells:   2x Creature Swap; 1x Scapegoat; 2x Stray Lambs; 1x Sword of Revealing
+          Light; 2x Token Thanksgiving; 3x Trial of the Princesses
+Traps:    2x A Rival Appears!; 2x Pikeru's Circle of Enchantment; 2x Pikeru's
+          Second Sight; 1x Token Feastevil; 2x Windstorm of Etaqua
+Fusions:  None
+
+Character: #76 Rune
+Card: None
+Deck: Invisible Hand
+Monsters: 2x Apprentice Magician; 3x Giant Rat; 2x Gigantes; 1x Hand of
+          Nephthys; 2x Magician of Faith; 3x Pyramid Turtle; 1x Sacred Phoenix
+          of Nephthys; 3x Vampire Lord
+Spells:   3x Black Pendant; 2x Book of Life; 2x Creature Swap; 1x Heavy Storm;
+          1x Lightning Vortex; 2x Mistobody; 1x Mystical Space Typhoon; 1x Pot
+          of Greed; 1x Premature Burial; 1x Scapegoats
+Traps:    1x Call of the Haunted; 3x Dark Coffin; 2x Solemn Judgment; 3x
+          Statue of the Wicked; 1x Torrential Tribute
+Fusions:  None
+
+Character: #77 Marcel
+Card: None
+Deck: Slugging Saturn
+Monsters: 3x Kelbek; 1x Marshmallon; 3x Nimble Momonga; 3x Shining Angel; 2x
+          The Agent of Force - Mars; 3x The Agent of Judgment - Saturn; 3x
+          Zolga
+Spells:   1x Celestial Transformation; 2x Cestus of Dagla; 2x Giant Trunade; 1x
+          Heavy Storm; 1x Mystical Space Typhoon; 1x Pot of Greed; 1x Premature
+          Burial; 1x Swords of Revealing Light; 1x Terraforming; 3x The
+          Sanctuary in the Sky
+Traps:    2x Bottomless Trap Hole; 1x Call of the Haunted; 1x Ceasefire; 2x
+          Draining Shield; 2x The Spell Absorbing Life
+Fusions:  None
+
+Character: #78 Ray
+Card: None
+Deck: No way!
+Monsters: 2x Byser Shock; 2x Dark Cat with White Tail; 2x Gale Lizard; 2x
+          Hade-Hane; 2x Hane-Hane; 3x Hyper Hammerhead; 3x Kelbek; 2x
+          Mysterious Guard; 3x Nightmare Penguin; 3x Penguin Soldier; 2x
+          Swift Birdman Joe; 2x Tornado Bird; 3x Wall of Illusion
+Spells:   2x Giant Trunade; 2x Spiritualism
+Traps:    2x Compulsory Evacuation Device; 2x Forced Back; 1x Magical Thorn;
+          2x Monster Relief
+Fusions:  None
+
+Character: #79 Bivin
+Card: Freed the Matchless General
+Deck: Overage Turtle
+Monsters: 1x 30,000-Year White Turtle; 1x Boulder Tortoise; 1x Giant Turtle
+          Who Feeds on Flames; 3x Island Turtle; 1x Monsturtle; 1x Turtle Bird;
+          1x Turtle Racoon; 1x Turtle Tiger; 3x Blood Sucker; 2x Catapult
+          Turtle; 3x Don Turtle; 3x Gora Turtle; 3x Gora Turtle of illusion; 2x
+          Crab Turtle
+Spells:   3x Big Bang Shot; 1x Double Snare; 3x Hammer Shot; 2x Turtle Oath
+Traps:    1x Acid Trap Hole; 1x Adhesion Trap Hole; 3x Bottomless Trap Hole; 1x
+          D.D. Trap Hole; 1x Trap Dustshoot; 3x Trap Hole
+Fusions:  None
+Side:     3x Curse of Vampire; 3x Double Coston; 3x Gernia; 3x Pyramid Turtle
+
+Character: #80 Pablo
+Card: Copycat
+Deck: Patience is a Virtue
+Monsters: 3x 4-Starred Ladybug of Doom; 1x Cyber Jar; 1x D.D. Warrior Lady; 3x
+          Dark Cat with White Tail; 1x Exiled Force; 3x Golem Sentry; 3x
+          Gravekeeper's Guard; 3x Guardian Sphinx; 3x Kelbek; 3x Kisetai; 3x
+          Legendary Jujitsu Master; 3x Man-Eater Bug; 1x Marshmallon; 1x Night
+          Assailant; 3x Nightmare Penguin; 3x Nimble Momonga; 3x Penguin
+          Soldier; 3x Roulette Barrel; 1x Sangan; 3x Skull-Mark Ladybug; 1x
+          Twin-Headed Behemoth; 3x Wall of Illusion; 3x White Magician Pikeru
+Spells:   1x Dark Hole; 1x Heavy Storm; 1x Lightning Vortex; 1x Mystical Space
+          Typhoon; 2x Nobleman of Crossout; 3x Pot of Avarice; 1x Pot of Greed;
+          3x Spell Absorption; 3x Spring of Rebirth; 1x Swords of Revealing
+          Light
+Traps:    1x Magic Cylinder; 3x Ordeal of a Traveler; 3x Waboku; 1x Torrential
+          Tribute
+Fusions:  None
+
+Character: #81 Mathew
+Card: None
+Deck: Last Rush
+Monsters: 3x Chainsaw Insect; 3x Giant Orc; 3x Goblin Attack Force; 3x Goblin
+          Elite Attack Force; 2x Great Maju Garzett; 3x Indomitable Fighter Lei
+          Lei; 3x Toon Goblin Attack Force
+Spells:   2x Gaia Power; 1x Heavy Storm; 1x Lightning Vortex; 1x Mage Power;
+          1x Mystical Space Typhoon; 2x Nobleman of Crossout; 1x Pot of Greed;
+          1x Premature Burial; 2x Shrink
+Traps:    1x Call of the Haunted; 3x Final Attack Orders; 2x Sakuretsu Armor;
+          2x Solemn Judgment; 1x Torrential Tribute
+Fusions:  None
+
+Character: #82 Corey
+Card: None
+Deck: Armageddon's Aftermath
+Monsters: 1x Black Stego; 1x Cyber Dragon; 1x Cyber Jar; 1x D.D. Warrior Lady;
+          1x Exiled Force; 1x Gear Golem the Moving Fortress; 1x Goblin Elite
+          Attack Force; 1x Kelbek; 1x Kisetai; 1x Lava Golem; 1x Marshmallon;
+          1x Night Assailant; 3x Nimble Momonga; 1x Patrician of Darkness; 2x
+          Solar Flare Dragon; 1x Spirit Reaper
+Spells:   1x Card Destruction; 1x Creature Swap; 1x Dark Hole; 1x Different
+          Dimension Capsule; 2x Final Countdown; 1x Heavy Storm; 1x Level
+          Limit - Area B; 1x Lightning Vortex; 1x Magical Mallet; 2x Messenger
+          of Peace; 1x Mystical Space Typhoon; 1x Pot of Greed; 1x Snatch
+          Steal; 1x Swords of Revealing Light; 1x The Dark Door; 1x The
+          Shallow Grave
+Traps:    1x Draining Shield; 1x Gravity Bind; 1x Magic Cylinders
+Fusions:  None
+
+Character: #83 Simon
+Card: Marie the Fallen One
+Deck: My Color
+Monsters: 2x Apprentice Magician; 1x Breaker the Magical Warrior; 2x Chaos
+          Sorcerer; 1x D.D. Warrior Lady; 1x Exiled Force; 1x Jinzo; 2x
+          Magician of Faith; 1x Marshmallon; 2x Mobius the Frost Monarch; 1x
+          Night Assailant; 1x Reflect Bounder; 1x Sacred Phoenix of Nephthys;
+          1x Sangan; 1x Treeborn Frog; 1x Vampire Lord
+Spells:   1x Book of Moon; 1x Brain Control; 1x Confiscation; 1x Dark Hole; 1x
+          Heavy Storm; 1x Mystical Space Typhoon; 2x Nobleman of Crossout; 1x
+          Offerings to the Doomed; 1x Pot of Greed; 1x Premature Burial; 1x
+          Scapegoat; 1x Smashing Ground; 1x Snatch Steal; 1x Swords of
+          Revealing Light
+Traps:    1x Bottomless Trap Hole; 1x Call of the Haunted; 1x Crush Card Virus;
+          1x Sakuretsu Armor; 1x Torrential Tribute; 1x Waboku
+Fusions:  None
+
+Character: #84 Nova
+Card: None
+Deck: Living and Beyond
+Monsters: 1x Cyber Jar; 1x Morphing Jar; 3x Thunder Dragon; 1x Toon Cannon
+          Soldier
+Spells:   2x A Feather of the Phoenix; 1x Book of Moon; 2x Book of Taiyou;
+          1x Card Destruction; 3x Cathedral of Nobles; 1x Emergency
+          Provisions; 3x Excavation of Mage Stones; 1x Pot of Greed; 2x Soul
+          Release; 3x Spell Reproduction; 3x Toon Table of Contents; 2x
+          Upstart Goblin
+Traps:    3x Corpse of Yata-Garasu; 1x Exchange of the Spirit; 2x Good Goblin
+          Housekeeping; 3x Jar of Greed; 1x Reckless Greed
+Fusions:  None
+
+Character: #85 Rock
+Card: Earth Chant
+Deck: Ruffian Realm
+Monsters: 2x Cybernetic Cyclopean; 2x Dark Zebra; 2x Dream Clown; 2x Giant Rat;
+          3x Gilasaurus; 2x Guardian Grarl; 3x Hyper Hammerhead; 1x Mechanical
+          Hound; 1x Swift Gaia the Fierce Knight
+Spells:   1x Curse of Fiend; 1x Dark-Piercing Light; 2x Gaia Power; 2x Gravity
+          Axe - Grarl; 1x Heavy Storm; 1x Mesmeric Control;1x Mystical Space
+          Typhoon; 1x Pot of Generosity; 1x Pot of Greed; 1x Premature Burial;
+          1x Stumbling; 1x Swords of Concealing Light; 1x Tail Swipe
+Traps:    1x Call of the Haunted; 1x Curse of Anubis; 1x Desert Sunlight; 1x
+          Labyrinth of Nightmare; 1x Tragedy; 1x Windstorm of Etaqua; 1x Zero
+          Gravity
+Fusions:  None
+
+Character: #86 Dante
+Card: None
+Deck: Furious Fire
+Monsters: 1x Blazing Inpachi; 1x Charcoal Inpachi; 1x Inpachi; 1x Kozaky; 1x
+          Woodborg Inpachi; 2x Blast Juggler; 2x Gaia Soul the Combustible
+          Collective; 1x Giant Kozaky; 2x Guardian Ceal; 1x Inferno; 2x Jigen
+          Bakudan; 1x Spirit of Flames; 1x The Thing in the Crater; 1x Ultimate
+          Obediant Fiend
+Spells:   3x Black Pendant; 1x Heavy Storm; 2x Molten Destruction; 1x Mystical
+          Space Typhoon; 2x Necklace of Command; 1x Pot of Greed; 1x Premature
+          Burial; 2x Shooting Star Bow - Ceal
+Traps:    1x Big Burn; 1x Blasting the Ruins; 1x Call of the Haunted; 1x
+          Cemetary Bomb; 1x D.D. Dynamite; 1x Fruits of Kozaky's Studies; 1x
+          Kozaky's Self-Destruct Button; 1x Level Conversion Lab; 1x Success
+          Probability 0%
+Fusions:  None
+
+Character: #87 Truly
+Card: None
+Deck: Raging Water
+Monsters: 1x Change Slime; 1x Frog the Jam; 1x Gruesome Goo; 1x Humanoid Slime;
+          1x Toad Master; 1x Beelze Frog; 3x Des Frog; 2x Guardian Kay'est; 2x
+          King of the Swamp; 1x Poison Draw Frog; 1x Revival Jam; 2x
+          T.A.D.P.O.L.E.; 1x Treeborn Frog
+Spells:   1x Big Wave Small Wave; 1x De-Fusion; 2x Des Croaking; 1x Heavy
+          Storm; 1x Mystical Space Typhoon; 2x Polymerization; 1x Pot of Greed;
+          1x Premature Burial; 2x Rod of Silence - Kay'est; 2x Salvage; 2x
+          Umiiruka; 2x Vengeful Bog Spirit
+Traps:    1x Call of the Haunted; 1x Frozen Soul; 1x Jam Defender; 1x
+          Torrential Tribute
+Fusions:  3x D.3.S. Frog; 3x Humanoid Worm Drake; 3x Man-Eating Black Shark
+
+Character: #88 Brown
+Card: Two-Mouth Darkruler
+Deck: Empty Darkness
+Monsters: 2x Bite Shoes; 1x Dragon Seeker; 2x Guardian Baou; 1x Inferno Hammer;
+          1x Lesser Fiend; 1x Mask of Darkness; 1x Memory Crusher; 2x Mystic
+          Tomato; 3x Twin-Headed Wolf; 3x Wall of Illusion; 2x Winged Minion
+Spells:   1x Heavy Storm; 2x Mystic Plasma Zone; 1x Mystical Space Typhoon; 1x
+          Pot of Greed; 1x Premature Burial; 2x Spiritualism; 2x Swords of
+          Concealing Light;1x The Puppet Magic of Dark Ruler; 2x Wicked-Breaking
+          Flamberge - Baou
+Traps:    2x Bark of Dark Ruler; 1x Call of the Haunted; 1x Dark Mirror Force;
+          2x Dark Spirit of the Silent; 1x Hidden Soldiers; 2x Soul Demolition
+Fusions:  None
+
+Character: #89 Seydina
+Card: None
+Deck: Almighty Light
+Monsters: 3x Batteryman AA; 2x Batteryman C; 1x Batteryman D; 2x Guardian
+          Tryce; 2x Mecha-Dog Marron; 3x Shining Angel; 2x Soul of Purity and
+          Light; 3x Super-Electromagnetic Voltech Dragon
+Spells:   3x Battery Charger; 1x Heavy Storm; 2x Luminous Spark; 1x Mystical
+          Space Typhoon; 1x Pot of Greed; 1x Premature Burial; 1x Swords of
+          Revealing Light; 2x Twin Swords of Flashing Light - Tryce
+Traps:    2x Beckoning Light; 1x Blast Held by a Tribute; 1x Call of the
+          Haunted; 2x Light of Intervention; 2x Lightforce Sword; 2x Solar Ray
+Fusions:  None
+
+Character: #90 Woody
+Card: None
+Deck: Final Duel
+Monsters: 1x Breaker the Magical Warrior; 3x Cyber-Stein; 1x D.D. Warrior Lady;
+          3x Fusilier Dragon, the Dual-Mode Beast; 3x Jowgen the Spiritualist;
+          1x Marshmallon; 1x Mask of Darkness; 3x Mystic Tomato; 1x Sangan; 3x
+          Shining Angel
+Spells:   1x Confiscation; 1x Dark Hole; 1x Heavy Storm; 1x Last Will; 1x
+          Lightning Vortex; 1x Metamorphosis; 1x Mystical Space Typhoon; 1x Pot
+          of Greed; 1x Premature Burial; 1x Swords of Revealing Light
+Traps:    1x Call of the Haunted; 2x Last Turn; 3x Solemn Judgment; 3x Wall of
+          Revealing Light
+Fusions:  3x The Last Warrior from Another Planet
+
+Character: #91 Hide
+Card: Raigeki
+Deck: Sinking Strength
+Monsters: 3x Chainsaw Insect; 1x Exiled Force; 3x Fusilier Dragon, the
+          Dual-Mode Beast; 3x Goblin Attack Force; 3x Goblin Elite Attack
+          Force; 3x Indomitable Fighter Lei Lei; 1x Ultimate Obedient Fiend
+Spells:   1x Card Destruction; 1x Dark Hole; 1x Heavy Storm; 1x Lightning
+          Vortex; 2x Megamorph; 1x Mystical Space Typhoon; 2x Nobleman of
+          Crossout; 1x Pot of Avarice; 1x Pot of Greed; 1x Premature Burial
+Traps:    2x Bottomless Trap Hole; 1x Call of the Haunted; 2x Sakuretsu Armor;
+          3x Skill Drain; 3x Solemn Judgment
+Fusions:  None
+
+Character: #92 Jaime
+Card: None
+Deck: First Contact
+Monsters: 2x Gagagigo; 3x Alien Grey; 3x Alien Hunter; 1x Alien Mother; 2x
+          Alien Skull; 3x Alien Warrior; 2x Cosmic Horror Gangi'el; 2x Flying
+          Saucer Muusik'i
+Spells:   2x Brain Control; 1x Heavy Storm; 1x Mystical Space Typhoon; 1x Pot
+          of Avarice; 1x Pot of Greed; 1x Premature Burial; 2x Rush Recklessly;
+          1x Snatch Steal
+Traps:    2x Brainwashing Beam; 2x Crop Circles; 2x Embodiment of Apophis; 1x
+          Micro Ray; 1x Orbital Bombardment; 2x Sakuretsu Armor; 2x Waboku
+Fusions:  None
+
+Character: #93 Syun
+Card: Gogiga Gagagigo
+Deck: Swift Deck
+Monsters: 1x Luster Dragon; 3x Black Ptera; 1x Dandylion; 3x Flying Kamakiri
+          #1; 1x Harpie Lady 1; 1x Lady Ninja Yae; 2x Silpheed; 2x Slate
+          Warrior; 3x Swift Birdman Joe; 2x The Tricky; 1x Treeborn Frog; 1x
+          Two-Headed Behemoth
+Spells:   1x Brain Control; 1x Dark Hole; 2x Fissure; 1x Giant Trunade; 1x
+          Hammer Shot; 1x Heavy Storm; 1x Mystical Space Typhoon; 1x Pot of
+          Greed; 1x Premature Burial; 2x Rising Air Current; 1x Shrink; 3x
+          Smashing Ground
+Traps:    1x Dust Tornado; 2x Ultimate Offering
+Fusions:  None
+
+Character: #94 Anca
+Card: Enchanted Javelin
+Deck: Warrior Recruit
+Monsters: 1x Breaker the Magical Warrior; 3x Command Knight; 1x D.D. Warrior
+          Lady; 1x Exiled Force; 1x Jinzo; 3x Marauding Captain; 3x Mataza the
+          Zapper; 3x Mystic Tomato; 1x Sangan; 1x Silent Swordsman LV5; 3x
+          UFO Turtle
+Spells:   1x Book of Moon; 2x Creature Swap; 1x Dark Hole; 1x Heavy Storm; 1x
+          Mystical Space Typhoon; 2x Nobleman of Crossout; 1x Pot of Avarice;
+          1x Pot of Greed; 1x Premature Burial; 2x Reinforcement of the Army;
+          1x Snatch Steal; 2x The A. Forces; 1x United We Stand
+Traps:    1x Call of the Haunted; 3x Royal Decree
+Fusions:  None
+
+Character: #95 Rie
+Card: None
+Deck: Rising Insects
+Monsters: 2x Anteatereatingant; 1x D.D. Warrior Lady; 1x Exiled Force; 3x
+          Flying Kamakiri #1; 2x Howling Insect; 1x Morphing Jar; 1x Saber
+          Beetle; 1x Sangan; 1x Tsukuyomi; 3x Ultimate Insect LV3, 3x Ultimate
+          Insect LV5; 1x Ultimate Insect LV7
+Spells:   2x Creature Swap; 1x Dark Hole; 1x Heavy Storm; 2x Insect Imitation;
+          1x Last Will; 1x Lightning Vortex; 1x Mystical Space Typhoon; 2x
+          Nobleman of Crossout; 1x Pot of Avarice; 1x Pot of Greed; 1x
+          Premature Burial; 1x Snatch Steal; 1x Swords of Revealing Light
+Traps:    1x Call of the Haunted; 3x Royal Decree; 2x Solemn Judgment
+Fusions:  None
+
+Character: #96 Maki
+Card: Gift of the Martyr
+Deck: Ruler of Beyond
+Monsters: 3x Dark Ruler Ha Des; 3x Giant Germ; 2x Goblin Elite Attack Force; 3x
+          Mystic Tomato; 3x Newdoria; 1x Sangan; 3x Slate Warrior; 2x Wall of
+          Illusion
+Spells:   1x Brain Control; 2x Creature Swap; 1x Dark Hole; 2x Giant Trunade;
+          1x Heavy Storm; 1x Lightning Vortex; 2x Megamorph; 1x Mystical Space
+          Typhoon; 1x Pot of Avarice; 1x Pot of Greed; 1x Premature Burial
+Traps:    2x Bottomless Trap Hole; 1x Call of the Haunted; 1x Crush Card Virus;
+          2x Sakuretsu Armor
+Fusions:  None
+
+Character: #97 Celia
+Card: None
+Deck: Raging Gale
+Monsters: 1x Empress Mantis; 1x 4-Starred Ladybug of Doom; 1x Ancient Lamp; 2x
+          Arsenal Summoner; 1x Bladefly; 1x Bombardment Beetle; 1x Fairy
+          Guardian; 2x Guardian Elma; 1x Insect Princess; 1x Insect Queen; 1x
+          Princess of Tsurugi; 2x Sasuke Samurai; 2x Sasuke Samurai #2; 2x
+          Sasuke Samurai #4; 1x Sonic Jammer
+Spells:   2x Creature Swap; 1x Eradicating Aerosol; 1x Heavy Storm; 2x Insect
+          Barrier; 1x Magic Reflector; 1x Pot of Greed; 1x Premature Burial;
+          2x Rising Air Current; 1x Swords of Revealing Light
+Traps:    1x Call of the Haunted; 1x Dimension Wall; 2x DNA Surgery; 1x Magic
+          Cylinder; 2x Waboku
+Fusions:  None
+
+Character: #98 Disa
+Card: None
+Deck: Weeping King
+Monsters: 1x D.D. Warrior Lady; 1x Exiled Force; 1x Granmarg the Rock Monarch;
+          1x Jinzo; 1x Marshmallon; 3x Mobius the Frost Monarch; 1x Morphing
+          Jar; 2x Spirit Reaper; 3x Treeborn Frog; 1x Tsukuyomi; 2x Zaborg the
+          Thunder Monarch
+Spells:   1x Book of Moon; 3x Brain Control; 1x Card Destruction; 1x Dark Hole;
+          1x Heavy Storm; 1x Last Will; 1x Lightning Vortex; 1x Mystical Space
+          Typhoon; 2x Nobleman of Crossout; 1x Pot of Avarice; 1x Pot of Greed;
+          1x Premature Burial; 1x Snatch Steal; 2x Soul Exchange
+Traps:    2x Bottomless Trap Hole; 1x Call of the Haunted; 3x Solemn Judgment;
+          1x Torrential Tribute
+Fusions:  None
+
+Character: #99 Masha
+Card: Reinforcement of the Army
+Deck: Sentinel Black Flame
+Monsters: 1x Exiled Force; 3x Horus the Black Flame Dragon LV4; 3x Horus the
+          Black Flame Dragon LV6; 2x Horus the Black Flame Dragon LV8; 1x
+          Jinzo; 1x Sangan; 3x Solar Flare Dragon; 3x Tenkabito Shien
+Spells:   1x Book of Moon; 1x Dark Hole; 2x Dragon's Mirror; 1x Heavy Storm; 1x
+          Level Modulation; 3x Level Up! 1x Lightning Vortex; 2x Molten
+          Destruction; 1x Mystical Space Typhoon; 2x Nobleman of Crossout; 1x
+          Pot of Avarice; 1x Pot of Greed; 1x Premature Burial; 2x Shrink; 1x
+          Snatch Steal; 1x United We Stand
+Traps:    1x Call of the Haunted; 3x Royal Decree
+Fusions:  3x F.G.D.
+
+Character: #100 Jewels
+Card: None
+Deck: Phoenix's Dream
+Monsters: 1x Breaker the Magical Warrior; 1x Curse of Vampire; 1x D.D. Warrior
+          Lady; 1x Exiled Force; 1x Jinzo; 2x Magician of Faith; 1x Marshmallon;
+          2x Mobius the Frost Monarch; 1x Sacred Phoenix of Nephthys; 1x Sangan;
+          2x Treeborn Frog; 1x Tribe-Infecting Virus; 3x Vampire Lord
+Spells:   1x Book of Moon; 1x Brain Control; 1x Dark Hole; 1x Heavy Storm; 2x
+          Mistobody; 1x Mystical Space Typhoon; 2x Nobleman of Crossout; 1x
+          Offerings to the Doomed; 2x Overpowering Eye; 1x Pot of Greed; 1x
+          Premature Burial; 1x Smashing Ground; 1x Snatch Steal; 1x Swords of
+          Revealing Light
+Traps:    1x Bottomless Trap Hole; 1x Call of the Haunted; 1x Sakuretsu Armor;
+          1x Torrential Tribute; 1x Waboku
+Fusions:  None
+
+Character: #101 Andrea
+Card: Gravedigger Ghoul
+Deck: Beloved Rex
+Monsters: 2x Black Stego; 1x Breaker the Magical Warrior; 2x Dark Driceratops;
+          1x Exiled Force; 3x Gilasaurus; 3x Hyper Hammerhead; 2x Mad Sword
+          Beast; 1x Marshmallon; 1x Morphing Jar; 1x Super Conductor Tyranno;
+          1x Treeborn Frog; 2x Ultimate Tyranno
+Spells:   2x Big Evolution Pill; 1x Book of Moon; 1x Dark Hole; 1x Heavy Storm;
+          2x Jurassic World; 1x Mystical Space Typhoon; 1x Pot of Avarice; 1x
+          Pot of Greed; 1x Premature Burial; 1x Snatch Steal; 1x Soul Release;
+          2x Tail Swipe
+Traps:    1x Call of the Haunted; 1x Hunting Instinct; 2x Sakuretsu Armor; 2x
+          Solemn Judgment; 1x Torrential Tribute
+Fusions:  None
+
+Character: #102 Lily
+Card: None
+Deck: Forgotten Words
+Monsters: 3x Sabersaurus; 2x Black Stego; 2x Element Saurus; 3x Gilasaurus;
+          3x Hyper Hammerhead; 3x Mad Sword Beast; 1x Morphing Jar; 3x Tyranno
+          Infinity
+Spells:   1x Card Destruction; 1x Dark Hole; 1x Heavy Storm; 2x Jurassic World;
+          2x Megamorph; 1x Mystical Space Typhoon; 1x Pot of Greed; 1x
+          Premature Burial; 1x Snatch Steal; 1x Soul Release
+Traps:    1x Big Burn; 3x Bottomless Trap Hole; 1x Call of the Haunted; 2x
+          Solemn Judgment; 2x Survival Instinct; 1x Torrential Tribute
+Fusions:  None
+
+Character: #103 Yumi
+Card: Gravekeeper's Guard
+Deck: Hand Destruction
+Monsters: 2x Anteatereatingant; 2x Apprentice Magician; 1x Breaker the Magical
+          Warrior; 2x Magician of Faith; 3x Mask of Darkness; 1x Night
+          Assailant; 1x Sangan; 2x Thestalos the Firestorm Monarch; 1x Treeborn
+          Frog; 1x Tsukuyomi
+Spells:   1x Book of Moon; 1x Confiscation; 1x Dark Hole; 1x Heavy Storm; 1x
+          Metamorphosis; 1x Mystical Space Typhoon; 1x Pot of Avarice; 1x Pot
+          of Greed; 1x Premature Burial; 1x Scapegoat
+Traps:    1x Crush Card Virus; 3x Drop Off; 3x Solemn Judgment; 3x Time Seal;
+          3x Trap Dustshoot
+Fusions:  1x Thousand-Eyes Restrict
+
+Character: #104 Inoso
+Card: None
+Deck: Skull Servant Deck
+Monsters: 3x Skull Servant; 2x Chaos Necromancer; 1x Exiled Force; 1x
+          Injection Fairy Lily; 3x King of the Skull Servants; 3x Magical
+          Merchant; 3x Malice Ascendant; 1x Magician of Faith; 1x Morphing Jar;
+          1x Night Assailant; 1x Sangan; 1x Tsukuyomi
+Spells:   1x Heavy Storm; 1x Lightning Vortex; 1x Mystical Space Typhoon; 1x
+          Card Destruction; 1x Opti-Camouflage Armor; 1x Pot of Greed; 1x
+          Premature Burial; 1x Snatch Steal
+Traps:    1x Call of the Haunted; 3x Dust Tornado; 2x Gravity Bind; 1x
+          Torrential Tribute;
+Fusions:  None
+Side:     2x Great Spirit
+
+Character: #105 Emperor.Umiuma
+Card: None
+Deck: Emperor.Umiuma Deck
+Monsters: 3x Blue-Eyes White Dragon; 1x Airknight Parshath; 1x Breaker the
+          Magical Warrior; 1x Chiron the Mage; 2x Cyber Dragon; 1x D.D. Warrior
+          Lady; 1x Cyber-stein; 1x Dandylion; 1x Injection Fairy Lily; 1x
+          Spirit Reaper; 1x Marshmallon; 1x Sangan; 1x Treeborn Frog; 1x
+          Twin-Headed Behemoth
+Spells:   2x Brain Control; 1x Burst Stream of Destruction; 1x Dark Hole; 2x
+          Enemy Controller; 1x Heavy Storm; 1x Lightning Vortex; 1x Mystical
+          Space Typhoon; 2x Nobleman of Crossout; 2x Monster Gate; 1x Pot of
+          Greed; 1x Premature Burial; 2x Reasoning; 1x Scapegoat; 1x Snatch
+          Steal; 1x Swords of Revealing Light
+Traps:    1x Call of the Haunted; 1x Solemn Judgment; 1x Torrential Tribute
+Fusions:  3x Blue-Eyes Ultimate Dragon
+
+Character: #106 Mokuma
+Card: None
+Deck: Wicked Deck
+Monsters: 3x Archfiend Soldier; 2x Mystical Shine Ball; 1x D.D. Warrior Lady;
+          3x Dark Dreadroute; 3x Double Coston; 3x Giant Germ; 3x Golbin Elite
+          Attack Force; 1x Marshmallon; 1x Sangan; 1x The Agent of Creation -
+          Venus
+Spells:   1x Heavy Storm; 1x Lightning Vortex; 1x Mystical Space Typhoon; 1x
+          Nobleman of Crossout; 1x Pot of Avarice; 1x Pot of Greed; 1x
+          Premature Burial; 3x Reload
+Traps:    1x Call of the Haunted; 1x Compulsory Evacuation Device; 2x Raigeki
+          Break; 2x Solemn Judgment; 1x Torrential Tribute; 1x Ultimate
+          Offering
+Fusions:  None
+
+Character: #107 Sanzyudai Yuki
+Card: None
+Deck: Atrocious Rock Deck
+Monsters: 3x Blast Sphere; 3x Bowganian; 3x Cannon Soldier; 1x D.D. Warrior
+          Lady; 1x Dandylion; 1x Injection Fairy Lily; 2x Magician of Faith; 3x
+          Parasite Paracide; 1x Marshmallon; 1x Sangan; 3x Penguin Soldier; 2x
+          Spirit Reaper
+Spells:   3x D.D. Borderline
+Traps:    3x Cemetery Bomb; 2x Gravity Bind; 2x Magic Jammer; 2x Solemn
+          Judgment; 1x Torrential Tribute; 3x Nightmare Wheel
+Fusions:  None
+
+Character: #108 Senjome
+Card: None
+Deck: Only 1
+
+Monsters: 1x Abare Ushioni; 2x Barrel Dragon; 2x Blowback Dragon; 2x Flying
+          Kamakiri #1; 1x Giant Rat; 3x Man-Eater Bug; 3x Sasuke Samurai; 2x
+          Swarm of Locusts; 2x Time Wizard
+Spells:   2x Cost Down; 1x Magical Mallet; 1x Mystical Space Typhoon; 1x Pot
+          of Greed; 3x Second Coin Toss; 1x Smashing Ground; 1x Snatch Steal;
+          1x Swords of Revealing Light
+Traps:    1x Call of the Haunted; 2x Fiend Comedian; 3x Sakuretsu Armor; 2x
+          The Paths of Destiny; 2x Time Machine; 1x Torrential Tribute
+Fusions:  None
+
+Character: #109 Sironos
+Card: None
+Deck: Alien Deck
+Monsters: 3x Alien Grey; 2x Alien Hunter; 2x Alien Mother; 2x Alien Skull; 3x
+          Alien Warrior; 1x Cosmic Horror Gangi'el; 2x Flying Saucer Muusik'i;
+          2x Parasite Paracide
+Spells:   2x Book of Taiyou; 1x Brain Control; 1x Heavy Storm; 1x Mind Control;
+          1x Mystical Space Typhoon; 2x Nobleman of Crossout; 1x Pot of
+          Avarice; 1x Pot of Greed; 1x Premature Burial; 2x Smashing Ground; 1x
+          Snatch Steal
+Traps:    3x Brainwashing Beam; 1x Call of the Haunted; 1x Ceasefire; 2x Crop
+          Circles; 1x Orbital Bombardment; 1x Torrential Tribute
+Fusions:  None
+###############################################################################
+**Download Recipes** [DRCP]
+The following recipes are only available as downloads, and are not used by any
+in-game characters.  Note that the following decks are exception, and are
+instead listed in the Character Recipes section: "Skull Servant Deck",
+"Emperor.Umiuma Deck", "Wicked Deck", "Atrocious Rock Deck", "Only 1", and
+"Alien Deck".
+
+Deck: TokuToku Deck
+Monsters: 1x Cannon Soldier; 1x Dandylion; 3x Des Koala; 1x Marshmallon; 3x
+          Mecha-Dog Marron; 3x Nimble Momonga; 1x Sangan; 1x Winged Kuriboh
+Spells:   1x Enchanted Arrow; 1x Heavy Storm; 1x Mystical Space Typhoon; 1x
+          Level Limit - Area B; 1x Lightning Vortex; 3x Meteor of Destruction;
+          1x Ookazi; 1x Swords of Revealing Light; 1x Scapegoat; 3x Tremendous
+          Fire; 3x Wave-Motion Cannon
+Traps:    1x Call of the Haunted; 1x Ceasefire; 1x Sakuretsu Armor; 2x Kozaky's
+          Self-Destruct Button; 1x Magic Cylinder; 2x Secret Barrel; 1x Just
+          Desserts
+Fusions:  None
+
+Deck: Brightness of Angel
+Monsters: 1x Banisher of the Light; 1x Banisher of the Radiance; 1x Bountiful
+          Artemis; 1x Herald of Green Light; 1x Herald of Purple Light; 1x
+          Layard the Liberator; 2x Majestic Mech - Goryu; 3x Majestic Mech -
+          Ohka; 3x Majestic Mech-Senku; 1x Marshmallon; 2x Mudora; 1x Queen of
+          Fate - Eternia; 1x Royal Knight; 2x Shining Angel; 1x Soul of Purity
+          and Light; 1x The Agent of Force - Mars; 1x The Agent of Judgement -
+          Saturn; 1x Voltanis the Adjudicator
+Spells:   1x Celestial Transformation; 2x Cestus of Dagla; 1x Mystical Space
+          Typhoon; 1x Pot of Greed; 1x Dark Hole; 1x Heavy Storm; 1x Snatch
+          Steal; 1x Swords of Revealing Light; 1x Mage Power; 2x The Sanctuary
+          in the Sky
+Traps:    1x Dust Tornado; 2x Miraculous Descent; 1x Synthetic Seraphim
+Fusions: None
+===============================================================================
+*F.A.Q.s* [QNAS]
+
+*NOTE* Please, please, please, please, PLEASE stop IMing or emailing me about
+questions that are either answered in this FAQ or in another person's FAQ.  The
+FAQ's were written for reasons, and those reasons don't include ignoring the
+other FAQs and bugging any of the writers about them.
+
+Q: How do you get _____'s recipe(s)?
+A: Well, if it's a Group 1 character (you can check Groups in the "List of
+Duelists" section), you'll have to beat the game with them to collect their
+recipes.  For everyone else, you'll have to beat them 10 times before they
+cough up their recipe(s), although there may be some requirements before you
+can duel them.
+
+Q: How do you get _____ to be your partner?
+A: It depends on the character.  If the character is in Group 1 (a.k.a., Jaden
+Yuki, Syrus Truesdale, and the other main characters), you have to raise his or
+her heart meter until you get the big heart.  You can check the heart meter in
+the computer in your room under "List of Duelists".  Once you get this big
+heart, the person will ask to be your partner the next time you talk to them
+for the first time in a new location.
+
+For every other character, you must have beaten the game at least once.  When
+you have, there should be an option to ask that person to be your partner.
+What to do after that changes from person to person, but it should be easy to
+figure out, if they don't just agree right away.
+
+Q: What's the best way to get ____ as your partner?
+A: Dueling and sandwiches.
+
+Q: That doesn't help me much...
+A: If you didn't understand that, go check the forums.  That question's always
+answered like ten times a day, if not more.  AND USE THE SEARCH FUNCTION BEFORE
+POSTING A NEW TOPIC.  We don't need two or three topics asking the same thing
+all on the same page or two...
+
+Q: Can you make your own deck recipes?
+A: Yes, you can.
+
+Q: ...Can you tell me how?
+A: Yes, I can.
+
+Q: ......HOW DO YOU DO IT?!?!
+A: First off, you only asked me if I COULD tell you.  There was nothing in
+there about me actually doing so, so stop yelling or I won't tell you anything
+else.
+
+Now, to make your own deck recipe, first go to the Deck Edit menu.  Press
+Triangle and a submenu will pop up.  One of those options on the menu is "Deck
+& Recipe Menu".  Select this option and press X and another submenu will pop
+up.  To save your current deck as a recipe, select "Save Recipe" and press X.
+Then choose a slot and press X to save the recipe in that slot.  *NOTE: If you
+have an existing recipe in that slot, you will be prompted to overwrite.  Be
+warned that if you save the game after overwriting, you will lose that recipe!*
+
+To load a recipe, choose "Load Recipe" from the "Deck & Recipe Menu". A similar
+screen to the "Save Recipe" will show up.  Choose a recipe and press X and it
+will ask you if you want to load that recipe.  *NOTE: Doing so will overwrite
+your current deck, so if you want to keep your old deck, make sure you save it
+first!*  Also, if you press Square on the "Load Recipe" screen, you will see
+the recipes of the NPCs that you've collected.  You can also load those decks
+to use.
+
+Q: Can you delete recipes?
+A: Yes you can.
+
+Q: ....How do you delete recipes?
+A: Ah, you're learning.  Good for you.
+
+This time, instead of going to the Deck Edit menu, there should be an option
+right below it that says "Recipe Viewer".  Select this and you'll be brought to
+the recipe screen again.  If you press X on one of your own recipes, a submenu
+will pop up.  Select Delete Recipe and you will get a message asking to
+confirm.  Select "OK" and press X to delete the recipe permanently.  That's
+right, permanently, so be careful what you delete.
+
+Q: How do you get cards from characters?
+A: It depends.  For Group 1 duelists, you must get them to maximum heart level.
+Talk to the person again, and he/she should give you the card.  For every other
+duelist, you must beat the person in a duel 10 times.  On the 10th time, they
+should give you the card(s).  However, if you already have three copies of the
+card, you won't receive the card.
+
+Q: How do you unlock _____ pack?
+A: I don't know, I haven't unlocked most of the ones that cannot be unlocked
+with a single playthrough.  Stop asking me and go check the Pack FAQ by
+gokugohangoten, he wrote it for a reason.
+
+Q: ...You're not very nice.
+A: Good.  That means you won't ask me as many questions in the future.
+===============================================================================
+*Credits* [CRDT]
+Me - For writing the guide, duh
+You - For using the guide
+CravenLestat - For providing a lot of the characters and some of the "Card"
+               info.
+LordLeinad99950 - For providing Alexis Rhodes' "Raising the Curtains" deck
+                  recipe
+chorikawa - For providing the rest of Alexis Rhodes' recipes
+SKYSHADOW3 - For providing a good chunk of the recipes in this guide
+jackal110 - For providing another sizely chunk of the recipes
+truking - For providing his gamesave which gave me the rest of the recipes
+alfster - For providing the two Father recipes that were in the download
+supersonicrules - For giving me the remaining 4 Father recipes that were
+                  available for download, as well as 2 other recipes that were
+                  also available for download
+GameFAQs - For hosting the guide
+===============================================================================
+*Version History* [VHIS]
+
+1.0 - March 02, 2007
+Finally, it's complete!  After putting up with the various frustrations of the
+game, and with the help of several GFaqs members, I was able to record each
+recipe you can collect in the game.  Thanks for all your help, everyone!
+
+Don't think this is the end, though!  I have some secret extras planned for the
+future.  Keep an eye out!
+
+2.0 - March 9, 2007
+Updated a few characters with Card information.  Also added a FAQ section with
+a few short questions with long answers, as well as moving some information
+from the Introduction to the FAQ.  Some minor spacing issues were fixed as
+well.
+
+2.1 - March 19, 2007
+Konami has provided us with 2 of the Father's recipes.  Many thanks to alfster
+for posting them.  Also added a few more character's Card information and moved
+the F.A.Q. section to be above the Recipe section.  On a side note, I won't be
+playing Tag Force for a while (WC07, lol), so there won't be any updates unless
+I get information from you guys.  If you have anything to add to this guide,
+let me know!
+
+3.0 - July 22, 2007
+Thank you, supersonicrules, for emailing me about the new recipe downloads
+Konami had provided!
+
+A big update has been made to the FAQ, thus a completely new version number.
+Some sections have been moved, others have been edited, and a brand new section
+has been added (Download Recipes).  I've also added key codes to each section,
+to make jumping from one section to another much easier.
+===============================================================================
+*Contact Information* [CINF]
+
+If you have any questions, complaints, suggestions, etc., here's how to let me
+know.  I prefer e-mail over IMs.
+
+E-Mail: thundernyannyan@hotmail.com *the subject MUST include "Tag Force Recipe
+Guide" or it WILL be junked.*
+AIM: NeoTails05  EMAIL ME FIRST BEFORE ADDING ME
+MSN: thundernyannyan@hotmail.com  EMAIL ME FIRST BEFORE ADDING ME
+Yahoo: NeoTails05  EMAIL ME FIRST BEFORE ADDING ME
+
+If you add me without getting my permission first, I WILL block you without
+responding to anything you say.  I never did like getting IMs from random
+people without warning, and I don't see why that should change just because I
+wrote a guide.
+===============================================================================
+*Copyright Information* [CPYR]
+This guide may not be copied or reproduced, in whole or in part, under any
+circumstances except for personal use. It may not be placed on any web site or
+otherwise distributed publicly without written permission. Use of this guide
+on any other web site or as part of any public display is strictly prohibited,
+and a violation of copyright.
+
+All trademarks and copyrights in this document belong to their respective
+trademark and copyright holders.
+
+If this guide is on ANY website that isn't on the following list, PLEASE LET ME
+KNOW, as it was taken without my permission.
+
+www.gamefaqs.com
+www.pwnguide.com
+www.supercheats.com
+
+Copyright 2006 MagicMaster87
+===============================================================================

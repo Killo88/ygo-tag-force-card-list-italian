@@ -1,4 +1,5 @@
 import type { Card } from '../types';
+import { frameOf, FRAME_LABEL } from '../cardFrame';
 
 const WIKI = 'https://yugipedia.com/wiki/';
 
@@ -20,7 +21,8 @@ export default function CardDetail({ card, onClose }: { card: Card; onClose: () 
 
       <dl>
         <dt>Type</dt>
-        <dd className={`type-${card.cardType}`}>
+        <dd className={`frame-${frameOf(card)}`} title={`${FRAME_LABEL[frameOf(card)]} frame`}>
+          <span className="swatch" aria-hidden="true" />
           {card.cardType === 'Monster' ? monsterLine : `${card.spellTrapType} ${card.cardType}`}
         </dd>
         {card.cardType === 'Monster' && (

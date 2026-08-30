@@ -6,9 +6,15 @@
   --text: #e6e9ef;
   --muted: #8b95a7;
   --accent: #5b9dff;
-  --mon: #d8a657;
-  --spl: #3fb9a5;
-  --trp: #c77dbb;
+  /* Official card frame colours, per Yugipedia's "Card colors" page.
+     Trap is lightened 10% toward white (#BC5A84 -> #c36b90) so it clears
+     WCAG AA on the dark row background; the rest pass unmodified. */
+  --frame-normal: #fde68a;
+  --frame-effect: #ff8b53;
+  --frame-ritual: #9db5cc;
+  --frame-fusion: #a086b7;
+  --frame-spell:  #1d9e74;
+  --frame-trap:   #c36b90;
   --forbidden: #ff6b6b;
   --limited: #ffa94d;
   --semi: #ffd43b;
@@ -116,9 +122,19 @@ tbody tr[aria-selected="true"] { background: #1d2735; }
 td { padding: 6px 10px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 
-.type-Monster { color: var(--mon); }
-.type-Spell { color: var(--spl); }
-.type-Trap { color: var(--trp); }
+.frame-normal { color: var(--frame-normal); }
+.frame-effect { color: var(--frame-effect); }
+.frame-ritual { color: var(--frame-ritual); }
+.frame-fusion { color: var(--frame-fusion); }
+.frame-spell  { color: var(--frame-spell); }
+.frame-trap   { color: var(--frame-trap); }
+
+/* Frame colour as a leading swatch, so the type column scans by colour. */
+.swatch {
+  display: inline-block; width: 8px; height: 8px; border-radius: 2px;
+  margin-right: 7px; vertical-align: baseline; background: currentColor;
+  flex: none;
+}
 
 .ban { font-weight: 600; }
 .ban-Forbidden { color: var(--forbidden); }
