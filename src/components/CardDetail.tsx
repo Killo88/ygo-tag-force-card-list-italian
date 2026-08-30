@@ -5,6 +5,13 @@ const WIKI = 'https://yugipedia.com/wiki/';
 // BASE_URL keeps these correct under the /<repo>/ path GitHub Pages serves from.
 const IMG = `${import.meta.env.BASE_URL}img/cards/`;
 
+const RARITY_CLASS: Record<string, string> = {
+  'Common': 'rarity-common',
+  'Rare': 'rarity-rare',
+  'Super Rare': 'rarity-super',
+  'Ultra Rare': 'rarity-ultra',
+};
+
 /** ATK/DEF of "?" is stored as -1 by the build step. */
 const stat = (v: number | null | undefined) => (v == null ? '—' : v < 0 ? '?' : String(v));
 
@@ -64,7 +71,12 @@ export default function CardDetail({ card, onClose, onSelectPack }: {
       {card.sources.map((s, i) => {
         const body = (
           <>
-            <div className="nm">{s.name}{s.rarity ? ` · ${s.rarity}` : ''}</div>
+            <div className="nm">
+              {s.name}
+              {s.rarity && (
+                <> · <span className={`rarity ${RARITY_CLASS[s.rarity] ?? ''}`}>{s.rarity}</span></>
+              )}
+            </div>
             {(s.unlock || s.detail) && <div className="meta">{s.unlock ?? s.detail}</div>}
           </>
         );

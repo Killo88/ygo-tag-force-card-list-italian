@@ -22,6 +22,15 @@
   --rgb-fusion: 160, 134, 183;
   --rgb-spell:   29, 158, 116;
   --rgb-trap:   195, 107, 144;
+  /* Rarity, following the TCG foil conventions the game's rarity names come
+     from: Common has no foil, Rare a silver name, Super Rare holographic art,
+     Ultra Rare a gold name. The in-game renders don't encode rarity at a
+     resolution that can be sampled, so this follows the convention, not pixels. */
+  --rarity-common: #8f9bb0;
+  --rarity-rare: #cfd9e6;
+  --rarity-super: #5ec8d8;
+  --rarity-ultra: #f5c451;
+
   --forbidden: #ff6b6b;
   --limited: #ffa94d;
   --semi: #ffd43b;
@@ -220,6 +229,11 @@ button.source.is-link .go {
 }
 button.source.is-link:hover .go { color: var(--accent); }
 .source .nm { font-weight: 600; }
+.rarity { font-weight: 600; }
+.rarity-common { color: var(--rarity-common); }
+.rarity-rare   { color: var(--rarity-rare); }
+.rarity-super  { color: var(--rarity-super); }
+.rarity-ultra  { color: var(--rarity-ultra); }
 .source .meta { color: var(--muted); font-size: 12px; margin-top: 2px; }
 .links { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
 .links a { color: var(--accent); text-decoration: none; }
