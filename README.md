@@ -1,5 +1,7 @@
 # Yu-Gi-Oh! GX Tag Force — Card List
 
+**→ [kenneththomson.github.io/ygo-tag-force-card-list](https://kenneththomson.github.io/ygo-tag-force-card-list/)**
+
 A searchable, filterable database of every card in **Yu-Gi-Oh! GX Tag Force** (PSP, 2006),
 including **how to obtain each one** — which booster pack, at what rarity, and what unlocks
 that pack.
@@ -29,7 +31,7 @@ figures: 2,473 cards − 22 Monster Tokens = 2,451, of which 20 are anime-only "
 | Card stats and in-game text | `<Name> (Tag Force 1)` pages (988), falling back to the generic card page (1,463) |
 | Packs, contents, rarity, unlocks | The 48 individual Booster Pack pages |
 | Non-pack sources | Initial Deck, tutorial rewards, Card Converter, Plain Sandwich, story completion, Konami downloads |
-| Character rewards | MagicMaster87's Deck Recipe Guide
+| Character rewards | MagicMaster87's Deck Recipe Guide |
 | Ban lists | `Default Settings Lists` (default) and `Game Original Lists (Tag Force 1)` (alternate) |
 | Card and pack art | Yugipedia in-game screenshots, cropped and re-hosted locally |
 | Attribute / Type / Level icons | Yugipedia, re-hosted locally |
