@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import type { Filters } from '../filters';
 import { AttributeIcon, BanIcon, PropIcon, FrameIcon } from './Icons';
 
@@ -54,15 +55,34 @@ function Range({ label, min, max, onMin, onMax }: {
     <>
       <h2>{label}</h2>
       <div className="range">
-        <input type="number" placeholder="min" value={min} onChange={(e) => onMin(e.target.value)} />
+        <input type="number" placeholder="Min" value={min} onChange={(e) => onMin(e.target.value)} />
         <span>–</span>
-        <input type="number" placeholder="max" value={max} onChange={(e) => onMax(e.target.value)} />
+        <input type="number" placeholder="Max" value={max} onChange={(e) => onMax(e.target.value)} />
       </div>
     </>
   );
 }
 
 export default function FilterPanel({ filters, facets, activeCount, onChange, onReset }: Props) {
+  const searchRef = useRef<HTMLInputElement>(null);
+
+  // "/" focuses search, the usual shortcut for it. Ignored while the user is
+  // already typing somewhere, or when a modifier is held, so it never steals a
+  // real slash or a browser shortcut.
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+      const el = document.activeElement as HTMLElement | null;
+      const tag = el?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || el?.isContentEditable) return;
+      e.preventDefault();
+      searchRef.current?.focus();
+      searchRef.current?.select();
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, []);
+
   const toggle = (key: 'cardTypes' | 'monsterTypes' | 'spellTrapTypes' | 'attributes' | 'banStatuses') => (value: string) => {
     const list = filters[key];
     onChange({ [key]: list.includes(value) ? list.filter((v) => v !== value) : [...list, value] });
@@ -80,8 +100,17 @@ export default function FilterPanel({ filters, facets, activeCount, onChange, on
       </div>
 
       <h2>Search</h2>
-      <input className="search" placeholder="name or card text…" value={filters.q}
-        onChange={(e) => onChange({ q: e.target.value })} />
+      <div className="searchwrap">
+        <input
+          ref={searchRef}
+          className="search"
+          placeholder="Name or card text…"
+          value={filters.q}
+          onChange={(e) => onChange({ q: e.target.value })}
+          onKeyDown={(e) => { if (e.key === 'Escape') e.currentTarget.blur(); }}
+        />
+        {!filters.q && <kbd className="hint" aria-hidden="true">/</kbd>}
+      </div>
 
       <h2>Card type</h2>
       <ChipGroup options={CARD_TYPES} selected={filters.cardTypes} onToggle={toggle('cardTypes')}
