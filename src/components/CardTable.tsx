@@ -1,4 +1,3 @@
-import type React from 'react';
 import { useEffect, useRef } from 'react';
 import { useVirtualizer } from '@tanstack/react-virtual';
 import type { Card } from '../types';
@@ -13,7 +12,6 @@ interface Column {
   label: string;
   width: string;
   numeric?: boolean;
-  icon?: () => React.ReactNode;
 }
 
 
@@ -24,9 +22,9 @@ const COLUMNS: Column[] = [
   { key: 'cardType', label: 'Type', width: '176px' },
   { key: 'attribute', label: 'Attr', width: '96px' },
   { key: 'race', label: 'Monster type', width: '120px' },
-  { key: 'level', label: 'Lv', width: '58px', numeric: true, icon: () => <LevelIcon /> },
-  { key: 'atk', label: 'ATK', width: '74px', numeric: true, icon: () => <AtkIcon /> },
-  { key: 'def', label: 'DEF', width: '74px', numeric: true, icon: () => <DefIcon /> },
+  { key: 'level', label: 'Lv', width: '68px', numeric: true },
+  { key: 'atk', label: 'ATK', width: '86px', numeric: true },
+  { key: 'def', label: 'DEF', width: '86px', numeric: true },
   { key: 'banStatus', label: 'Ban', width: '118px' },
   { key: 'rarity', label: 'Rarity', width: '104px' },
 ];
@@ -97,7 +95,7 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
             {columns.map((c) => (
               <th key={c.key} className={c.numeric ? 'num' : ''} onClick={() => onSort(c.key)}
                 title={`Sort by ${c.label}`}>
-                {c.icon?.()}{c.label}{sort === c.key && <span className="arrow"> {desc ? '▼' : '▲'}</span>}
+                {c.label}{sort === c.key && <span className="arrow"> {desc ? '▼' : '▲'}</span>}
               </th>
             ))}
           </tr>
@@ -124,9 +122,18 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
                       </td>);
                     case 'race': return (
                       <td key="race" title={c.race ?? ''}><TypeIcon race={c.race} />{c.race ?? ''}</td>);
-                    case 'level': return <td key="level" className="num">{c.level ?? ''}</td>;
-                    case 'atk': return <td key="atk" className="num">{stat(c.atk)}</td>;
-                    case 'def': return <td key="def" className="num">{stat(c.def)}</td>;
+                    case 'level': return (
+                      <td key="level" className="num">
+                        {c.level != null && <><LevelIcon />{c.level}</>}
+                      </td>);
+                    case 'atk': return (
+                      <td key="atk" className="num">
+                        {c.atk != null && <><AtkIcon />{stat(c.atk)}</>}
+                      </td>);
+                    case 'def': return (
+                      <td key="def" className="num">
+                        {c.def != null && <><DefIcon />{stat(c.def)}</>}
+                      </td>);
                     case 'banStatus': return (
                       <td key="ban" className={`ban ban-${c.banStatus}`} title={c.banStatus}>
                         <BanIcon status={c.banStatus} />
