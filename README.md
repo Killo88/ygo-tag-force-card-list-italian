@@ -53,12 +53,11 @@ the PSP's native 480x272, but 134 are 3x supersampled (1440x816) and carry genui
 plus a few at 481x273, 1436x816 and 960x544 — a fixed-pixel crop silently slices the wrong region
 on those. Output is capped at 304px tall.
 
-Attribute, Type, card-frame, Spell/Trap property and Level icons come from `npm run data:icons`
-(40 files, 792KB). Attributes use
+Attribute, Type, Spell/Trap property and Level icons come from `npm run data:icons` (33 files, 860KB). Attributes use
 the standard printed-card symbols, matching the English cards shown here; Types use the Tag Force 6
-set, since Yugipedia has no Tag Force 1 type icons. Card frames and Spell/Trap properties both use
-Tag Force 1's own GX02 icons, so the Type column is iconified for every card rather than only for
-monsters. ATK and DEF have no printed symbol, so those two
+set, since Yugipedia has no Tag Force 1 type icons. Spell/Trap properties use the printed-card
+symbols: the Tag Force GX02 equivalents draw the whole card frame as a coloured box with the symbol
+tucked in a corner, which is illegible at 16px. ATK and DEF have no printed symbol, so those two
 are drawn inline as SVG.
 
 Refresh card and pack art with `npm run data:images` (resumable; skips anything already on disk). Requires `sips`

@@ -4,7 +4,7 @@ import { useVirtualizer } from '@tanstack/react-virtual';
 import type { Card } from '../types';
 import { frameOf } from '../cardFrame';
 import { RARITY_CLASS, rarityIn } from '../rarity';
-import { AttributeIcon, TypeIcon, CardTypeIcon, LevelIcon, AtkIcon, DefIcon, BanIcon } from './Icons';
+import { AttributeIcon, TypeIcon, PropertyIcon, LevelIcon, AtkIcon, DefIcon, BanIcon } from './Icons';
 
 export type SortKey = 'id' | 'name' | 'cardType' | 'attribute' | 'race' | 'level' | 'atk' | 'def' | 'banStatus' | 'rarity';
 
@@ -86,7 +86,7 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
                 <td className="num">{c.id}</td>
                 <td title={c.name}>{c.name}</td>
                 <td className={`frame-${frameOf(c)}`} title={subtype(c)}>
-                  <CardTypeIcon card={c} />{subtype(c)}
+                  <PropertyIcon card={c} />{subtype(c)}
                 </td>
                 <td title={c.attribute ?? ''}>
                   <AttributeIcon attribute={c.attribute} />{c.attribute ?? ''}

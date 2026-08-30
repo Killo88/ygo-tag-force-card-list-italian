@@ -1,5 +1,4 @@
 import type { Card } from '../types';
-import { frameOf } from '../cardFrame';
 
 const ICONS = `${import.meta.env.BASE_URL}img/icons/`;
 
@@ -24,32 +23,21 @@ export function TypeIcon({ race, size = 16 }: { race?: string | null; size?: num
 }
 
 /**
- * The card's own kind: Spells and Traps get their property icon (Continuous,
- * Quick-Play, Counter…), monsters get their frame (Normal, Effect, Fusion,
- * Ritual). Both halves come from Tag Force 1's own icon set, so the Type
- * column is iconified consistently rather than only for one card type.
+ * The Spell/Trap property symbol as printed on the card: Continuous, Equip,
+ * Quick-Play, Field, Ritual, Counter.
+ *
+ * Renders nothing for monsters and for Normal Spells/Traps, which matches the
+ * physical cards — neither carries a property symbol. A monster's frame is
+ * already conveyed by the row tint and the frame-coloured Type text, so a frame
+ * icon here would be a redundant coloured box.
  */
-export function CardTypeIcon({ card, size = 16 }: { card: Card; size?: number }) {
-  let file: string;
-  let label: string;
-
-  if (card.cardType === 'Spell' || card.cardType === 'Trap') {
-    const prop = card.spellTrapType ?? 'Normal';
-    file = `${card.cardType.toLowerCase()}-${slug(prop)}.png`;
-    label = `${prop} ${card.cardType}`;
-  } else {
-    const frame = frameOf(card);
-    // Flip/Toon/Spirit/Union are Effect monsters and share its frame.
-    const name = frame === 'normal' ? 'Normal'
-      : frame === 'ritual' ? 'Ritual'
-      : frame === 'fusion' ? 'Fusion' : 'Effect';
-    file = `frame-${slug(name)}.png`;
-    label = `${name} Monster`;
-  }
-
+export function PropertyIcon({ card, size = 16 }: { card: Card; size?: number }) {
+  if (card.cardType === 'Monster') return null;
+  const prop = card.spellTrapType;
+  if (!prop || prop === 'Normal') return null;
   return (
-    <img className="icon" src={`${ICONS}${file}`} alt="" title={label}
-      width={size} height={size} loading="lazy" />
+    <img className="icon" src={`${ICONS}prop-${slug(prop)}.svg`} alt=""
+      title={`${prop} ${card.cardType}`} width={size} height={size} loading="lazy" />
   );
 }
 
