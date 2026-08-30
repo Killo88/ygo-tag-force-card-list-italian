@@ -4,6 +4,7 @@
     "name": "First Monster",
     "unlock": "Available from the start",
     "size": 72,
+    "image": "First Monster-Booster-GX02-Localized.png",
     "coverCard": "Blue-Eyes White Dragon",
     "cost": 100,
     "cards": [
@@ -304,6 +305,7 @@
     "name": "First Spell-Trap",
     "unlock": "Available from the start",
     "size": 68,
+    "image": "First Spell-Trap-Booster-GX02-Localized.png",
     "coverCard": "Swords of Revealing Light",
     "cost": 100,
     "cards": [
@@ -588,6 +590,7 @@
     "name": "First Fusion",
     "unlock": "Available after May 7",
     "size": 67,
+    "image": "First Fusion-Booster-GX02-Localized.png",
     "coverCard": "Polymerization",
     "cost": 100,
     "cards": [
@@ -868,6 +871,7 @@
     "name": "First Effect Monster",
     "unlock": "Available from the start",
     "size": 57,
+    "image": "First Effect Monster-Booster-GX02-Localized.png",
     "coverCard": "Kuriboh",
     "cost": 150,
     "cards": [
@@ -1108,6 +1112,7 @@
     "name": "Step Up Spell-Trap",
     "unlock": "Available from the start",
     "size": 68,
+    "image": "Step Up Spell-Trap-Booster-GX02-Localized.png",
     "coverCard": "Magical Hats",
     "cost": 150,
     "cards": [
@@ -1392,6 +1397,7 @@
     "name": "Step Up Fusion",
     "unlock": "Available after May 7",
     "size": 63,
+    "image": "Step Up fusion-Booster-GX02-Localized.png",
     "coverCard": "Fusion Gate",
     "cost": 150,
     "cards": [
@@ -1656,6 +1662,7 @@
     "name": "Anti Effect",
     "unlock": "Have at least 80% of the cards from First Effect Monster, Step Up Spell・Trap, and Step Up Fusion",
     "size": 48,
+    "image": "Anti Effect-Booster-GX02-Localized.png",
     "coverCard": "Jinzo",
     "cost": 100,
     "cards": [
@@ -1860,6 +1867,7 @@
     "name": "Life Breaker",
     "unlock": "Have at least 80% of the cards from First Effect Monster, Step Up Spell・Trap, and Step Up Fusion",
     "size": 54,
+    "image": "Life Breaker-Booster-GX02-Localized.png",
     "coverCard": "Sakuretsu Armor",
     "cost": 100,
     "cards": [
@@ -2088,6 +2096,7 @@
     "name": "Go Go Direct",
     "unlock": "Have at least 80% of the cards from First Effect Monster, Step Up Spell・Trap, and Step Up Fusion",
     "size": 53,
+    "image": "Go Go Direct-Booster-GX02-Localized.png",
     "coverCard": "Shooting Star Bow - Ceal",
     "cost": 100,
     "cards": [
@@ -2312,6 +2321,7 @@
     "name": "Visitor from the Dark",
     "unlock": "First stage Monday",
     "size": 54,
+    "image": "Visitor from the Dark-Booster-GX02-Localized.png",
     "coverCard": "Don Zaloog",
     "cost": 100,
     "cards": [
@@ -2540,6 +2550,7 @@
     "name": "Emergent Fire",
     "unlock": "First stage Tuesday",
     "size": 51,
+    "image": "Emergent Fire-Booster-GX02-Localized.png",
     "coverCard": "Sacred Phoenix of Nephthys",
     "cost": 100,
     "cards": [
@@ -2756,6 +2767,7 @@
     "name": "Water of Life",
     "unlock": "First stage Wednesday",
     "size": 54,
+    "image": "Water of Life-Booster-GX02-Localized.png",
     "coverCard": "Mobius the Frost Monarch",
     "cost": 100,
     "cards": [
@@ -2984,6 +2996,7 @@
     "name": "Gift of Wind",
     "unlock": "First stage Thursday",
     "size": 51,
+    "image": "Gift of Wind-Booster-GX02-Localized.png",
     "coverCard": "The Tricky",
     "cost": 100,
     "cards": [
@@ -3200,6 +3213,7 @@
     "name": "Platinum Light",
     "unlock": "First stage Friday",
     "size": 52,
+    "image": "Platinum Light-Booster-GX02-Localized.png",
     "coverCard": "The Creator",
     "cost": 100,
     "cards": [
@@ -3420,6 +3434,7 @@
     "name": "Earth Dwellers",
     "unlock": "First stage Saturday",
     "size": 55,
+    "image": "Earth Dwellers-Booster-GX02-Localized.png",
     "coverCard": "Megarock Dragon",
     "cost": 100,
     "cards": [
@@ -3652,6 +3667,7 @@
     "name": "Lucky Economy Pack",
     "unlock": "First stage Sunday",
     "size": 317,
+    "image": "Lucky Economy Pack-Booster-GX02-Localized.png",
     "coverCard": "Elemental Mistress Doriado",
     "cost": 300,
     "cards": [
@@ -4939,6 +4955,7 @@
     "name": "Endless Thoughts",
     "unlock": "Player over level 5",
     "size": 55,
+    "image": "Endless Thoughts-Booster-GX02-Localized.png",
     "coverCard": "Call of the Haunted",
     "cost": 100,
     "cards": [
@@ -5171,6 +5188,7 @@
     "name": "Flip the Picture",
     "unlock": "Player over level 10",
     "size": 51,
+    "image": "Flip the Picture-Booster-GX02-Localized.png",
     "coverCard": "Cyber Jar",
     "cost": 100,
     "cards": [
@@ -5387,6 +5405,7 @@
     "name": "Equip Me",
     "unlock": "Player over level 15",
     "size": 59,
+    "image": "Equip Me-Booster-GX02-Localized.png",
     "coverCard": "Axe of Despair",
     "cost": 100,
     "cards": [
@@ -5635,6 +5654,7 @@
     "name": "More Eternal Memories",
     "unlock": "Player over level 20",
     "size": 56,
+    "image": "More Eternal Memories-Booster-GX02-Localized.png",
     "coverCard": "Destiny Board",
     "cost": 100,
     "cards": [
@@ -5871,6 +5891,7 @@
     "name": "Speed King",
     "unlock": "Player over level 25",
     "size": 41,
+    "image": "Speed King-Booster-GX02-Localized.png",
     "coverCard": "Negate Attack",
     "cost": 100,
     "cards": [
@@ -6047,6 +6068,7 @@
     "name": "Spice of Duel",
     "unlock": "Player over level 30",
     "size": 58,
+    "image": "Spice of Duel-Booster-GX02-Localized.png",
     "coverCard": "VWXYZ-Dragon Catapult Cannon",
     "cost": 100,
     "cards": [
@@ -6291,6 +6313,7 @@
     "name": "Fairy's Sky",
     "unlock": "Player over level 35",
     "size": 48,
+    "image": "Fairy's Sky-Booster-GX02-Localized.png",
     "coverCard": "The Sanctuary in the Sky",
     "cost": 100,
     "cards": [
@@ -6495,6 +6518,7 @@
     "name": "Dragon Drive",
     "unlock": "Player over level 40",
     "size": 46,
+    "image": "Dragon Drive-Booster-GX02-Localized.png",
     "coverCard": "White Horns D.",
     "cost": 100,
     "cards": [
@@ -6691,6 +6715,7 @@
     "name": "Fiend Night",
     "unlock": "Player over level 45",
     "size": 52,
+    "image": "Fiend Night-Booster-GX02-Localized.png",
     "coverCard": "Dark Ruler Ha Des",
     "cost": 100,
     "cards": [
@@ -6911,6 +6936,7 @@
     "name": "Skillful Spellcasters",
     "unlock": "At least five characters cleared all three stages",
     "size": 49,
+    "image": "Skillful Spellcasters-Booster-GX02-Localized.png",
     "coverCard": "Dark Magician of Chaos",
     "cost": 100,
     "cards": [
@@ -7119,6 +7145,7 @@
     "name": "Cold Skin",
     "unlock": "50% collected at the Duel Ranking",
     "size": 50,
+    "image": "Cold Skin-Booster-GX02-Localized.png",
     "coverCard": "Vampire Lord",
     "cost": 100,
     "cards": [
@@ -7331,6 +7358,7 @@
     "name": "Ritual Dance",
     "unlock": "Player play time more than 20 hours",
     "size": 47,
+    "image": "Ritual Dance-Booster-GX02-Localized.png",
     "coverCard": "Dark Master - Zorc",
     "cost": 100,
     "cards": [
@@ -7531,6 +7559,7 @@
     "name": "Symbol 50",
     "unlock": "Player over level 50",
     "size": 466,
+    "image": "Symbol 50-Booster-GX02-Localized.png",
     "coverCard": "F.G.D.",
     "cost": 300,
     "cards": [
@@ -9417,6 +9446,7 @@
     "name": "Wave of the Future",
     "unlock": "Ten consecutive wins",
     "size": 52,
+    "image": "Wave of the Future-Booster-GX02-Localized.png",
     "coverCard": "Chimeratech Overdragon",
     "cost": 300,
     "cards": [
@@ -9637,6 +9667,7 @@
     "name": "Good Ol' Days",
     "unlock": "Ten consecutive losses",
     "size": 49,
+    "image": "Good Ol' Days-Booster-GX02-Localized.png",
     "coverCard": "Exodia the Forbidden One",
     "cost": 300,
     "cards": [
@@ -9845,6 +9876,7 @@
     "name": "Hero Emerges!",
     "unlock": "Have the best relation with Jaden Yuki",
     "size": 60,
+    "image": "Hero Emerges!-Booster-GX02-Localized.png",
     "coverCard": "Elemental Hero Flame Wingman",
     "cost": 100,
     "cards": [
@@ -10097,6 +10129,7 @@
     "name": "A Machine's Soul Never Sleeps",
     "unlock": "Have the best relation with Syrus Truesdale",
     "size": 40,
+    "image": "A Machine's Soul Never Sleeps-Booster-GX02-Localized.png",
     "coverCard": "Super Vehicroid Jumbo Drill",
     "cost": 100,
     "cards": [
@@ -10269,6 +10302,7 @@
     "name": "Beast Kingdom",
     "unlock": "Have the best relation with Chumley Huffington",
     "size": 40,
+    "image": "Beast Kingdom-Booster-GX02-Localized.png",
     "coverCard": "Des Koala",
     "cost": 100,
     "cards": [
@@ -10441,6 +10475,7 @@
     "name": "Maiden's Heartbeat",
     "unlock": "Have the best relation with Alexis Rhodes",
     "size": 39,
+    "image": "Maiden's Heartbeat-Booster-GX02-Localized.png",
     "coverCard": "Cyber Blader",
     "cost": 100,
     "cards": [
@@ -10609,6 +10644,7 @@
     "name": "Never Give Up",
     "unlock": "Have the best relation with Chazz Princeton",
     "size": 40,
+    "image": "Never Give Up-Booster-GX02-Localized.png",
     "coverCard": "Ojama King",
     "cost": 100,
     "cards": [
@@ -10781,6 +10817,7 @@
     "name": "Warrior's Pyramid",
     "unlock": "Have the best relation with Bastion Misawa",
     "size": 40,
+    "image": "Warrior's Pyramid-Booster-GX02-Localized.png",
     "coverCard": "Water Dragon",
     "cost": 100,
     "cards": [
@@ -10953,6 +10990,7 @@
     "name": "Technology Master",
     "unlock": "Have the best relation with Zane Truesdale",
     "size": 40,
+    "image": "Technology Master-Booster-GX02-Localized.png",
     "coverCard": "Cyber Dragon",
     "cost": 100,
     "cards": [
@@ -11125,6 +11163,7 @@
     "name": "Bit Players",
     "unlock": "Use the characters in page two to finish stages 2 and 3",
     "size": 500,
+    "image": "Bit Players-Booster-GX02-Localized.png",
     "coverCard": "Phantom Beast Wild-Horn",
     "cost": 100,
     "cards": [
@@ -13182,6 +13221,7 @@
     "name": "Vanilla Gloom",
     "unlock": "Using the characters in page three to finish stages 2 and 3",
     "size": 170,
+    "image": "Vanilla Gloom-Booster-GX02-Localized.png",
     "coverCard": "Swordsman of Landstar",
     "cost": 100,
     "cards": [
@@ -13874,6 +13914,7 @@
     "name": "Tag Survivor",
     "unlock": "Enter stage 2",
     "size": 52,
+    "image": "Tag Survivor-Booster-GX02-Localized.png",
     "coverCard": "Damage Condenser",
     "cost": 100,
     "cards": [
@@ -14094,6 +14135,7 @@
     "name": "Princeton Power",
     "unlock": "Clear stages 2 and 3 with all three of the Princeton Brothers",
     "size": 38,
+    "image": "Princeton Power-Booster-GX02-Localized.png",
     "coverCard": "King Dragun",
     "cost": 50,
     "cards": [
@@ -14258,6 +14300,7 @@
     "name": "Approach the Hotties",
     "unlock": "Clear stages 2 and 3 with Mindy",
     "size": 35,
+    "image": "Approach the Hotties-Booster-GX02-Localized.png",
     "coverCard": "Dark Paladin",
     "cost": 100,
     "cards": [
@@ -14410,6 +14453,7 @@
     "name": "Dorothy's Soul",
     "unlock": "Clear stages 2 and 3 with Ms. Dorothy",
     "size": 43,
+    "image": "Dorothy's Soul-Booster-GX02-Localized.png",
     "coverCard": "Royal Knight",
     "cost": 50,
     "cards": [
@@ -14594,6 +14638,7 @@
     "name": "Sadie's Soul",
     "unlock": "Clear stages 2 and 3 with Sadie",
     "size": 43,
+    "image": "Sadie's Soul-Booster-GX02-Localized.png",
     "coverCard": "Lava Golem",
     "cost": 50,
     "cards": [
@@ -14778,6 +14823,7 @@
     "name": "Midday Constellation (Noon Star)",
     "unlock": "Enter the Konami Code; up up down down left right left right × ○, while browsing packs in the shop",
     "size": 27,
+    "image": "Midday Constellation (Noon Star)-Booster-GX02-Localized.png",
     "coverCard": "Victory Viper XX03",
     "cost": 5730,
     "cards": [
@@ -14898,6 +14944,7 @@
     "name": "Double Triple Destiny Draw",
     "unlock": "Acquire the Golden Egg Sandwich",
     "size": 39,
+    "image": "Double Triple Destiny Draw-Booster-GX02-Localized.png",
     "coverCard": "Pot of Greed",
     "cost": 100,
     "cards": [
@@ -15066,6 +15113,7 @@
     "name": "Checkered Flag",
     "unlock": "Have over 90% cards collected",
     "size": null,
+    "image": "Checkered Flag-Booster-GX02-Localized.png",
     "coverCard": null,
     "cost": 300,
     "cards": [

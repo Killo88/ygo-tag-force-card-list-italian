@@ -47,6 +47,9 @@ const packs = entries.map((entry) => {
   return {
     ...entry,
     size: info.size ? Number(info.size) : null,
+    // Read the cover filename from the infobox rather than deriving it from the
+    // pack name: at least one pack's page title differs in case from its link.
+    image: info.image ? clean(info.image) : null,
     coverCard: info.cover_card ? clean(info.cover_card) : null,
     cost: cost ? Number(cost[1].replace(/,/g, '')) : null,
     cards,

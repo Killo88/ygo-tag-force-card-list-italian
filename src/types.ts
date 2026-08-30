@@ -45,5 +45,6 @@ export interface Pack {
   coverCard: string | null;
   cost: number | null;
   count: number;
+  slug: string;
   derivedFrom: string[] | null;
 }

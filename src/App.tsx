@@ -60,7 +60,7 @@ export default function App() {
   return (
     <div className="app">
       <header className="topbar">
-        <h1>GX Tag Force — Card List</h1>
+        <h1>Yu-Gi-Oh! GX Tag Force — Card List</h1>
         <span className="sub">{CARDS.length} cards · {PACKS.length} packs</span>
         <div className="spacer" />
         <div className="tabs" role="tablist">

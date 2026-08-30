@@ -149,8 +149,12 @@ const unobtainable = playable.filter((c) => !c.sources.length);
 
 // -------------------------------------------------------------------- output
 writeFileSync('src/data/cards.json', JSON.stringify(playable));
+// Slug must match scripts/fetch-images.mjs so the app can find the cover art.
+const packSlug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 writeFileSync('src/data/packs.json', JSON.stringify(
-  packs.map(({ cards, derivedNote, ...rest }) => ({ ...rest, count: cards.length }))));
+  packs.map(({ cards, derivedNote, image, ...rest }) => ({
+    ...rest, count: cards.length, slug: packSlug(rest.name),
+  }))));
 
 console.log(`\n${playable.length} playable cards  (+${all.length - playable.length} tokens excluded)`);
 console.log(`  ${playable.filter((c) => c.hasGamePage).length} from Tag Force 1 pages, ` +

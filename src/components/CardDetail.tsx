@@ -2,6 +2,8 @@ import type { Card } from '../types';
 import { frameOf, FRAME_LABEL } from '../cardFrame';
 
 const WIKI = 'https://yugipedia.com/wiki/';
+// BASE_URL keeps these correct under the /<repo>/ path GitHub Pages serves from.
+const IMG = `${import.meta.env.BASE_URL}img/cards/`;
 
 /** ATK/DEF of "?" is stored as -1 by the build step. */
 const stat = (v: number | null | undefined) => (v == null ? '—' : v < 0 ? '?' : String(v));
@@ -12,6 +14,15 @@ export default function CardDetail({ card, onClose }: { card: Card; onClose: () 
   return (
     <aside className="detail">
       <button className="close" onClick={onClose} aria-label="Close">×</button>
+      <img
+        className="cardart"
+        src={`${IMG}${card.id}.webp`}
+        alt={`${card.name} as rendered in-game`}
+        width={108}
+        height={152}
+        loading="lazy"
+        onError={(e) => { e.currentTarget.style.display = 'none'; }}
+      />
       <h3>{card.name}</h3>
       <div className="id">
         #{card.id}
