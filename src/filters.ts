@@ -52,6 +52,18 @@ export function applyFilters(cards: Card[], f: Filters): Card[] {
   });
 }
 
+/** How many filters are actually narrowing the list — drives the "Clear all" button. */
+export function countActive(f: Filters): number {
+  let n = 0;
+  for (const key of Object.keys(EMPTY_FILTERS) as (keyof Filters)[]) {
+    const v = f[key];
+    if (Array.isArray(v)) n += v.length ? 1 : 0;
+    else if (typeof v === 'boolean') n += v ? 1 : 0;
+    else n += v ? 1 : 0;
+  }
+  return n;
+}
+
 /** Serialise only non-default values, so shared URLs stay short and readable. */
 export function filtersToParams(f: Filters): URLSearchParams {
   const p = new URLSearchParams();

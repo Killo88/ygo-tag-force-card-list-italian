@@ -68,11 +68,11 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
           </tr>
         </thead>
         <tbody>
-          {padTop > 0 && <tr style={{ height: padTop }} />}
+          {padTop > 0 && <tr className="pad" style={{ height: padTop }} />}
           {items.map((v) => {
             const c = cards[v.index];
             return (
-              <tr key={c.id} style={{ height: ROW_HEIGHT }}
+              <tr key={c.id} className={`row-${frameOf(c)}`} style={{ height: ROW_HEIGHT }}
                 aria-selected={selected?.id === c.id} onClick={() => onSelect(c)}>
                 <td className="num">{c.id}</td>
                 <td title={c.name}>{c.name}</td>
@@ -90,7 +90,7 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
               </tr>
             );
           })}
-          {padBottom > 0 && <tr style={{ height: padBottom }} />}
+          {padBottom > 0 && <tr className="pad" style={{ height: padBottom }} />}
         </tbody>
       </table>
       {cards.length === 0 && <div className="empty">No cards match these filters.</div>}

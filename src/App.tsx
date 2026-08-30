@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import cardsData from './data/cards.json';
 import packsData from './data/packs.json';
 import type { Card, Pack } from './types';
-import { applyFilters, EMPTY_FILTERS, filtersFromParams, filtersToParams, type Filters } from './filters';
+import { applyFilters, countActive, EMPTY_FILTERS, filtersFromParams, filtersToParams, type Filters } from './filters';
 import FilterPanel from './components/FilterPanel';
 import CardTable, { type SortKey } from './components/CardTable';
 import CardDetail from './components/CardDetail';
@@ -71,8 +71,8 @@ export default function App() {
 
       <div className="body">
         {tab === 'cards' && (
-          <FilterPanel filters={filters} facets={facets} onChange={update}
-            onReset={() => setFilters(EMPTY_FILTERS)} />
+          <FilterPanel filters={filters} facets={facets} activeCount={countActive(filters)}
+            onChange={update} onReset={() => setFilters(EMPTY_FILTERS)} />
         )}
 
         <main className="main">

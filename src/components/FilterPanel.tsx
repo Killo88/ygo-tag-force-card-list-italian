@@ -11,6 +11,7 @@ interface Facets {
 interface Props {
   filters: Filters;
   facets: Facets;
+  activeCount: number;
   onChange: (patch: Partial<Filters>) => void;
   onReset: () => void;
 }
@@ -41,15 +42,15 @@ function Range({ label, min, max, onMin, onMax }: {
     <>
       <h2>{label}</h2>
       <div className="range">
-        <input type="number" placeholder="min" value={min} onChange={(e) => onMin(e.target.value)} />
+        <input type="number" placeholder="MIN" value={min} onChange={(e) => onMin(e.target.value)} />
         <span>–</span>
-        <input type="number" placeholder="max" value={max} onChange={(e) => onMax(e.target.value)} />
+        <input type="number" placeholder="MAX" value={max} onChange={(e) => onMax(e.target.value)} />
       </div>
     </>
   );
 }
 
-export default function FilterPanel({ filters, facets, onChange, onReset }: Props) {
+export default function FilterPanel({ filters, facets, activeCount, onChange, onReset }: Props) {
   const toggle = (key: 'cardTypes' | 'monsterTypes' | 'spellTrapTypes' | 'attributes' | 'banStatuses') => (value: string) => {
     const list = filters[key];
     onChange({ [key]: list.includes(value) ? list.filter((v) => v !== value) : [...list, value] });
@@ -57,6 +58,15 @@ export default function FilterPanel({ filters, facets, onChange, onReset }: Prop
 
   return (
     <aside className="filters">
+      <div className="filterhead">
+        <span className="label">Filters</span>
+        {activeCount > 0 && <span className="n">{activeCount}</span>}
+        <span className="spacer" />
+        <button className="clear" onClick={onReset} disabled={activeCount === 0}>
+          Clear all
+        </button>
+      </div>
+
       <h2>Search</h2>
       <input className="search" placeholder="Name or card text…" value={filters.q}
         onChange={(e) => onChange({ q: e.target.value })} />
@@ -88,17 +98,17 @@ export default function FilterPanel({ filters, facets, onChange, onReset }: Prop
         {facets.archetypes.map((a) => <option key={a} value={a}>{a}</option>)}
       </select>
 
-      <h2>Obtainable from</h2>
+      <h2>Packs</h2>
       <select className="control" value={filters.pack} onChange={(e) => onChange({ pack: e.target.value })}>
-        <option value="">Any source</option>
+        <option value="">Any</option>
         {facets.packs.map((p) => <option key={p} value={p}>{p}</option>)}
       </select>
 
-      <h2>Source kind</h2>
+      <h2>Source</h2>
       <select className="control" value={filters.sourceKind} onChange={(e) => onChange({ sourceKind: e.target.value })}>
         <option value="">Any</option>
-        <option value="pack">Booster pack</option>
-        <option value="bonus">Reward / converter / other</option>
+        <option value="pack">Booster Pack</option>
+        <option value="bonus">Others</option>
       </select>
 
       <Range label="Level" min={filters.levelMin} max={filters.levelMax}
@@ -113,8 +123,6 @@ export default function FilterPanel({ filters, facets, onChange, onReset }: Prop
         <button className="chip" aria-pressed={filters.gameOriginal}
           onClick={() => onChange({ gameOriginal: !filters.gameOriginal })}>Game Original only</button>
       </div>
-
-      <button className="reset" onClick={onReset}>Reset all filters</button>
     </aside>
   );
 }

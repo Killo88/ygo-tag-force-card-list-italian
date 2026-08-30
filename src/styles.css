@@ -15,6 +15,13 @@
   --frame-fusion: #a086b7;
   --frame-spell:  #1d9e74;
   --frame-trap:   #c36b90;
+  /* Same colours as RGB triples, for tinting rows without a second palette. */
+  --rgb-normal: 253, 230, 138;
+  --rgb-effect: 255, 139, 83;
+  --rgb-ritual: 157, 181, 204;
+  --rgb-fusion: 160, 134, 183;
+  --rgb-spell:   29, 158, 116;
+  --rgb-trap:   195, 107, 144;
   --forbidden: #ff6b6b;
   --limited: #ffa94d;
   --semi: #ffd43b;
@@ -57,9 +64,29 @@ button, input, select { font: inherit; color: inherit; }
 
 /* --------------------------------------------------------------- filters */
 .filters {
-  width: 260px; flex: none; overflow-y: auto; padding: 14px;
+  width: 260px; flex: none; overflow-y: auto; padding: 0 14px 14px;
   border-right: 1px solid var(--line); background: var(--panel);
 }
+
+/* Sticky so "Clear" is always reachable, however far down the list you are. */
+.filterhead {
+  position: sticky; top: 0; z-index: 2;
+  display: flex; align-items: center; gap: 8px;
+  margin: 0 -14px 4px; padding: 12px 14px;
+  background: var(--panel); border-bottom: 1px solid var(--line);
+}
+.filterhead .label { font-size: 12px; font-weight: 650; }
+.filterhead .n {
+  padding: 1px 7px; border-radius: 999px; font-size: 11px; font-weight: 600;
+  background: var(--accent); color: #08111f;
+}
+.filterhead .spacer { flex: 1; }
+.filterhead .clear {
+  padding: 4px 10px; border-radius: var(--radius); cursor: pointer;
+  background: var(--panel-2); border: 1px solid var(--line); color: var(--muted);
+}
+.filterhead .clear:hover:not(:disabled) { color: var(--text); border-color: var(--accent); }
+.filterhead .clear:disabled { opacity: .4; cursor: default; }
 .filters h2 {
   font-size: 11px; text-transform: uppercase; letter-spacing: .8px;
   color: var(--muted); margin: 18px 0 7px; font-weight: 600;
@@ -92,13 +119,6 @@ select.control {
 }
 .range span { color: var(--muted); }
 
-.reset {
-  margin-top: 18px; width: 100%; padding: 8px; cursor: pointer;
-  background: var(--panel-2); border: 1px solid var(--line);
-  border-radius: var(--radius); color: var(--muted);
-}
-.reset:hover { color: var(--text); border-color: var(--accent); }
-
 /* ----------------------------------------------------------------- table */
 .main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .count { padding: 8px 14px; color: var(--muted); border-bottom: 1px solid var(--line); flex: none; }
@@ -116,9 +136,31 @@ thead th {
 thead th:hover { color: var(--text); }
 thead th .arrow { color: var(--accent); }
 
-tbody tr { cursor: pointer; border-bottom: 1px solid rgba(38,45,56,.5); }
-tbody tr:hover { background: var(--panel-2); }
-tbody tr[aria-selected="true"] { background: #1d2735; }
+tbody tr {
+  cursor: pointer;
+  border-bottom: 1px solid rgba(38, 45, 56, .5);
+  /* Each row carries its frame colour via --row-rgb; tint stays low so 2451
+     rows read as a colour-coded list rather than a block of colour. */
+  background: rgba(var(--row-rgb), .07);
+  box-shadow: inset 3px 0 0 rgb(var(--row-rgb));
+}
+tbody tr:hover { background: rgba(var(--row-rgb), .15); }
+tbody tr[aria-selected="true"] {
+  background: rgba(var(--row-rgb), .22);
+  box-shadow: inset 3px 0 0 rgb(var(--row-rgb)), inset 0 0 0 1px rgba(var(--row-rgb), .45);
+}
+tbody tr.pad { background: none; box-shadow: none; }
+
+/* The dash for Unlimited sits on a tinted row, where the sidebar's --muted
+   would fall under 4.5:1. Lifted here only, leaving the rest of the UI alone. */
+tbody .ban-Unlimited { color: #a7b0c0; }
+
+.row-normal { --row-rgb: var(--rgb-normal); }
+.row-effect { --row-rgb: var(--rgb-effect); }
+.row-ritual { --row-rgb: var(--rgb-ritual); }
+.row-fusion { --row-rgb: var(--rgb-fusion); }
+.row-spell  { --row-rgb: var(--rgb-spell); }
+.row-trap   { --row-rgb: var(--rgb-trap); }
 td { padding: 6px 10px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 
