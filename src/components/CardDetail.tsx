@@ -56,11 +56,11 @@ export default function CardDetail({ card, onClose, onSelectPack }: {
           <>
             <dt>Attribute</dt>
             <dd className={card.attribute ? `attr-${card.attribute}` : ''}>
-              <AttributeIcon attribute={card.attribute} /> {card.attribute}
+              <AttributeIcon attribute={card.attribute} />{card.attribute}
             </dd>
-            <dt>Level</dt><dd><LevelIcon /> {card.level}</dd>
+            <dt>Level</dt><dd><LevelIcon />{card.level}</dd>
             <dt>ATK / DEF</dt>
-            <dd><AtkIcon /> {stat(card.atk)} &nbsp; <DefIcon /> {stat(card.def)}</dd>
+            <dd><AtkIcon />{stat(card.atk)}<span className="sep" /><DefIcon />{stat(card.def)}</dd>
           </>
         )}
         <dt>Ban status</dt>
