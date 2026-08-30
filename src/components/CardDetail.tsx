@@ -45,10 +45,12 @@ export default function CardDetail({ card, onClose, onSelectPack }: {
       <dl>
         <dt>Type</dt>
         <dd className={`frame-${frameOf(card)}`} title={`${FRAME_LABEL[frameOf(card)]} frame`}>
-          <CardTypeIcon card={card} />
+          {/* Monsters show only their Type icon here: the frame is already
+              carried by the heading colour, so a frame swatch would repeat it.
+              Spells and Traps keep theirs, which is their property symbol. */}
           {card.cardType === 'Monster'
             ? <><TypeIcon race={card.race} />{monsterLine}</>
-            : `${card.spellTrapType} ${card.cardType}`}
+            : <><CardTypeIcon card={card} />{`${card.spellTrapType} ${card.cardType}`}</>}
         </dd>
         {card.cardType === 'Monster' && (
           <>
