@@ -7,6 +7,8 @@ import FilterPanel from './components/FilterPanel';
 import CardTable, { type SortKey } from './components/CardTable';
 import CardDetail from './components/CardDetail';
 import PackView from './components/PackView';
+import PackBanner from './components/PackBanner';
+import { RARITY_RANK, rarityIn } from './rarity';
 
 const CARDS = cardsData as Card[];
 const PACKS = packsData as Pack[];
@@ -34,12 +36,24 @@ export default function App() {
     spellTrapTypes: uniqueSorted(CARDS.map((c) => c.spellTrapType)),
   }), []);
 
+  const activePack = useMemo(
+    () => PACKS.find((p) => p.name === filters.pack) ?? null,
+    [filters.pack],
+  );
+
   const visible = useMemo(() => {
     const rows = applyFilters(CARDS, filters);
     const dir = desc ? -1 : 1;
     return [...rows].sort((a, b) => {
-      const x = a[sort] ?? null;
-      const y = b[sort] ?? null;
+      // Rarity sorts by pull rate, not alphabetically, and only means
+      // anything while the list is scoped to one pack.
+      if (sort === 'rarity') {
+        const rx = RARITY_RANK[rarityIn(a, filters.pack) ?? ''] ?? 0;
+        const ry = RARITY_RANK[rarityIn(b, filters.pack) ?? ''] ?? 0;
+        return rx === ry ? a.id - b.id : (rx - ry) * dir;
+      }
+      const x = a[sort as keyof typeof a] ?? null;
+      const y = b[sort as keyof typeof b] ?? null;
       // Blanks always sort last, regardless of direction.
       if (x === null && y === null) return 0;
       if (x === null) return 1;
@@ -50,6 +64,10 @@ export default function App() {
   }, [filters, sort, desc]);
 
   const update = (patch: Partial<Filters>) => setFilters((f) => ({ ...f, ...patch }));
+
+  useEffect(() => {
+    if (!filters.pack && sort === 'rarity') { setSort('id'); setDesc(false); }
+  }, [filters.pack, sort]);
 
   const handleSort = (key: SortKey) => {
     if (key === sort) setDesc((d) => !d);
@@ -77,12 +95,18 @@ export default function App() {
         <main className="main">
           {tab === 'cards' ? (
             <>
+              {activePack && (
+                <PackBanner
+                  pack={activePack}
+                  shown={visible.length}
+                  onClear={() => update({ pack: '' })}
+                />
+              )}
               <div className="count">
                 <b>{visible.length.toLocaleString()}</b> of {CARDS.length.toLocaleString()} cards
-                {filters.pack && <> · in <b>{filters.pack}</b></>}
               </div>
               <CardTable cards={visible} sort={sort} desc={desc} onSort={handleSort}
-                selected={selected} onSelect={setSelected} />
+                selected={selected} onSelect={setSelected} pack={filters.pack || null} />
             </>
           ) : (
             <PackView packs={PACKS} onSelect={(name) => {

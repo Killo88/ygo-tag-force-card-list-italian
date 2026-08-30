@@ -2,8 +2,9 @@ import { useRef } from 'react';
 import { useVirtualizer } from '@tanstack/react-virtual';
 import type { Card } from '../types';
 import { frameOf } from '../cardFrame';
+import { RARITY_CLASS, rarityIn } from '../rarity';
 
-export type SortKey = 'id' | 'name' | 'cardType' | 'attribute' | 'race' | 'level' | 'atk' | 'def' | 'banStatus';
+export type SortKey = 'id' | 'name' | 'cardType' | 'attribute' | 'race' | 'level' | 'atk' | 'def' | 'banStatus' | 'rarity';
 
 interface Column {
   key: SortKey;
@@ -11,6 +12,8 @@ interface Column {
   width: string;
   numeric?: boolean;
 }
+
+const RARITY_COLUMN: Column = { key: 'rarity', label: 'Rarity', width: '104px' };
 
 const COLUMNS: Column[] = [
   { key: 'id', label: '#', width: '64px', numeric: true },
@@ -30,15 +33,18 @@ const stat = (v: number | null | undefined) => (v == null ? '' : v < 0 ? '?' : S
 const subtype = (c: Card) =>
   c.cardType === 'Monster' ? (c.monsterTypes ?? []).join(' / ') : `${c.spellTrapType} ${c.cardType}`;
 
-export default function CardTable({ cards, sort, desc, onSort, selected, onSelect }: {
+export default function CardTable({ cards, sort, desc, onSort, selected, onSelect, pack }: {
   cards: Card[];
   sort: SortKey;
   desc: boolean;
   onSort: (key: SortKey) => void;
   selected: Card | null;
   onSelect: (c: Card) => void;
+  /** When filtered to a single pack, show that pack's rarity as a column. */
+  pack: string | null;
 }) {
   const scrollRef = useRef<HTMLDivElement>(null);
+  const columns = pack ? [...COLUMNS, RARITY_COLUMN] : COLUMNS;
 
   // 2451 rows is well past what the DOM handles comfortably, so only the
   // visible window is rendered; padding rows preserve the scrollbar geometry.
@@ -56,10 +62,10 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
   return (
     <div className="scroll" ref={scrollRef}>
       <table>
-        <colgroup>{COLUMNS.map((c) => <col key={c.key} style={{ width: c.width }} />)}</colgroup>
+        <colgroup>{columns.map((c) => <col key={c.key} style={{ width: c.width }} />)}</colgroup>
         <thead>
           <tr>
-            {COLUMNS.map((c) => (
+            {columns.map((c) => (
               <th key={c.key} className={c.numeric ? 'num' : ''} onClick={() => onSort(c.key)}
                 title={`Sort by ${c.label}`}>
                 {c.label}{sort === c.key && <span className="arrow"> {desc ? '▼' : '▲'}</span>}
@@ -85,6 +91,10 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
                 <td className={`ban ban-${c.banStatus}`}>
                   {c.banStatus === 'Unlimited' ? '—' : c.banStatus}
                 </td>
+                {pack && (() => {
+                  const r = rarityIn(c, pack);
+                  return <td className={`rarity ${r ? RARITY_CLASS[r] ?? '' : ''}`}>{r ?? '—'}</td>;
+                })()}
               </tr>
             );
           })}
