@@ -54,6 +54,12 @@ on those. Output is capped at 304px tall.
 Refresh with `npm run data:images` (resumable; skips anything already on disk). Requires `sips`
 and `cwebp`.
 
+## Credits
+
+Card and pack art from [Yugipedia](https://yugipedia.com). Favicon by **ALGAE**, via
+[SteamGridDB](https://www.steamgriddb.com/icon/24188). Card art is Konami's; this is a
+non-commercial fan reference tool.
+
 ## Usage
 
 ```bash

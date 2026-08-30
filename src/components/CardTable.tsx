@@ -76,9 +76,7 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
                 aria-selected={selected?.id === c.id} onClick={() => onSelect(c)}>
                 <td className="num">{c.id}</td>
                 <td title={c.name}>{c.name}</td>
-                <td className={`frame-${frameOf(c)}`} title={subtype(c)}>
-                  <span className="swatch" aria-hidden="true" />{subtype(c)}
-                </td>
+                <td className={`frame-${frameOf(c)}`} title={subtype(c)}>{subtype(c)}</td>
                 <td>{c.attribute ?? ''}</td>
                 <td title={c.race ?? ''}>{c.race ?? ''}</td>
                 <td className="num">{c.level ?? ''}</td>
