@@ -77,6 +77,8 @@ export default function App() {
   return (
     <div className="app">
       <header className="topbar">
+        <img className="applogo" src={`${import.meta.env.BASE_URL}favicon.png`}
+          alt="" width={22} height={22} />
         <h1>Yu-Gi-Oh! GX Tag Force — Card List</h1>
         <span className="sub">{CARDS.length} cards · {PACKS.length} packs</span>
         <div className="spacer" />
