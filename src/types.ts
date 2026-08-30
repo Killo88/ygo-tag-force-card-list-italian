@@ -13,6 +13,8 @@ export interface Card {
   id: number;
   name: string;
   wikiPage: string;
+  /** Page that actually exists, for the outbound link. */
+  wikiLink: string;
   hasGamePage: boolean;
   cardType: CardType;
   text: string | null;

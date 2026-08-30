@@ -107,7 +107,7 @@ export default function CardDetail({ card, onClose, onSelectPack }: {
       )}
 
       <div className="links">
-        <a href={`${WIKI}${encodeURIComponent(card.wikiPage)}`} target="_blank" rel="noreferrer">Yugipedia ↗</a>
+        <a href={`${WIKI}${encodeURIComponent(card.wikiLink)}`} target="_blank" rel="noreferrer">Yugipedia ↗</a>
         <a href={`https://ygoprodeck.com/card/?search=${encodeURIComponent(card.name)}`} target="_blank" rel="noreferrer">YGOPRODeck ↗</a>
       </div>
     </aside>

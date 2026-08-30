@@ -118,6 +118,10 @@ for (const entry of gallery) {
     altIds: [],
     name: entry.name,
     wikiPage: entry.page,
+    // Outbound link target. The "(Tag Force 1)" page exists for only 988 of the
+    // 2451 cards, so linking to it 404s for the rest; the card's general page
+    // always exists and carries more anyway.
+    wikiLink: pageOverrides[bare] ?? bare,
     hasGamePage: Boolean(tagForce[entry.page]),
     ...parsed,
     rarity: packRarity ?? parsed.rarity,
