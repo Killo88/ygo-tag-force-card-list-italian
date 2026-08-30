@@ -152,7 +152,12 @@ export default function App() {
           <CardDetail
             card={selected}
             onClose={() => setSelected(null)}
-            onSelectPack={(name) => setFilters({ ...EMPTY_FILTERS, pack: name })}
+            onSelectPack={(name) => {
+              setFilters({ ...EMPTY_FILTERS, pack: name });
+              // The panel described one card; the list is now the whole pack,
+              // so leaving it open would keep an unrelated card on screen.
+              setSelected(null);
+            }}
           />
         )}
       </div>
