@@ -24,6 +24,7 @@ const CARD_TYPES = ['Monster', 'Spell', 'Trap'];
 // Unlimited is the default state for 2368 of 2451 cards, so offering it as a
 // filter narrows almost nothing; only the restricted statuses are useful.
 const BAN_STATUSES = ['Forbidden', 'Limited', 'Semi-Limited'];
+const RARITIES = ['Ultra Rare', 'Super Rare', 'Rare', 'Common'];
 
 /**
  * Multi-select chip row: clicking toggles membership. `icon` and `className`
@@ -85,7 +86,7 @@ export default function FilterPanel({ filters, facets, activeCount, onChange, on
     return () => document.removeEventListener('keydown', onKeyDown);
   }, []);
 
-  const toggle = (key: 'cardTypes' | 'monsterTypes' | 'spellTrapTypes' | 'attributes' | 'banStatuses') => (value: string) => {
+  const toggle = (key: 'cardTypes' | 'monsterTypes' | 'spellTrapTypes' | 'attributes' | 'banStatuses' | 'rarities') => (value: string) => {
     const list = filters[key];
     onChange({ [key]: list.includes(value) ? list.filter((v) => v !== value) : [...list, value] });
   };
@@ -132,6 +133,10 @@ export default function FilterPanel({ filters, facets, activeCount, onChange, on
       <h2>Spell / Trap type</h2>
       <ChipGroup options={facets.spellTrapTypes} selected={filters.spellTrapTypes} onToggle={toggle('spellTrapTypes')}
         icon={(o) => <PropIcon prop={o} />} />
+
+      <h2>Rarity</h2>
+      <ChipGroup options={RARITIES} selected={filters.rarities} onToggle={toggle('rarities')}
+        className={(o) => `chip-rarity-${o.toLowerCase().replace(/[^a-z]+/g, '-')}`} />
 
       <h2>Ban Status</h2>
       <ChipGroup options={BAN_STATUSES} selected={filters.banStatuses} onToggle={toggle('banStatuses')}

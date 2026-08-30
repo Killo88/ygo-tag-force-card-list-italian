@@ -1,9 +1,9 @@
 import type React from 'react';
-import { useRef } from 'react';
+import { useEffect, useRef } from 'react';
 import { useVirtualizer } from '@tanstack/react-virtual';
 import type { Card } from '../types';
 import { frameOf } from '../cardFrame';
-import { RARITY_CLASS, rarityIn } from '../rarity';
+import { RARITY_CLASS } from '../rarity';
 import { AttributeIcon, TypeIcon, CardTypeIcon, LevelIcon, AtkIcon, DefIcon, BanIcon } from './Icons';
 
 export type SortKey = 'id' | 'name' | 'cardType' | 'attribute' | 'race' | 'level' | 'atk' | 'def' | 'banStatus' | 'rarity';
@@ -16,7 +16,6 @@ interface Column {
   icon?: () => React.ReactNode;
 }
 
-const RARITY_COLUMN: Column = { key: 'rarity', label: 'Rarity', width: '104px' };
 
 
 const COLUMNS: Column[] = [
@@ -37,18 +36,16 @@ const stat = (v: number | null | undefined) => (v == null ? '' : v < 0 ? '?' : S
 const subtype = (c: Card) =>
   c.cardType === 'Monster' ? (c.monsterTypes ?? []).join(' / ') : `${c.spellTrapType} ${c.cardType}`;
 
-export default function CardTable({ cards, sort, desc, onSort, selected, onSelect, pack }: {
+export default function CardTable({ cards, sort, desc, onSort, selected, onSelect }: {
   cards: Card[];
   sort: SortKey;
   desc: boolean;
   onSort: (key: SortKey) => void;
   selected: Card | null;
   onSelect: (c: Card) => void;
-  /** When filtered to a single pack, show that pack's rarity as a column. */
-  pack: string | null;
 }) {
   const scrollRef = useRef<HTMLDivElement>(null);
-  const columns = pack ? [...COLUMNS, RARITY_COLUMN] : COLUMNS;
+  const columns = COLUMNS;
 
   // 2451 rows is well past what the DOM handles comfortably, so only the
   // visible window is rendered; padding rows preserve the scrollbar geometry.
@@ -58,6 +55,33 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
     estimateSize: () => ROW_HEIGHT,
     overscan: 12,
   });
+
+  // Arrow keys walk the list, Enter/Escape open and close. Kept here because
+  // moving the selection has to scroll the virtualizer, which only exists here.
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const el = document.activeElement as HTMLElement | null;
+      const tag = el?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || el?.isContentEditable) return;
+      if (!cards.length) return;
+
+      const step = { ArrowDown: 1, ArrowUp: -1, PageDown: 10, PageUp: -10 }[e.key];
+      if (step === undefined) return;
+
+      e.preventDefault();
+      const current = selected ? cards.findIndex((c) => c.id === selected.id) : -1;
+      // With nothing selected, ArrowDown starts at the top and ArrowUp at the bottom.
+      const next = current === -1
+        ? (step > 0 ? 0 : cards.length - 1)
+        : Math.min(cards.length - 1, Math.max(0, current + step));
+
+      onSelect(cards[next]);
+      virtualizer.scrollToIndex(next, { align: 'auto' });
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, [cards, selected, onSelect, virtualizer]);
 
   const items = virtualizer.getVirtualItems();
   const padTop = items.length ? items[0].start : 0;
@@ -107,10 +131,10 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
                         <BanIcon status={c.banStatus} />
                         {c.banStatus === 'Unlimited' ? '—' : c.banStatus}
                       </td>);
-                    case 'rarity': {
-                      const r = rarityIn(c, pack);
-                      return <td key="rarity" className={`rarity ${r ? RARITY_CLASS[r] ?? '' : ''}`}>{r ?? '—'}</td>;
-                    }
+                    case 'rarity': return (
+                      <td key="rarity" className={`rarity ${c.rarity ? RARITY_CLASS[c.rarity] ?? '' : ''}`}>
+                        {c.rarity ?? '—'}
+                      </td>);
                     default: return null;
                   }
                 })}

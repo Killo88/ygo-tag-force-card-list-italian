@@ -105,6 +105,13 @@ for (const entry of gallery) {
   if (!parsed) { problems.push(`no card template on page for ${entry.name}`); continue; }
 
   const ban = banByName.get(key(entry.name)) ?? {};
+  const sources = sourcesByCard.get(key(entry.name)) ?? [];
+
+  // Rarity is a property of the card, not of a pack: no card in this game has a
+  // different rarity in different packs. The card page only records it for
+  // about a third of cards, so prefer the pack listings, which cover every card
+  // obtainable from one.
+  const packRarity = sources.find((s) => s.type === 'pack' && s.rarity)?.rarity ?? null;
 
   seen.set(entry.name, {
     id: entry.id,
@@ -113,9 +120,10 @@ for (const entry of gallery) {
     wikiPage: entry.page,
     hasGamePage: Boolean(tagForce[entry.page]),
     ...parsed,
+    rarity: packRarity ?? parsed.rarity,
     isToken: / Token$/.test(entry.name),
     gameOriginal: parsed.genres.includes('Game Original'),
-    sources: sourcesByCard.get(key(entry.name)) ?? [],
+    sources,
     banStatus: ban.default ?? 'Unlimited',
     banStatusGameOriginal: ban.gameOriginal ?? 'Unlimited',
   });
@@ -158,6 +166,12 @@ for (const [list, entries] of Object.entries(banlists)) {
 
 const unobtainable = playable.filter((c) => !c.sources.length);
 
+// A card-level rarity is only meaningful because rarity never varies by pack.
+for (const c of playable) {
+  const seen = new Set(c.sources.filter((s) => s.type === 'pack' && s.rarity).map((s) => s.rarity));
+  if (seen.size > 1) problems.push(`${c.name}: rarity differs between packs (${[...seen].join(', ')})`);
+}
+
 // -------------------------------------------------------------------- output
 writeFileSync('src/data/cards.json', JSON.stringify(playable));
 // Slug must match scripts/fetch-images.mjs so the app can find the cover art.
@@ -171,6 +185,8 @@ console.log(`\n${playable.length} playable cards  (+${all.length - playable.leng
 console.log(`  ${playable.filter((c) => c.hasGamePage).length} from Tag Force 1 pages, ` +
             `${playable.filter((c) => !c.hasGamePage).length} from generic wiki pages`);
 console.log(`  ${playable.filter((c) => c.gameOriginal).length} Game Original`);
+console.log(`  ${playable.filter((c) => c.rarity).length} with a rarity, ` +
+            `${playable.filter((c) => !c.rarity).length} without (not sold in packs)`);
 console.log(`  ${playable.filter((c) => c.banStatus !== 'Unlimited').length} on the default ban list`);
 console.log(`  ${playable.length - unobtainable.length} with a known source, ${unobtainable.length} without`);
 const rewarded = playable.filter((c) => c.sources.some((s) => s.name.startsWith('Reward from')));

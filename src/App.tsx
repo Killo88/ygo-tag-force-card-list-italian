@@ -9,7 +9,7 @@ import CardTable, { type SortKey } from './components/CardTable';
 import CardDetail from './components/CardDetail';
 import PackView from './components/PackView';
 import PackBanner from './components/PackBanner';
-import { RARITY_RANK, rarityIn } from './rarity';
+import { RARITY_RANK } from './rarity';
 
 const CARDS = cardsData as Card[];
 const PACKS = packsData as Pack[];
@@ -52,11 +52,10 @@ export default function App() {
     const rows = applyFilters(CARDS, filters);
     const dir = desc ? -1 : 1;
     return [...rows].sort((a, b) => {
-      // Rarity sorts by pull rate, not alphabetically, and only means
-      // anything while the list is scoped to one pack.
+      // Rarity sorts by pull rate rather than alphabetically.
       if (sort === 'rarity') {
-        const rx = RARITY_RANK[rarityIn(a, filters.pack) ?? ''] ?? 0;
-        const ry = RARITY_RANK[rarityIn(b, filters.pack) ?? ''] ?? 0;
+        const rx = RARITY_RANK[a.rarity ?? ''] ?? 0;
+        const ry = RARITY_RANK[b.rarity ?? ''] ?? 0;
         return rx === ry ? a.id - b.id : (rx - ry) * dir;
       }
       const x = a[sort as keyof typeof a] ?? null;
@@ -70,12 +69,16 @@ export default function App() {
     });
   }, [filters, sort, desc]);
 
+  // Escape closes the card panel from anywhere.
+  useEffect(() => {
+    if (!selected) return;
+    const onKeyDown = (e: KeyboardEvent) => { if (e.key === 'Escape') setSelected(null); };
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, [selected]);
+
   const activeCount = countActive(filters);
   const update = (patch: Partial<Filters>) => setFilters((f) => ({ ...f, ...patch }));
-
-  useEffect(() => {
-    if (!filters.pack && sort === 'rarity') { setSort('id'); setDesc(false); }
-  }, [filters.pack, sort]);
 
   const handleSort = (key: SortKey) => {
     if (key === sort) setDesc((d) => !d);
@@ -130,7 +133,7 @@ export default function App() {
                 <b>{visible.length.toLocaleString()}</b> of {CARDS.length.toLocaleString()} cards
               </div>
               <CardTable cards={visible} sort={sort} desc={desc} onSort={handleSort}
-                selected={selected} onSelect={setSelected} pack={filters.pack || null} />
+                selected={selected} onSelect={setSelected} />
             </>
           ) : (
             <PackView packs={PACKS} onSelect={(name) => {

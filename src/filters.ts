@@ -7,6 +7,7 @@ export interface Filters {
   spellTrapTypes: string[];
   attributes: string[];
   banStatuses: string[];
+  rarities: string[];
   race: string;
   pack: string;
   sourceKind: string;
@@ -17,7 +18,7 @@ export interface Filters {
 }
 
 export const EMPTY_FILTERS: Filters = {
-  q: '', cardTypes: [], monsterTypes: [], spellTrapTypes: [], attributes: [], banStatuses: [],
+  q: '', cardTypes: [], monsterTypes: [], spellTrapTypes: [], attributes: [], banStatuses: [], rarities: [],
   race: '', pack: '', sourceKind: '', gameOriginal: false,
   levelMin: '', levelMax: '', atkMin: '', atkMax: '', defMin: '', defMax: '',
 };
@@ -39,6 +40,7 @@ export function applyFilters(cards: Card[], f: Filters): Card[] {
     if (f.spellTrapTypes.length && !f.spellTrapTypes.includes(c.spellTrapType ?? '')) return false;
     if (f.attributes.length && !f.attributes.includes(c.attribute ?? '')) return false;
     if (f.banStatuses.length && !f.banStatuses.includes(c.banStatus)) return false;
+    if (f.rarities.length && !f.rarities.includes(c.rarity ?? '')) return false;
     if (f.race && c.race !== f.race) return false;
     if (f.gameOriginal && !c.gameOriginal) return false;
     if (f.pack && !c.sources.some((s) => s.name === f.pack)) return false;
