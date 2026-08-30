@@ -1,8 +1,10 @@
+import type React from 'react';
 import { useRef } from 'react';
 import { useVirtualizer } from '@tanstack/react-virtual';
 import type { Card } from '../types';
 import { frameOf } from '../cardFrame';
 import { RARITY_CLASS, rarityIn } from '../rarity';
+import { AttributeIcon, TypeIcon, LevelIcon, AtkIcon, DefIcon } from './Icons';
 
 export type SortKey = 'id' | 'name' | 'cardType' | 'attribute' | 'race' | 'level' | 'atk' | 'def' | 'banStatus' | 'rarity';
 
@@ -11,6 +13,7 @@ interface Column {
   label: string;
   width: string;
   numeric?: boolean;
+  icon?: () => React.ReactNode;
 }
 
 const RARITY_COLUMN: Column = { key: 'rarity', label: 'Rarity', width: '104px' };
@@ -21,9 +24,9 @@ const COLUMNS: Column[] = [
   { key: 'cardType', label: 'Type', width: '150px' },
   { key: 'attribute', label: 'Attr', width: '72px' },
   { key: 'race', label: 'Monster type', width: '120px' },
-  { key: 'level', label: 'Lv', width: '48px', numeric: true },
-  { key: 'atk', label: 'ATK', width: '64px', numeric: true },
-  { key: 'def', label: 'DEF', width: '64px', numeric: true },
+  { key: 'level', label: 'Lv', width: '58px', numeric: true, icon: () => <LevelIcon /> },
+  { key: 'atk', label: 'ATK', width: '74px', numeric: true, icon: () => <AtkIcon /> },
+  { key: 'def', label: 'DEF', width: '74px', numeric: true, icon: () => <DefIcon /> },
   { key: 'banStatus', label: 'Ban', width: '96px' },
 ];
 
@@ -68,7 +71,7 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
             {columns.map((c) => (
               <th key={c.key} className={c.numeric ? 'num' : ''} onClick={() => onSort(c.key)}
                 title={`Sort by ${c.label}`}>
-                {c.label}{sort === c.key && <span className="arrow"> {desc ? '▼' : '▲'}</span>}
+                {c.icon?.()}{c.label}{sort === c.key && <span className="arrow"> {desc ? '▼' : '▲'}</span>}
               </th>
             ))}
           </tr>
@@ -83,8 +86,8 @@ export default function CardTable({ cards, sort, desc, onSort, selected, onSelec
                 <td className="num">{c.id}</td>
                 <td title={c.name}>{c.name}</td>
                 <td className={`frame-${frameOf(c)}`} title={subtype(c)}>{subtype(c)}</td>
-                <td>{c.attribute ?? ''}</td>
-                <td title={c.race ?? ''}>{c.race ?? ''}</td>
+                <td><AttributeIcon attribute={c.attribute} /></td>
+                <td title={c.race ?? ''}><TypeIcon race={c.race} />{c.race ?? ''}</td>
                 <td className="num">{c.level ?? ''}</td>
                 <td className="num">{stat(c.atk)}</td>
                 <td className="num">{stat(c.def)}</td>

@@ -16,6 +16,7 @@
     "data:rewards": "node scripts/parse-rewards.mjs",
     "data:build": "node scripts/build.mjs",
     "data:images": "node scripts/fetch-images.mjs",
+    "data:icons": "node scripts/fetch-icons.mjs",
     "data:all": "npm run data:fetch && npm run data:build"
   },
   "dependencies": {

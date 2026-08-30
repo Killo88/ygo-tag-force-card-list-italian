@@ -1,6 +1,7 @@
 import type { Card } from '../types';
 import { frameOf, FRAME_LABEL } from '../cardFrame';
 import { RARITY_CLASS } from '../rarity';
+import { AttributeIcon, TypeIcon, LevelIcon, AtkIcon, DefIcon } from './Icons';
 
 const WIKI = 'https://yugipedia.com/wiki/';
 // BASE_URL keeps these correct under the /<repo>/ path GitHub Pages serves from.
@@ -40,13 +41,17 @@ export default function CardDetail({ card, onClose, onSelectPack }: {
       <dl>
         <dt>Type</dt>
         <dd className={`frame-${frameOf(card)}`} title={`${FRAME_LABEL[frameOf(card)]} frame`}>
-          {card.cardType === 'Monster' ? monsterLine : `${card.spellTrapType} ${card.cardType}`}
+          {card.cardType === 'Monster'
+            ? <><TypeIcon race={card.race} />{monsterLine}</>
+            : `${card.spellTrapType} ${card.cardType}`}
         </dd>
         {card.cardType === 'Monster' && (
           <>
-            <dt>Attribute</dt><dd>{card.attribute}</dd>
-            <dt>Level</dt><dd>{card.level}</dd>
-            <dt>ATK / DEF</dt><dd>{stat(card.atk)} / {stat(card.def)}</dd>
+            <dt>Attribute</dt>
+            <dd><AttributeIcon attribute={card.attribute} /> {card.attribute}</dd>
+            <dt>Level</dt><dd><LevelIcon /> {card.level}</dd>
+            <dt>ATK / DEF</dt>
+            <dd><AtkIcon /> {stat(card.atk)} &nbsp; <DefIcon /> {stat(card.def)}</dd>
           </>
         )}
         <dt>Ban status</dt>

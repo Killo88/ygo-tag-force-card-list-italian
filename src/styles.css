@@ -294,3 +294,10 @@ button.source.is-link:hover .go { color: var(--accent); }
 .packbanner .clear:hover { color: var(--text); border-color: var(--accent); }
 
 td.rarity, th.rarity { font-weight: 600; }
+
+/* -------------------------------------------------------------- icons */
+.icon { vertical-align: -3px; flex: none; }
+img.icon { object-fit: contain; }
+td .icon { margin-right: 6px; }
+th .icon { margin-right: 4px; opacity: .8; }
+.attrcell { display: flex; align-items: center; }

@@ -33,6 +33,7 @@ figures: 2,473 cards − 22 Monster Tokens = 2,451, of which 20 are anime-only "
 | Character rewards | MagicMaster87's Deck Recipe Guide (`data/manual/deck-recipe.txt`) |
 | Ban lists | `Default Settings Lists` (default) and `Game Original Lists (Tag Force 1)` (alternate) |
 | Card and pack art | Yugipedia in-game screenshots, cropped and re-hosted locally |
+| Attribute / Type / Level icons | Yugipedia, re-hosted locally (`npm run data:icons`) |
 
 Card text is taken from the **in-game 2006 wording** wherever a Tag Force 1 page exists, rather
 than modern errata, since the point is to play *this* game.
@@ -52,7 +53,12 @@ the PSP's native 480x272, but 134 are 3x supersampled (1440x816) and carry genui
 plus a few at 481x273, 1436x816 and 960x544 — a fixed-pixel crop silently slices the wrong region
 on those. Output is capped at 304px tall.
 
-Refresh with `npm run data:images` (resumable; skips anything already on disk). Requires `sips`
+Attribute, Type and Level icons come from `npm run data:icons` (27 files, 740KB). Attributes use
+the standard printed-card symbols, matching the English cards shown here; Types use the Tag Force 6
+set, since Yugipedia has no Tag Force 1 type icons. ATK and DEF have no printed symbol, so those two
+are drawn inline as SVG.
+
+Refresh card and pack art with `npm run data:images` (resumable; skips anything already on disk). Requires `sips`
 and `cwebp`.
 
 ## Credits
