@@ -90,7 +90,9 @@ export default function App() {
       <header className="topbar">
         <img className="applogo" src={`${import.meta.env.BASE_URL}favicon.png`}
           alt="" width={22} height={22} />
-        <h1>Yu-Gi-Oh! GX Tag Force — Card List</h1>
+        {/* The full name does not fit beside the Filters button and tabs
+            on a phone, so the franchise prefix is dropped there. */}
+        <h1>{narrow ? 'Tag Force — Card List' : 'Yu-Gi-Oh! GX Tag Force — Card List'}</h1>
         <span className="sub">{CARDS.length} cards · {PACKS.length} packs</span>
         <div className="spacer" />
         {tab === 'cards' && narrow && (
