@@ -392,10 +392,29 @@ th .icon { margin-right: 5px; opacity: .8; }
 
 /* Rarity composition of what's on screen, best rarity first. */
 .raritybar {
-  display: flex; height: 6px; margin-top: 9px; border-radius: 3px;
-  overflow: hidden; background: var(--panel-2); border: 1px solid var(--line);
+  display: flex; height: 8px; margin-top: 9px; border-radius: 4px;
+  background: var(--panel-2); border: 1px solid var(--line);
 }
-.raritybar .seg { display: block; height: 100%; }
+/* No overflow clip: the tooltip has to escape the bar. The segments round
+   their own outer corners instead. */
+.raritybar .seg { position: relative; display: block; height: 100%; cursor: default; }
+.raritybar .seg:first-child { border-radius: 3px 0 0 3px; }
+.raritybar .seg:last-child { border-radius: 0 3px 3px 0; }
+
+/* Hovering the bar dims every segment but the one under the cursor, so the
+   share being read is obvious even before the tooltip is registered. */
+.raritybar:hover .seg { opacity: .4; transition: opacity .12s; }
+.raritybar .seg:hover { opacity: 1; }
+
+.raritybar .tip {
+  position: absolute; bottom: calc(100% + 7px); left: 50%; translate: -50% 0;
+  padding: 3px 8px; border-radius: var(--radius); white-space: nowrap;
+  background: var(--panel-2); border: 1px solid var(--line);
+  font-size: 11px; font-weight: 600; pointer-events: none;
+  opacity: 0; transition: opacity .12s;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, .5); z-index: 5;
+}
+.raritybar .seg:hover .tip { opacity: 1; }
 .raritybar .seg-ultra-rare { background: var(--rarity-ultra); }
 .raritybar .seg-super-rare { background: var(--rarity-super); }
 .raritybar .seg-rare       { background: var(--rarity-rare); }
