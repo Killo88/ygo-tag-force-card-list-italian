@@ -84,6 +84,12 @@ button, input, select { font: inherit; color: inherit; }
 .body { display: flex; flex: 1; min-height: 0; }
 
 /* --------------------------------------------------------------- filters */
+/* Wrapper exists so the panel can become a drawer on narrow screens. On desktop
+   it must be invisible to layout: stretch to the row and let .filters fill it,
+   otherwise the panel ends at its content height while the table runs full
+   height. min-height:0 keeps the panel's own scrolling working. */
+.filterhost { display: flex; flex: none; min-height: 0; }
+
 .filters {
   width: 260px; flex: none; overflow-y: auto; padding: 0 14px 14px;
   border-right: 1px solid var(--line); background: var(--panel);
