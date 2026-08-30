@@ -73,6 +73,40 @@ export function FrameIcon({ frame, size = 14 }: { frame: string; size?: number }
   );
 }
 
+/**
+ * Where a card comes from: a booster pack, or anything else (rewards, the Card
+ * Converter, tutorials, downloads). Drawn rather than fetched, like the ATK,
+ * DEF and ban marks.
+ */
+export function SourceIcon({ kind, size = 13 }: { kind: 'pack' | 'bonus'; size?: number }) {
+  const common = {
+    className: 'icon', width: size, height: size,
+    viewBox: '0 0 24 24', role: 'img' as const,
+  };
+  const stroke = {
+    fill: 'none', stroke: 'currentColor', strokeWidth: 2,
+    strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const,
+  };
+
+  if (kind === 'pack') {
+    // A booster pack: upright, with the tear strip across the top.
+    return (
+      <svg {...common}><title>Booster pack</title>
+        <rect x="5" y="3" width="14" height="18" rx="2" {...stroke} />
+        <line x1="5" y1="7.5" x2="19" y2="7.5" {...stroke} />
+      </svg>
+    );
+  }
+  // A gift, for rewards and other one-off sources.
+  return (
+    <svg {...common}><title>Reward</title>
+      <rect x="3.5" y="10" width="17" height="10.5" rx="1.5" {...stroke} />
+      <line x1="12" y1="10" x2="12" y2="20.5" {...stroke} />
+      <path d="M12 10c-1-3.2-2.6-4.5-4.2-4.2-1.6.3-2 2.4-.4 3.3M12 10c1-3.2 2.6-4.5 4.2-4.2 1.6.3 2 2.4.4 3.3" {...stroke} />
+    </svg>
+  );
+}
+
 export function LevelIcon({ size = 14 }: { size?: number }) {
   return <img className="icon" src={`${ICONS}level.png`} alt="Level" title="Level"
     width={size} height={size} loading="lazy" />;

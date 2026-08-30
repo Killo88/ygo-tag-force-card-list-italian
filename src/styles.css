@@ -304,7 +304,7 @@ button.source.is-link .go {
 button.source.is-link:hover .go { color: var(--accent); }
 .source .nm { display: flex; align-items: center; gap: 6px; font-weight: 600; }
 .source .nm .label { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
-.source .kind { color: var(--muted); font-size: 12px; flex: none; }
+.source .kind { display: inline-flex; color: var(--muted); flex: none; }
 button.source.is-link:hover .kind { color: var(--accent); }
 .badge.rarity { font-size: 11px; flex: none; }
 .rarity { font-weight: 600; }

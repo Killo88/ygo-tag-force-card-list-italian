@@ -1,7 +1,7 @@
 import type { Card } from '../types';
 import { frameOf, FRAME_LABEL } from '../cardFrame';
 import { RARITY_CLASS } from '../rarity';
-import { AttributeIcon, TypeIcon, CardTypeIcon, LevelIcon, AtkIcon, DefIcon, BanIcon } from './Icons';
+import { AttributeIcon, TypeIcon, CardTypeIcon, LevelIcon, AtkIcon, DefIcon, BanIcon, SourceIcon } from './Icons';
 
 const WIKI = 'https://yugipedia.com/wiki/';
 // BASE_URL keeps these correct under the /<repo>/ path GitHub Pages serves from.
@@ -89,7 +89,7 @@ export default function CardDetail({ card, onClose, onSelectPack }: {
         const body = (
           <>
             <div className="nm">
-              <span className="kind" aria-hidden="true">{s.type === 'pack' ? '\u25A4' : '\u2726'}</span>
+              <span className="kind"><SourceIcon kind={s.type} /></span>
               <span className="label">{s.name}</span>
               {s.rarity && (
                 <span className={`badge rarity ${RARITY_CLASS[s.rarity] ?? ''}`}>{s.rarity}</span>
