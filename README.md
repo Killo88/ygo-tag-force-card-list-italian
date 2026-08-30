@@ -78,11 +78,19 @@ npm run build      # production bundle in dist/
 ```
 
 The dataset is committed, so the app needs no network access and the scrape is not part of the
-build. To refresh it from Yugipedia:
+build. **Nothing in this repo reaches the network unless you explicitly opt in.**
 
 ```bash
-npm run data:all   # fetch everything, then rebuild src/data/*.json
+npm run data:build     # rebuild src/data/*.json from committed data/raw/ — fully offline
+npm run data:all       # same thing
+npm run data:refetch   # re-scrape Yugipedia, then rebuild — the only online path
 ```
+
+Every script that reaches Yugipedia imports `scripts/lib/api.mjs`, which refuses to run without
+`ALLOW_NETWORK=1`. `build.mjs` does not import it, so rebuilding — integrity checks included —
+works offline from `data/raw/`. Re-fetch only when the upstream wiki has actually changed; the
+site itself makes no external requests at runtime, and the card and pack art is re-hosted rather
+than hotlinked.
 
 Individual stages: `data:gallery`, `data:cards`, `data:packs`, `data:bonus`, `data:banlist`,
 `data:ygopro`, then `data:build`.

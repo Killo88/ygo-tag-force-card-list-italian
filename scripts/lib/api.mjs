@@ -1,6 +1,25 @@
 // Thin MediaWiki / HTTP helpers.
 // Yugipedia returns 403 without a descriptive User-Agent, so every request sets one.
 
+// Every script that reaches Yugipedia imports this module, and nothing else
+// does — build.mjs works purely from the committed data/raw/. So one check here
+// covers the whole network surface: fetching is opt-in per command, which makes
+// an accidental re-scrape (and any risk of being rate-limited or blocked)
+// impossible to trigger by running the wrong npm script.
+if (process.env.ALLOW_NETWORK !== '1') {
+  console.error(`
+  This script fetches from the network, which is off by default.
+
+  You almost certainly do not need it: data/raw/ is committed, so
+  \`npm run data:build\` rebuilds the dataset offline, integrity checks
+  and all. Only re-fetch when the upstream wiki has actually changed.
+
+  To allow it for one command:
+      ALLOW_NETWORK=1 npm run <script>
+`);
+  process.exit(1);
+}
+
 const UA = 'ygo-tag-force-card-list/0.1 (https://github.com/; contact via repo issues)';
 const API = 'https://yugipedia.com/api.php';
 

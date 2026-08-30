@@ -17,7 +17,8 @@
     "data:build": "node scripts/build.mjs",
     "data:images": "node scripts/fetch-images.mjs",
     "data:icons": "node scripts/fetch-icons.mjs",
-    "data:all": "npm run data:fetch && npm run data:build"
+    "data:all": "npm run data:build",
+    "data:refetch": "ALLOW_NETWORK=1 npm run data:fetch && npm run data:build"
   },
   "dependencies": {
     "@tanstack/react-table": "^8.21.3",
