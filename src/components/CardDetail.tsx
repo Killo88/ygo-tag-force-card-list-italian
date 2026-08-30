@@ -1,0 +1,68 @@
+import type { Card } from '../types';
+
+const WIKI = 'https://yugipedia.com/wiki/';
+
+/** ATK/DEF of "?" is stored as -1 by the build step. */
+const stat = (v: number | null | undefined) => (v == null ? '—' : v < 0 ? '?' : String(v));
+
+export default function CardDetail({ card, onClose }: { card: Card; onClose: () => void }) {
+  const monsterLine = [card.race, ...(card.monsterTypes ?? [])].filter(Boolean).join(' / ');
+
+  return (
+    <aside className="detail">
+      <button className="close" onClick={onClose} aria-label="Close">×</button>
+      <h3>{card.name}</h3>
+      <div className="id">
+        #{card.id}
+        {card.gameOriginal && <> · <span className="tag">Game Original</span></>}
+        {!card.hasGamePage && <> · <span className="tag" title="Stats came from the card's general Yugipedia page, not a Tag Force 1 page">generic wiki data</span></>}
+      </div>
+
+      <dl>
+        <dt>Type</dt>
+        <dd className={`type-${card.cardType}`}>
+          {card.cardType === 'Monster' ? monsterLine : `${card.spellTrapType} ${card.cardType}`}
+        </dd>
+        {card.cardType === 'Monster' && (
+          <>
+            <dt>Attribute</dt><dd>{card.attribute}</dd>
+            <dt>Level</dt><dd>{card.level}</dd>
+            <dt>ATK / DEF</dt><dd>{stat(card.atk)} / {stat(card.def)}</dd>
+          </>
+        )}
+        {card.archetype && (<><dt>Archetype</dt><dd>{card.archetype}</dd></>)}
+        <dt>Ban status</dt>
+        <dd className={`ban ban-${card.banStatus}`}>{card.banStatus}</dd>
+        {card.banStatusGameOriginal !== card.banStatus && (
+          <>
+            <dt title="The alternate in-game Forbidden/Limited list">Alt list</dt>
+            <dd className={`ban ban-${card.banStatusGameOriginal}`}>{card.banStatusGameOriginal}</dd>
+          </>
+        )}
+        {card.password && (<><dt>Password</dt><dd>{card.password}</dd></>)}
+      </dl>
+
+      {card.text && <div className="cardtext">{card.text}</div>}
+
+      <h4>How to obtain ({card.sources.length})</h4>
+      {card.sources.map((s, i) => (
+        <div className="source" key={i}>
+          <div className="nm">{s.name}{s.rarity ? ` · ${s.rarity}` : ''}</div>
+          {(s.unlock || s.detail) && <div className="meta">{s.unlock ?? s.detail}</div>}
+        </div>
+      ))}
+
+      {card.genres.length > 0 && (
+        <>
+          <h4 style={{ marginTop: 14 }}>Genres</h4>
+          <div className="chips">{card.genres.map((g) => <span className="tag" key={g}>{g}</span>)}</div>
+        </>
+      )}
+
+      <div className="links">
+        <a href={`${WIKI}${encodeURIComponent(card.wikiPage)}`} target="_blank" rel="noreferrer">Yugipedia ↗</a>
+        <a href={`https://ygoprodeck.com/card/?search=${encodeURIComponent(card.name)}`} target="_blank" rel="noreferrer">YGOPRODeck ↗</a>
+      </div>
+    </aside>
+  );
+}

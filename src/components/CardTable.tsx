@@ -1,0 +1,96 @@
+import { useRef } from 'react';
+import { useVirtualizer } from '@tanstack/react-virtual';
+import type { Card } from '../types';
+
+export type SortKey = 'id' | 'name' | 'cardType' | 'attribute' | 'race' | 'level' | 'atk' | 'def' | 'banStatus';
+
+interface Column {
+  key: SortKey;
+  label: string;
+  width: string;
+  numeric?: boolean;
+}
+
+const COLUMNS: Column[] = [
+  { key: 'id', label: '#', width: '64px', numeric: true },
+  { key: 'name', label: 'Name', width: 'auto' },
+  { key: 'cardType', label: 'Type', width: '150px' },
+  { key: 'attribute', label: 'Attr', width: '72px' },
+  { key: 'race', label: 'Monster type', width: '120px' },
+  { key: 'level', label: 'Lv', width: '48px', numeric: true },
+  { key: 'atk', label: 'ATK', width: '64px', numeric: true },
+  { key: 'def', label: 'DEF', width: '64px', numeric: true },
+  { key: 'banStatus', label: 'Ban', width: '96px' },
+];
+
+const ROW_HEIGHT = 30;
+const stat = (v: number | null | undefined) => (v == null ? '' : v < 0 ? '?' : String(v));
+
+const subtype = (c: Card) =>
+  c.cardType === 'Monster' ? (c.monsterTypes ?? []).join(' / ') : `${c.spellTrapType} ${c.cardType}`;
+
+export default function CardTable({ cards, sort, desc, onSort, selected, onSelect }: {
+  cards: Card[];
+  sort: SortKey;
+  desc: boolean;
+  onSort: (key: SortKey) => void;
+  selected: Card | null;
+  onSelect: (c: Card) => void;
+}) {
+  const scrollRef = useRef<HTMLDivElement>(null);
+
+  // 2451 rows is well past what the DOM handles comfortably, so only the
+  // visible window is rendered; padding rows preserve the scrollbar geometry.
+  const virtualizer = useVirtualizer({
+    count: cards.length,
+    getScrollElement: () => scrollRef.current,
+    estimateSize: () => ROW_HEIGHT,
+    overscan: 12,
+  });
+
+  const items = virtualizer.getVirtualItems();
+  const padTop = items.length ? items[0].start : 0;
+  const padBottom = items.length ? virtualizer.getTotalSize() - items[items.length - 1].end : 0;
+
+  return (
+    <div className="scroll" ref={scrollRef}>
+      <table>
+        <colgroup>{COLUMNS.map((c) => <col key={c.key} style={{ width: c.width }} />)}</colgroup>
+        <thead>
+          <tr>
+            {COLUMNS.map((c) => (
+              <th key={c.key} className={c.numeric ? 'num' : ''} onClick={() => onSort(c.key)}
+                title={`Sort by ${c.label}`}>
+                {c.label}{sort === c.key && <span className="arrow"> {desc ? '▼' : '▲'}</span>}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {padTop > 0 && <tr style={{ height: padTop }} />}
+          {items.map((v) => {
+            const c = cards[v.index];
+            return (
+              <tr key={c.id} style={{ height: ROW_HEIGHT }}
+                aria-selected={selected?.id === c.id} onClick={() => onSelect(c)}>
+                <td className="num">{c.id}</td>
+                <td title={c.name}>{c.name}</td>
+                <td className={`type-${c.cardType}`} title={subtype(c)}>{subtype(c)}</td>
+                <td>{c.attribute ?? ''}</td>
+                <td title={c.race ?? ''}>{c.race ?? ''}</td>
+                <td className="num">{c.level ?? ''}</td>
+                <td className="num">{stat(c.atk)}</td>
+                <td className="num">{stat(c.def)}</td>
+                <td className={`ban ban-${c.banStatus}`}>
+                  {c.banStatus === 'Unlimited' ? '—' : c.banStatus}
+                </td>
+              </tr>
+            );
+          })}
+          {padBottom > 0 && <tr style={{ height: padBottom }} />}
+        </tbody>
+      </table>
+      {cards.length === 0 && <div className="empty">No cards match these filters.</div>}
+    </div>
+  );
+}

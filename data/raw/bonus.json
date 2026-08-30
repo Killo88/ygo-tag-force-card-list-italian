@@ -1,0 +1,1982 @@
+[
+  {
+    "key": "initial-deck",
+    "page": "Initial Deck (Tag Force 1)",
+    "label": "Initial Deck",
+    "detail": "Starting 42-card Deck",
+    "cards": [
+      {
+        "name": "Amphibian Beast",
+        "note": "Common"
+      },
+      {
+        "name": "Aqua Madoor",
+        "note": "Rare"
+      },
+      {
+        "name": "Bolt Penguin",
+        "note": "Common"
+      },
+      {
+        "name": "Fiend Kraken",
+        "note": "Common"
+      },
+      {
+        "name": "Flying Penguin",
+        "note": "Common"
+      },
+      {
+        "name": "Gagagigo",
+        "note": "Rare"
+      },
+      {
+        "name": "Giant Red Seasnake",
+        "note": "Common"
+      },
+      {
+        "name": "Humanoid Slime",
+        "note": "Common"
+      },
+      {
+        "name": "Jellyfish",
+        "note": "Common"
+      },
+      {
+        "name": "Kappa Avenger",
+        "note": "Common"
+      },
+      {
+        "name": "Night Lizard",
+        "note": "Common"
+      },
+      {
+        "name": "Sea Serpent Warrior of Darkness",
+        "note": "Common"
+      },
+      {
+        "name": "Waterdragon Fairy",
+        "note": "Common"
+      },
+      {
+        "name": "Cannonball Spear Shellfish",
+        "note": "Common"
+      },
+      {
+        "name": "Maiden of the Aqua",
+        "note": "Super Rare"
+      },
+      {
+        "name": "Mother Grizzly",
+        "note": "Super Rare"
+      },
+      {
+        "name": "Nightmare Penguin",
+        "note": "Super Rare"
+      },
+      {
+        "name": "Orca Mega-Fortress of Darkness",
+        "note": "Rare"
+      },
+      {
+        "name": "Star Boy",
+        "note": "Rare"
+      },
+      {
+        "name": "Torpedo Fish",
+        "note": "Common"
+      },
+      {
+        "name": "Yomi Ship",
+        "note": "Rare"
+      },
+      {
+        "name": "Back to Square One",
+        "note": "Super Rare"
+      },
+      {
+        "name": "Dian Keto the Cure Master",
+        "note": "Rare"
+      },
+      {
+        "name": "Giant Trunade",
+        "note": "Ultra Rare"
+      },
+      {
+        "name": "Nightmare's Steelcage",
+        "note": "Ultra Rare"
+      },
+      {
+        "name": "Power of Kaishin",
+        "note": "Common"
+      },
+      {
+        "name": "Salvage",
+        "note": "Rare"
+      },
+      {
+        "name": "Share the Pain",
+        "note": "Super Rare"
+      },
+      {
+        "name": "Steel Shell",
+        "note": "Common"
+      },
+      {
+        "name": "Stim-Pack",
+        "note": "Common"
+      },
+      {
+        "name": "Umi",
+        "note": "Common"
+      },
+      {
+        "name": "Divine Wrath",
+        "note": "Super Rare"
+      },
+      {
+        "name": "Dust Tornado",
+        "note": "Super Rare"
+      },
+      {
+        "name": "Negate Attack",
+        "note": "Common"
+      },
+      {
+        "name": "Waboku",
+        "note": "Ultra Rare"
+      }
+    ]
+  },
+  {
+    "key": "tutorial-tue",
+    "page": "Tuesday tutorial reward",
+    "label": "Tutorial reward",
+    "detail": "Tuesday tutorial",
+    "cards": [
+      {
+        "name": "Violent Rain",
+        "note": null
+      },
+      {
+        "name": "Takriminos",
+        "note": null
+      },
+      {
+        "name": "Hyosube",
+        "note": null
+      }
+    ]
+  },
+  {
+    "key": "tutorial-wed",
+    "page": "Wednesday tutorial reward",
+    "label": "Tutorial reward",
+    "detail": "Wednesday tutorial",
+    "cards": [
+      {
+        "name": "Akihiron",
+        "note": null
+      },
+      {
+        "name": "Bottom Dweller",
+        "note": null
+      },
+      {
+        "name": "Turtle Bird",
+        "note": null
+      },
+      {
+        "name": "Sea King Dragon",
+        "note": null
+      },
+      {
+        "name": "Mikazukinoyaiba",
+        "note": null
+      },
+      {
+        "name": "Launcher Spider",
+        "note": null
+      },
+      {
+        "name": "Goblin's Secret Remedy",
+        "note": null
+      },
+      {
+        "name": "Hinotama",
+        "note": null
+      },
+      {
+        "name": "Fissure",
+        "note": null
+      },
+      {
+        "name": "Giant Trunade",
+        "note": null
+      },
+      {
+        "name": "Jar of Greed",
+        "note": null
+      },
+      {
+        "name": "Just Desserts",
+        "note": null
+      },
+      {
+        "name": "Reinforcements",
+        "note": null
+      },
+      {
+        "name": "Gift of The Mystical Elf",
+        "note": null
+      }
+    ]
+  },
+  {
+    "key": "tutorial-thu",
+    "page": "Thursday tutorial reward",
+    "label": "Tutorial reward",
+    "detail": "Thursday tutorial",
+    "cards": [
+      {
+        "name": "Black Pendant",
+        "note": null
+      },
+      {
+        "name": "Mass Driver",
+        "note": null
+      },
+      {
+        "name": "Yellow Luster Shield",
+        "note": null
+      },
+      {
+        "name": "Shrink",
+        "note": null
+      },
+      {
+        "name": "Umi",
+        "note": null
+      },
+      {
+        "name": "Seven Tools of the Bandit",
+        "note": null
+      }
+    ]
+  },
+  {
+    "key": "tutorial-fri",
+    "page": "Friday tutorial reward",
+    "label": "Tutorial reward",
+    "detail": "Friday tutorial",
+    "cards": [
+      {
+        "name": "The Shallow Grave",
+        "note": null
+      },
+      {
+        "name": "Dark Factory of Mass Production",
+        "note": null
+      },
+      {
+        "name": "Rope of Spirit",
+        "note": null
+      },
+      {
+        "name": "Damage Condenser",
+        "note": null
+      }
+    ]
+  },
+  {
+    "key": "tutorial-sat",
+    "page": "Saturday tutorial reward",
+    "label": "Tutorial reward",
+    "detail": "Saturday tutorial",
+    "cards": [
+      {
+        "name": "The Little Swordsman of Aile",
+        "note": null
+      },
+      {
+        "name": "Maiden of Aqua",
+        "note": null
+      },
+      {
+        "name": "Mother Grizzly",
+        "note": null
+      },
+      {
+        "name": "Amphibious Bugroth",
+        "note": null
+      },
+      {
+        "name": "Star Boy",
+        "note": null
+      },
+      {
+        "name": "Unshaven Angler",
+        "note": null
+      }
+    ]
+  },
+  {
+    "key": "sandwich",
+    "page": "Plain sandwich hidden cards",
+    "label": "Plain Sandwich",
+    "detail": "Hidden card from a Plain Sandwich at the shop",
+    "cards": [
+      {
+        "name": "Chaos Emperor Dragon - Envoy of the End",
+        "note": null
+      },
+      {
+        "name": "Chorus of Sanctuary",
+        "note": null
+      },
+      {
+        "name": "Cupid Kiss",
+        "note": null
+      },
+      {
+        "name": "Dark Arena",
+        "note": null
+      },
+      {
+        "name": "Dark Scorpion Retreat",
+        "note": null
+      },
+      {
+        "name": "Defense Maiden",
+        "note": null
+      },
+      {
+        "name": "Dizzy Angel",
+        "note": null
+      },
+      {
+        "name": "Flipping the Table",
+        "note": null
+      },
+      {
+        "name": "Happy Marriage",
+        "note": null
+      },
+      {
+        "name": "Key Mace",
+        "note": null
+      },
+      {
+        "name": "Ritual of the Matador",
+        "note": null
+      }
+    ]
+  },
+  {
+    "key": "completion",
+    "page": "Game completion bonus (Tag Force 1)",
+    "label": "Story completion",
+    "detail": "Awarded each time Part 3 is finished",
+    "cards": [
+      {
+        "name": "Uria, Lord of Searing Flames",
+        "note": "Ultra Rare"
+      },
+      {
+        "name": "Hamon, Lord of Striking Thunder",
+        "note": "Ultra Rare"
+      },
+      {
+        "name": "Raviel, Lord of Phantasms",
+        "note": "Ultra Rare"
+      }
+    ]
+  },
+  {
+    "key": "download",
+    "page": "Downloadable cards (Tag Force 1)",
+    "label": "Konami download",
+    "detail": "Distributed by Konami",
+    "cards": [
+      {
+        "name": "Swordsman of Doom Lithmus",
+        "note": null
+      },
+      {
+        "name": "Ritual of Lithmus",
+        "note": null
+      },
+      {
+        "name": "Dark Scorpion Retreat",
+        "note": null
+      },
+      {
+        "name": "Dark Scorpion - Tragedy of Love",
+        "note": null
+      },
+      {
+        "name": "Dizzy Tiger",
+        "note": null
+      },
+      {
+        "name": "Dizzy Angel",
+        "note": null
+      },
+      {
+        "name": "Hot Sauce Bottle",
+        "note": null
+      },
+      {
+        "name": "Maiden in Love",
+        "note": null
+      },
+      {
+        "name": "Cupid Kiss",
+        "note": null
+      },
+      {
+        "name": "Defense Maiden",
+        "note": null
+      },
+      {
+        "name": "Happy Marriage",
+        "note": null
+      },
+      {
+        "name": "Archfiend Matador",
+        "note": null
+      },
+      {
+        "name": "Ritual of the Matador",
+        "note": null
+      },
+      {
+        "name": "Dark Arena",
+        "note": null
+      },
+      {
+        "name": "Amazoness Arena",
+        "note": null
+      },
+      {
+        "name": "Alchemic Kettle - Chaos Distill",
+        "note": null
+      },
+      {
+        "name": "Ayer's Rock Sunrise",
+        "note": null
+      },
+      {
+        "name": "Illusion Gate",
+        "note": null
+      },
+      {
+        "name": "Philosopher's Stone - Sabatier",
+        "note": null
+      }
+    ]
+  },
+  {
+    "key": "converter",
+    "page": "Card converter (Tag Force 1)",
+    "label": "Card Converter",
+    "detail": "SAL lab card conversion machine",
+    "cards": [
+      {
+        "name": "Battle Steer",
+        "note": "Insert 10 cards"
+      },
+      {
+        "name": "Elemental Hero Avian",
+        "note": "Insert 10 cards"
+      },
+      {
+        "name": "Mystical Elf",
+        "note": "Insert 10 cards"
+      },
+      {
+        "name": "Oscillo Hero",
+        "note": "Insert 10 cards"
+      },
+      {
+        "name": "Sparks",
+        "note": "Insert 10 cards"
+      },
+      {
+        "name": "Sword Arm of Dragon",
+        "note": "Insert 10 cards"
+      },
+      {
+        "name": "Battle Ox",
+        "note": "Insert 11 cards"
+      },
+      {
+        "name": "Elemental Hero Burstinatrix",
+        "note": "Insert 11 cards"
+      },
+      {
+        "name": "Judge Man",
+        "note": "Insert 11 cards"
+      },
+      {
+        "name": "Mountain Warrior",
+        "note": "Insert 11 cards"
+      },
+      {
+        "name": "Alien Grey",
+        "note": "Insert 12 cards"
+      },
+      {
+        "name": "Big Insect",
+        "note": "Insert 12 cards"
+      },
+      {
+        "name": "Machine Conversion Factory",
+        "note": "Insert 12 cards"
+      },
+      {
+        "name": "Rogue Doll",
+        "note": "Insert 12 cards"
+      },
+      {
+        "name": "Alien Skull",
+        "note": "Insert 13 cards"
+      },
+      {
+        "name": "Armored Lizard",
+        "note": "Insert 13 cards"
+      },
+      {
+        "name": "Book of Secret Arts",
+        "note": "Insert 13 cards"
+      },
+      {
+        "name": "Killer Needle",
+        "note": "Insert 13 cards"
+      },
+      {
+        "name": "Cat's Ear Tribe",
+        "note": "Insert 14 cards"
+      },
+      {
+        "name": "Great White",
+        "note": "Insert 14 cards"
+      },
+      {
+        "name": "Kairyu-Shin",
+        "note": "Insert 14 cards"
+      },
+      {
+        "name": "Violet Crystal",
+        "note": "Insert 14 cards"
+      },
+      {
+        "name": "Beast Fangs",
+        "note": "Insert 15 cards"
+      },
+      {
+        "name": "Dark Snake Syndrome",
+        "note": "Insert 15 cards"
+      },
+      {
+        "name": "Krokodilus",
+        "note": "Insert 15 cards"
+      },
+      {
+        "name": "Megazowler",
+        "note": "Insert 15 cards"
+      },
+      {
+        "name": "Battle Warrior",
+        "note": "Insert 16 cards"
+      },
+      {
+        "name": "Crawling Dragon #2",
+        "note": "Insert 16 cards"
+      },
+      {
+        "name": "Hero of the East",
+        "note": "Insert 16 cards"
+      },
+      {
+        "name": "Legendary Sword",
+        "note": "Insert 16 cards"
+      },
+      {
+        "name": "Spirit of the Winds",
+        "note": "Insert 16 cards"
+      },
+      {
+        "name": "Ansatsu",
+        "note": "Insert 17 cards"
+      },
+      {
+        "name": "Supporter in the Shadows",
+        "note": "Insert 17 cards"
+      },
+      {
+        "name": "Swordsman of Landstar",
+        "note": "Insert 17 cards"
+      },
+      {
+        "name": "Weather Control",
+        "note": "Insert 17 cards"
+      },
+      {
+        "name": "Alligator's Sword",
+        "note": "Insert 18 cards"
+      },
+      {
+        "name": "Monster Egg",
+        "note": "Insert 18 cards"
+      },
+      {
+        "name": "Octoberser",
+        "note": "Insert 18 cards"
+      },
+      {
+        "name": "Toad Master",
+        "note": "Insert 18 cards"
+      },
+      {
+        "name": "Gazelle the King of Mythical Beasts",
+        "note": "Insert 19 cards"
+      },
+      {
+        "name": "Man Eater",
+        "note": "Insert 19 cards"
+      },
+      {
+        "name": "M-Warrior #2",
+        "note": "Insert 19 cards"
+      },
+      {
+        "name": "The Melting Red Shadow",
+        "note": "Insert 19 cards"
+      },
+      {
+        "name": "Beastking of the Swamps",
+        "note": "Insert 20 cards"
+      },
+      {
+        "name": "Dark Shade",
+        "note": "Insert 20 cards"
+      },
+      {
+        "name": "Hurricail",
+        "note": "Insert 20 cards"
+      },
+      {
+        "name": "Larvae Moth",
+        "note": "Insert 20 cards"
+      },
+      {
+        "name": "The Judgement Hand",
+        "note": "Insert 20 cards"
+      },
+      {
+        "name": "Doron",
+        "note": "Insert 21 cards"
+      },
+      {
+        "name": "Genin",
+        "note": "Insert 21 cards"
+      },
+      {
+        "name": "Great Moth",
+        "note": "Insert 21 cards"
+      },
+      {
+        "name": "LaLa Li-oon",
+        "note": "Insert 21 cards"
+      },
+      {
+        "name": "Dorover",
+        "note": "Insert 22 cards"
+      },
+      {
+        "name": "Droll Bird",
+        "note": "Insert 22 cards"
+      },
+      {
+        "name": "Muka Muka",
+        "note": "Insert 22 cards"
+      },
+      {
+        "name": "Thunder Kid",
+        "note": "Insert 22 cards"
+      },
+      {
+        "name": "D.D. Warrior",
+        "note": "Insert 23 cards"
+      },
+      {
+        "name": "Kumootoko",
+        "note": "Insert 23 cards"
+      },
+      {
+        "name": "Skull Stalker",
+        "note": "Insert 23 cards"
+      },
+      {
+        "name": "Two-Mouth Darkruler",
+        "note": "Insert 23 cards"
+      },
+      {
+        "name": "Guardian of the Labyrinth",
+        "note": "Insert 24 cards"
+      },
+      {
+        "name": "Hitodenchak",
+        "note": "Insert 24 cards"
+      },
+      {
+        "name": "Treasure Map",
+        "note": "Insert 24 cards"
+      },
+      {
+        "name": "Yashinoki",
+        "note": "Insert 24 cards"
+      },
+      {
+        "name": "Cyber Kirin",
+        "note": "Insert 25 cards"
+      },
+      {
+        "name": "Dissolverock",
+        "note": "Insert 25 cards"
+      },
+      {
+        "name": "Nekogal #1",
+        "note": "Insert 25 cards"
+      },
+      {
+        "name": "Root Water",
+        "note": "Insert 25 cards"
+      },
+      {
+        "name": "Fairywitch",
+        "note": "Insert 26 cards"
+      },
+      {
+        "name": "Lunar Queen Elzaim",
+        "note": "Insert 26 cards"
+      },
+      {
+        "name": "Mystic Swordsman LV2",
+        "note": "Insert 26 cards"
+      },
+      {
+        "name": "Stone Armadiller",
+        "note": "Insert 26 cards"
+      },
+      {
+        "name": "Contract with the Dark Master",
+        "note": "Insert 27 cards"
+      },
+      {
+        "name": "Petit Moth",
+        "note": "Insert 27 cards"
+      },
+      {
+        "name": "The Furious Sea King",
+        "note": "Insert 27 cards"
+      },
+      {
+        "name": "Wetha",
+        "note": "Insert 27 cards"
+      },
+      {
+        "name": "Masaki the Legendary Swordsman",
+        "note": "Insert 28 cards"
+      },
+      {
+        "name": "Mooyan Curry",
+        "note": "Insert 28 cards"
+      },
+      {
+        "name": "Serpent Marauder",
+        "note": "Insert 28 cards"
+      },
+      {
+        "name": "White Dragon Ritual",
+        "note": "Insert 28 cards"
+      },
+      {
+        "name": "Goblin's Secret Remedy",
+        "note": "Insert 29 cards"
+      },
+      {
+        "name": "Paladin of White Dragon",
+        "note": "Insert 29 cards"
+      },
+      {
+        "name": "Red Medicine",
+        "note": "Insert 29 cards"
+      },
+      {
+        "name": "Soul of the Pure",
+        "note": "Insert 29 cards"
+      },
+      {
+        "name": "Dungeon Worm",
+        "note": "Insert 30 cards"
+      },
+      {
+        "name": "Marie the Fallen One",
+        "note": "Insert 30 cards"
+      },
+      {
+        "name": "Rude Kaiser",
+        "note": "Insert 30 cards"
+      },
+      {
+        "name": "Swordstalker",
+        "note": "Insert 30 cards"
+      },
+      {
+        "name": "White Magical Hat",
+        "note": "Insert 30 cards"
+      },
+      {
+        "name": "Curse of the Masked Beast",
+        "note": "Insert 31 cards"
+      },
+      {
+        "name": "Saber Slasher",
+        "note": "Insert 31 cards"
+      },
+      {
+        "name": "Stone D.",
+        "note": "Insert 31 cards"
+      },
+      {
+        "name": "Water Magician",
+        "note": "Insert 31 cards"
+      },
+      {
+        "name": "Ancient Elf",
+        "note": "Insert 32 cards"
+      },
+      {
+        "name": "Beautiful Beast Trainer",
+        "note": "Insert 32 cards"
+      },
+      {
+        "name": "Chimera the Flying Mythical Beast",
+        "note": "Insert 32 cards"
+      },
+      {
+        "name": "Waterdragon Fairy",
+        "note": "Insert 32 cards"
+      },
+      {
+        "name": "Bottom Dweller",
+        "note": "Insert 33 cards"
+      },
+      {
+        "name": "Giant Red Seasnake",
+        "note": "Insert 33 cards"
+      },
+      {
+        "name": "Insect Queen",
+        "note": "Insert 33 cards"
+      },
+      {
+        "name": "Sea King Dragon",
+        "note": "Insert 33 cards"
+      },
+      {
+        "name": "Barrel Rock",
+        "note": "Insert 34 cards"
+      },
+      {
+        "name": "Kanikabuto",
+        "note": "Insert 34 cards"
+      },
+      {
+        "name": "Millennium Golem",
+        "note": "Insert 34 cards"
+      },
+      {
+        "name": "Toon Summoned Skull",
+        "note": "Insert 34 cards"
+      },
+      {
+        "name": "After the Struggle",
+        "note": "Insert 35 cards"
+      },
+      {
+        "name": "Alinsection",
+        "note": "Insert 35 cards"
+      },
+      {
+        "name": "Barrel Lily",
+        "note": "Insert 35 cards"
+      },
+      {
+        "name": "Sea Kamen",
+        "note": "Insert 35 cards"
+      },
+      {
+        "name": "Toon Mermaid",
+        "note": "Insert 35 cards"
+      },
+      {
+        "name": "Boulder Tortoise",
+        "note": "Insert 36 cards"
+      },
+      {
+        "name": "Manga Ryu-Ran",
+        "note": "Insert 36 cards"
+      },
+      {
+        "name": "The Statue of Easter Island",
+        "note": "Insert 36 cards"
+      },
+      {
+        "name": "Turtle Bird",
+        "note": "Insert 36 cards"
+      },
+      {
+        "name": "Anthrosaurus",
+        "note": "Insert 37 cards"
+      },
+      {
+        "name": "Earth Chant",
+        "note": "Insert 37 cards"
+      },
+      {
+        "name": "Kamakiriman",
+        "note": "Insert 37 cards"
+      },
+      {
+        "name": "Little D",
+        "note": "Insert 37 cards"
+      },
+      {
+        "name": "Abyss Flower",
+        "note": "Insert 38 cards"
+      },
+      {
+        "name": "Beaked Snake",
+        "note": "Insert 38 cards"
+      },
+      {
+        "name": "Jirai Gumo",
+        "note": "Insert 38 cards"
+      },
+      {
+        "name": "Twin Long Rods #2",
+        "note": "Insert 38 cards"
+      },
+      {
+        "name": "Great Bill",
+        "note": "Insert 39 cards"
+      },
+      {
+        "name": "Shining Friendship",
+        "note": "Insert 39 cards"
+      },
+      {
+        "name": "Snakeyashi",
+        "note": "Insert 39 cards"
+      },
+      {
+        "name": "Ultra Evolution Pill",
+        "note": "Insert 39 cards"
+      },
+      {
+        "name": "Book of Life",
+        "note": "Insert 40 cards"
+      },
+      {
+        "name": "Nekogal #2",
+        "note": "Insert 40 cards"
+      },
+      {
+        "name": "Pumpking the King of Ghosts",
+        "note": "Insert 40 cards"
+      },
+      {
+        "name": "Queen of Autumn Leaves",
+        "note": "Insert 40 cards"
+      },
+      {
+        "name": "Trent",
+        "note": "Insert 40 cards"
+      },
+      {
+        "name": "Garnecia Elefantis",
+        "note": "Insert 41 cards"
+      },
+      {
+        "name": "Hibikime",
+        "note": "Insert 41 cards"
+      },
+      {
+        "name": "Sengenjin",
+        "note": "Insert 41 cards"
+      },
+      {
+        "name": "Spell Reproduction",
+        "note": "Insert 41 cards"
+      },
+      {
+        "name": "Blue Medicine",
+        "note": "Insert 42 cards"
+      },
+      {
+        "name": "Neo the Magic Swordsman",
+        "note": "Insert 42 cards"
+      },
+      {
+        "name": "Nightmare's Steelcage",
+        "note": "Insert 42 cards"
+      },
+      {
+        "name": "Raimei",
+        "note": "Insert 42 cards"
+      },
+      {
+        "name": "Cyber Falcon",
+        "note": "Insert 43 cards"
+      },
+      {
+        "name": "Harpie's Brother",
+        "note": "Insert 43 cards"
+      },
+      {
+        "name": "Man-Eating Treasure Chest",
+        "note": "Insert 43 cards"
+      },
+      {
+        "name": "The Masked Beast",
+        "note": "Insert 43 cards"
+      },
+      {
+        "name": "Earthshaker",
+        "note": "Insert 44 cards"
+      },
+      {
+        "name": "Nightmare Wheel",
+        "note": "Insert 44 cards"
+      },
+      {
+        "name": "Oni Tank T-34",
+        "note": "Insert 44 cards"
+      },
+      {
+        "name": "Overdrive",
+        "note": "Insert 44 cards"
+      },
+      {
+        "name": "Gate Guardian",
+        "note": "Insert 45 cards"
+      },
+      {
+        "name": "Magic Reflector",
+        "note": "Insert 45 cards"
+      },
+      {
+        "name": "Robolady",
+        "note": "Insert 45 cards"
+      },
+      {
+        "name": "Seal of the Ancients",
+        "note": "Insert 45 cards"
+      },
+      {
+        "name": "Wolf Axwielder",
+        "note": "Insert 45 cards"
+      },
+      {
+        "name": "Rain of Mercy",
+        "note": "Insert 46 cards"
+      },
+      {
+        "name": "Sacred Crane",
+        "note": "Insert 46 cards"
+      },
+      {
+        "name": "Souls of the Forgotten",
+        "note": "Insert 46 cards"
+      },
+      {
+        "name": "Spherous Lady",
+        "note": "Insert 46 cards"
+      },
+      {
+        "name": "Headless Knight",
+        "note": "Insert 47 cards"
+      },
+      {
+        "name": "Ojama Trio",
+        "note": "Insert 47 cards"
+      },
+      {
+        "name": "The Gross Ghost of Fled Dreams",
+        "note": "Insert 47 cards"
+      },
+      {
+        "name": "The Portrait's Secret",
+        "note": "Insert 47 cards"
+      },
+      {
+        "name": "Master Kyonshee",
+        "note": "Insert 48 cards"
+      },
+      {
+        "name": "Mystic Swordsman LV4",
+        "note": "Insert 48 cards"
+      },
+      {
+        "name": "Staunch Defender",
+        "note": "Insert 48 cards"
+      },
+      {
+        "name": "The Earl of Demise",
+        "note": "Insert 48 cards"
+      },
+      {
+        "name": "Chopman the Desperate Outlaw",
+        "note": "Insert 49 cards"
+      },
+      {
+        "name": "D.D. Trainer",
+        "note": "Insert 49 cards"
+      },
+      {
+        "name": "Miracle Kids",
+        "note": "Insert 49 cards"
+      },
+      {
+        "name": "Spirit of the Pot of Greed",
+        "note": "Insert 49 cards"
+      },
+      {
+        "name": "Burning Algae",
+        "note": "Insert 50 cards"
+      },
+      {
+        "name": "Cocoon of Evolution",
+        "note": "Insert 50 cards"
+      },
+      {
+        "name": "Gora Turtle of Illusion",
+        "note": "Insert 50 cards"
+      },
+      {
+        "name": "Hero Spirit",
+        "note": "Insert 50 cards"
+      },
+      {
+        "name": "Destiny Hero - Captain Tenacious",
+        "note": "Insert 51 cards"
+      },
+      {
+        "name": "Mystical Shine Ball",
+        "note": "Insert 51 cards"
+      },
+      {
+        "name": "Sealmaster Meisei",
+        "note": "Insert 51 cards"
+      },
+      {
+        "name": "Warrior of Zera",
+        "note": "Insert 51 cards"
+      },
+      {
+        "name": "Destiny Hero - Doom Lord",
+        "note": "Insert 52 cards"
+      },
+      {
+        "name": "Metal Armored Bug",
+        "note": "Insert 52 cards"
+      },
+      {
+        "name": "Piranha Army",
+        "note": "Insert 52 cards"
+      },
+      {
+        "name": "Two Thousand Needles",
+        "note": "Insert 52 cards"
+      },
+      {
+        "name": "Destiny Hero - Blade Master",
+        "note": "Insert 53 cards"
+      },
+      {
+        "name": "Gigobyte",
+        "note": "Insert 53 cards"
+      },
+      {
+        "name": "Pharaoh's Servant",
+        "note": "Insert 53 cards"
+      },
+      {
+        "name": "Pharaonic Protector",
+        "note": "Insert 53 cards"
+      },
+      {
+        "name": "Absorbing Kid from the Sky",
+        "note": "Insert 54 cards"
+      },
+      {
+        "name": "Abyssal Designator",
+        "note": "Insert 54 cards"
+      },
+      {
+        "name": "Chrysalis Dolphin",
+        "note": "Insert 54 cards"
+      },
+      {
+        "name": "Taunt",
+        "note": "Insert 54 cards"
+      },
+      {
+        "name": "Absolute End",
+        "note": "Insert 55 cards"
+      },
+      {
+        "name": "Bokoichi the Freightening Car",
+        "note": "Insert 55 cards"
+      },
+      {
+        "name": "Mighty Guard",
+        "note": "Insert 55 cards"
+      },
+      {
+        "name": "Wroughtweiler",
+        "note": "Insert 55 cards"
+      },
+      {
+        "name": "Assault on GHQ",
+        "note": "Insert 56 cards"
+      },
+      {
+        "name": "Beast Soul Swap",
+        "note": "Insert 56 cards"
+      },
+      {
+        "name": "Divine Dragon - Excelion",
+        "note": "Insert 56 cards"
+      },
+      {
+        "name": "Harpie Girl",
+        "note": "Insert 56 cards"
+      },
+      {
+        "name": "Cycroid",
+        "note": "Insert 57 cards"
+      },
+      {
+        "name": "Different Dimension Capsule",
+        "note": "Insert 57 cards"
+      },
+      {
+        "name": "Mirage of Nightmare",
+        "note": "Insert 57 cards"
+      },
+      {
+        "name": "Molten Zombie",
+        "note": "Insert 57 cards"
+      },
+      {
+        "name": "Life Equalizer",
+        "note": "Insert 58 cards"
+      },
+      {
+        "name": "Sonic Shooter",
+        "note": "Insert 58 cards"
+      },
+      {
+        "name": "Tail Swipe",
+        "note": "Insert 58 cards"
+      },
+      {
+        "name": "The Warrior Returning Alive",
+        "note": "Insert 58 cards"
+      },
+      {
+        "name": "Des Koala",
+        "note": "Insert 59 cards"
+      },
+      {
+        "name": "Guard Penalty",
+        "note": "Insert 59 cards"
+      },
+      {
+        "name": "Option Hunter",
+        "note": "Insert 59 cards"
+      },
+      {
+        "name": "Success Probability 0%",
+        "note": "Insert 59 cards"
+      },
+      {
+        "name": "De-Spell",
+        "note": "Insert 60 cards"
+      },
+      {
+        "name": "Full Salvo",
+        "note": "Insert 60 cards"
+      },
+      {
+        "name": "Generation Shift",
+        "note": "Insert 60 cards"
+      },
+      {
+        "name": "Necrovalley",
+        "note": "Insert 60 cards"
+      },
+      {
+        "name": "Next to be Lost",
+        "note": "Insert 60 cards"
+      },
+      {
+        "name": "Excavation of Mage Stones",
+        "note": "Insert 61 cards"
+      },
+      {
+        "name": "Karma Cut",
+        "note": "Insert 61 cards"
+      },
+      {
+        "name": "Malice Ascendant",
+        "note": "Insert 61 cards"
+      },
+      {
+        "name": "Memory Crusher",
+        "note": "Insert 61 cards"
+      },
+      {
+        "name": "Chain Thrasher",
+        "note": "Insert 62 cards"
+      },
+      {
+        "name": "Damage Condenser",
+        "note": "Insert 62 cards"
+      },
+      {
+        "name": "Dark Master - Zorc",
+        "note": "Insert 62 cards"
+      },
+      {
+        "name": "Saber Beetle",
+        "note": "Insert 62 cards"
+      },
+      {
+        "name": "Final Countdown",
+        "note": "Insert 63 cards"
+      },
+      {
+        "name": "Hero Kid",
+        "note": "Insert 63 cards"
+      },
+      {
+        "name": "Magnet Circle LV2",
+        "note": "Insert 63 cards"
+      },
+      {
+        "name": "Weed Out",
+        "note": "Insert 63 cards"
+      },
+      {
+        "name": "Pyramid Turtle",
+        "note": "Insert 64 cards"
+      },
+      {
+        "name": "Shien's Spy",
+        "note": "Insert 64 cards"
+      },
+      {
+        "name": "Simultaneous Loss",
+        "note": "Insert 64 cards"
+      },
+      {
+        "name": "Warrior Lady of the Wasteland",
+        "note": "Insert 64 cards"
+      },
+      {
+        "name": "Dark Catapulter",
+        "note": "Insert 65 cards"
+      },
+      {
+        "name": "Hidden Book of Spell",
+        "note": "Insert 65 cards"
+      },
+      {
+        "name": "Last Turn",
+        "note": "Insert 65 cards"
+      },
+      {
+        "name": "Pot of Generosity",
+        "note": "Insert 65 cards"
+      },
+      {
+        "name": "System Down",
+        "note": "Insert 65 cards"
+      },
+      {
+        "name": "Bottomless Trap Hole",
+        "note": "Insert 66 cards"
+      },
+      {
+        "name": "Moai Interceptor Cannons",
+        "note": "Insert 66 cards"
+      },
+      {
+        "name": "Patroid",
+        "note": "Insert 66 cards"
+      },
+      {
+        "name": "Poison Fangs",
+        "note": "Insert 66 cards"
+      },
+      {
+        "name": "Big-Tusked Mammoth",
+        "note": "Insert 67 cards"
+      },
+      {
+        "name": "Catnipped Kitty",
+        "note": "Insert 67 cards"
+      },
+      {
+        "name": "Last Will",
+        "note": "Insert 67 cards"
+      },
+      {
+        "name": "Mind Haxorz",
+        "note": "Insert 67 cards"
+      },
+      {
+        "name": "Enchanting Fitting Room",
+        "note": "Insert 68 cards"
+      },
+      {
+        "name": "Kunai with Chain",
+        "note": "Insert 68 cards"
+      },
+      {
+        "name": "Mind Wipe",
+        "note": "Insert 68 cards"
+      },
+      {
+        "name": "Penumbral Soldier Lady",
+        "note": "Insert 68 cards"
+      },
+      {
+        "name": "Dust Barrier",
+        "note": "Insert 69 cards"
+      },
+      {
+        "name": "Elephant Statue of Disaster",
+        "note": "Insert 69 cards"
+      },
+      {
+        "name": "Summoned Skull",
+        "note": "Insert 69 cards"
+      },
+      {
+        "name": "Sword of the Soul-Eater",
+        "note": "Insert 69 cards"
+      },
+      {
+        "name": "Destruction Ring",
+        "note": "Insert 70 cards"
+      },
+      {
+        "name": "Elephant Statue of Blessing",
+        "note": "Insert 70 cards"
+      },
+      {
+        "name": "Fiend's Hand Mirror",
+        "note": "Insert 70 cards"
+      },
+      {
+        "name": "Gaia The Fierce Knight",
+        "note": "Insert 70 cards"
+      },
+      {
+        "name": "Balloon Lizard",
+        "note": "Insert 71 cards"
+      },
+      {
+        "name": "Blasting the Ruins",
+        "note": "Insert 71 cards"
+      },
+      {
+        "name": "Jade Insect Whistle",
+        "note": "Insert 71 cards"
+      },
+      {
+        "name": "Perfectly Ultimate Great Moth",
+        "note": "Insert 71 cards"
+      },
+      {
+        "name": "Altar for Tribute",
+        "note": "Insert 72 cards"
+      },
+      {
+        "name": "Battle-Scarred",
+        "note": "Insert 72 cards"
+      },
+      {
+        "name": "Blue-Eyes Ultimate Dragon",
+        "note": "Insert 72 cards"
+      },
+      {
+        "name": "Frozen Soul",
+        "note": "Insert 72 cards"
+      },
+      {
+        "name": "Blindly Loyal Goblin",
+        "note": "Insert 73 cards"
+      },
+      {
+        "name": "Bowganian",
+        "note": "Insert 73 cards"
+      },
+      {
+        "name": "Despair from the Dark",
+        "note": "Insert 73 cards"
+      },
+      {
+        "name": "Fissure",
+        "note": "Insert 73 cards"
+      },
+      {
+        "name": "Meteorain",
+        "note": "Insert 74 cards"
+      },
+      {
+        "name": "Pineapple Blast",
+        "note": "Insert 74 cards"
+      },
+      {
+        "name": "Sasuke Samurai",
+        "note": "Insert 74 cards"
+      },
+      {
+        "name": "Thunder of Ruler",
+        "note": "Insert 74 cards"
+      },
+      {
+        "name": "Hieroglyph Lithograph",
+        "note": "Insert 75 cards"
+      },
+      {
+        "name": "Lava Golem",
+        "note": "Insert 75 cards"
+      },
+      {
+        "name": "Needle Ceiling",
+        "note": "Insert 75 cards"
+      },
+      {
+        "name": "Precious Cards from Beyond",
+        "note": "Insert 75 cards"
+      },
+      {
+        "name": "Breaker the Magical Warrior",
+        "note": "Insert 76 cards"
+      },
+      {
+        "name": "Bubble Crash",
+        "note": "Insert 76 cards"
+      },
+      {
+        "name": "Disappear",
+        "note": "Insert 76 cards"
+      },
+      {
+        "name": "Twin-Headed Wolf",
+        "note": "Insert 76 cards"
+      },
+      {
+        "name": "Byser Shock",
+        "note": "Insert 77 cards"
+      },
+      {
+        "name": "Rope of Life",
+        "note": "Insert 77 cards"
+      },
+      {
+        "name": "Ryu-Kishin Clown",
+        "note": "Insert 77 cards"
+      },
+      {
+        "name": "Victory Dragon",
+        "note": "Insert 77 cards"
+      },
+      {
+        "name": "Ancient Lamp",
+        "note": "Insert 78 cards"
+      },
+      {
+        "name": "Destruction Punch",
+        "note": "Insert 78 cards"
+      },
+      {
+        "name": "Statue of the Wicked",
+        "note": "Insert 78 cards"
+      },
+      {
+        "name": "The Emperor's Holiday",
+        "note": "Insert 78 cards"
+      },
+      {
+        "name": "Dancing Fairy",
+        "note": "Insert 79 cards"
+      },
+      {
+        "name": "Dramatic Rescue",
+        "note": "Insert 79 cards"
+      },
+      {
+        "name": "Spirit of the Breeze",
+        "note": "Insert 79 cards"
+      },
+      {
+        "name": "The Secret of the Bandit",
+        "note": "Insert 79 cards"
+      },
+      {
+        "name": "D.D. Dynamite",
+        "note": "Insert 80 cards"
+      },
+      {
+        "name": "Dimension Distortion",
+        "note": "Insert 80 cards"
+      },
+      {
+        "name": "Nuvia the Wicked",
+        "note": "Insert 80 cards"
+      },
+      {
+        "name": "Wild Nature's Release",
+        "note": "Insert 80 cards"
+      },
+      {
+        "name": "Empress Mantis",
+        "note": "Insert 81 cards"
+      },
+      {
+        "name": "Necklace of Command",
+        "note": "Insert 81 cards"
+      },
+      {
+        "name": "Order to Charge",
+        "note": "Insert 81 cards"
+      },
+      {
+        "name": "Special Hurricane",
+        "note": "Insert 81 cards"
+      },
+      {
+        "name": "Berfomet",
+        "note": "Insert 82 cards"
+      },
+      {
+        "name": "Chakra",
+        "note": "Insert 82 cards"
+      },
+      {
+        "name": "Resurrection of Chakra",
+        "note": "Insert 82 cards"
+      },
+      {
+        "name": "The Law of the Normal",
+        "note": "Insert 82 cards"
+      },
+      {
+        "name": "Crab Turtle",
+        "note": "Insert 83 cards"
+      },
+      {
+        "name": "Elemental Hero Clayman",
+        "note": "Insert 83 cards"
+      },
+      {
+        "name": "Thunder Crash",
+        "note": "Insert 83 cards"
+      },
+      {
+        "name": "Turtle Oath",
+        "note": "Insert 83 cards"
+      },
+      {
+        "name": "Elemental Hero Sparkman",
+        "note": "Insert 84 cards"
+      },
+      {
+        "name": "Hamburger Recipe",
+        "note": "Insert 84 cards"
+      },
+      {
+        "name": "Hungry Burger",
+        "note": "Insert 84 cards"
+      },
+      {
+        "name": "Monster Reborn",
+        "note": "Insert 84 cards"
+      },
+      {
+        "name": "Aussa the Earth Charmer",
+        "note": "Insert 85 cards"
+      },
+      {
+        "name": "Eria the Water Charmer",
+        "note": "Insert 85 cards"
+      },
+      {
+        "name": "Hiita the Fire Charmer",
+        "note": "Insert 85 cards"
+      },
+      {
+        "name": "Wynn the Wind Charmer",
+        "note": "Insert 85 cards"
+      },
+      {
+        "name": "Fairy Guardian",
+        "note": "Insert 86 cards"
+      },
+      {
+        "name": "Gravekeeper's Spy",
+        "note": "Insert 86 cards"
+      },
+      {
+        "name": "Lady Panther",
+        "note": "Insert 86 cards"
+      },
+      {
+        "name": "Ulevo",
+        "note": "Insert 86 cards"
+      },
+      {
+        "name": "Gravekeeper's Curse",
+        "note": "Insert 87 cards"
+      },
+      {
+        "name": "Lightning Blade",
+        "note": "Insert 87 cards"
+      },
+      {
+        "name": "Meteo the Matchless",
+        "note": "Insert 87 cards"
+      },
+      {
+        "name": "Spring of Rebirth",
+        "note": "Insert 87 cards"
+      },
+      {
+        "name": "Gravekeeper's Guard",
+        "note": "Insert 88 cards"
+      },
+      {
+        "name": "King of Destruction - Xexex",
+        "note": "Insert 88 cards"
+      },
+      {
+        "name": "Kryuel",
+        "note": "Insert 88 cards"
+      },
+      {
+        "name": "Return of the Doomed",
+        "note": "Insert 88 cards"
+      },
+      {
+        "name": "Armored Glass",
+        "note": "Insert 89 cards"
+      },
+      {
+        "name": "Gravekeeper's Spear Soldier",
+        "note": "Insert 89 cards"
+      },
+      {
+        "name": "Queen of Fate - Eternia",
+        "note": "Insert 89 cards"
+      },
+      {
+        "name": "Solomon's Lawbook",
+        "note": "Insert 89 cards"
+      },
+      {
+        "name": "Driving Snow",
+        "note": "Insert 90 cards"
+      },
+      {
+        "name": "Gravekeeper's Vassal",
+        "note": "Insert 90 cards"
+      },
+      {
+        "name": "Gust",
+        "note": "Insert 90 cards"
+      },
+      {
+        "name": "The Unhappy Maiden",
+        "note": "Insert 90 cards"
+      },
+      {
+        "name": "Gravekeeper's Watcher",
+        "note": "Insert 91 cards"
+      },
+      {
+        "name": "Phantasmal Martyrs",
+        "note": "Insert 91 cards"
+      },
+      {
+        "name": "Queen's Double",
+        "note": "Insert 91 cards"
+      },
+      {
+        "name": "Restructer Revolution",
+        "note": "Insert 91 cards"
+      },
+      {
+        "name": "Empress Judge",
+        "note": "Insert 92 cards"
+      },
+      {
+        "name": "Graceful Charity",
+        "note": "Insert 92 cards"
+      },
+      {
+        "name": "Gravekeeper's Cannonholder",
+        "note": "Insert 92 cards"
+      },
+      {
+        "name": "Witch's Apprentice",
+        "note": "Insert 92 cards"
+      },
+      {
+        "name": "Enchanted Javelin",
+        "note": "Insert 93 cards"
+      },
+      {
+        "name": "Gravekeeper's Assailant",
+        "note": "Insert 93 cards"
+      },
+      {
+        "name": "Hero Heart",
+        "note": "Insert 93 cards"
+      },
+      {
+        "name": "Royal Knight",
+        "note": "Insert 93 cards"
+      },
+      {
+        "name": "Spiritual Earth Art - Kurogane",
+        "note": "Insert 94 cards"
+      },
+      {
+        "name": "Spiritual Fire Art - Kurenai",
+        "note": "Insert 94 cards"
+      },
+      {
+        "name": "Spiritual Water Art - Aoi",
+        "note": "Insert 94 cards"
+      },
+      {
+        "name": "Spiritual Wind Art - Miyabi",
+        "note": "Insert 94 cards"
+      },
+      {
+        "name": "Familiar-Possessed - Aussa",
+        "note": "Insert 95 cards"
+      },
+      {
+        "name": "Familiar-Possessed - Eria",
+        "note": "Insert 95 cards"
+      },
+      {
+        "name": "Familiar-Possessed - Hiita",
+        "note": "Insert 95 cards"
+      },
+      {
+        "name": "Familiar-Possessed - Wynn",
+        "note": "Insert 95 cards"
+      },
+      {
+        "name": "Commander Covington",
+        "note": "Insert 96 cards"
+      },
+      {
+        "name": "Machiners Defender",
+        "note": "Insert 96 cards"
+      },
+      {
+        "name": "Machiners Force",
+        "note": "Insert 96 cards"
+      },
+      {
+        "name": "Machiners Sniper",
+        "note": "Insert 96 cards"
+      },
+      {
+        "name": "Machiners Soldier",
+        "note": "Insert 96 cards"
+      },
+      {
+        "name": "Draining Shield",
+        "note": "Insert 97 cards"
+      },
+      {
+        "name": "Miracle Restoring",
+        "note": "Insert 97 cards"
+      },
+      {
+        "name": "Treeborn Frog",
+        "note": "Insert 97 cards"
+      },
+      {
+        "name": "United We Stand",
+        "note": "Insert 97 cards"
+      },
+      {
+        "name": "Injection Fairy Lily",
+        "note": "Insert 98 cards"
+      },
+      {
+        "name": "Mage Power",
+        "note": "Insert 98 cards"
+      },
+      {
+        "name": "Thunder Nyan Nyan",
+        "note": "Insert 98 cards"
+      },
+      {
+        "name": "Toy Magician",
+        "note": "Insert 98 cards"
+      },
+      {
+        "name": "Cyber Dragon",
+        "note": "Insert 99 cards"
+      },
+      {
+        "name": "Elemental Hero Aqua Neos",
+        "note": "Insert 99 cards"
+      },
+      {
+        "name": "Elemental Hero Dark Neos",
+        "note": "Insert 99 cards"
+      },
+      {
+        "name": "Elemental Hero Flare Neos",
+        "note": "Insert 99 cards"
+      },
+      {
+        "name": "Neo-Spacian Aqua Dolphin",
+        "note": "Insert 99 cards"
+      },
+      {
+        "name": "Neo-Spacian Dark Panther",
+        "note": "Insert 99 cards"
+      },
+      {
+        "name": "Neo-Spacian Flare Scarab",
+        "note": "Insert 99 cards"
+      }
+    ]
+  }
+]

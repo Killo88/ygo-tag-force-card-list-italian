@@ -1,0 +1,25 @@
+{
+  "_comment": "Hand-maintained corrections for places where Yugipedia's own naming is ambiguous or inconsistent. Keep each entry justified by a comment in the matching _why block.",
+
+  "pageOverrides": {
+    "Pharaoh's Servant": "Pharaoh's Servant (card)",
+    "Labyrinth of Nightmare": "Labyrinth of Nightmare (card)"
+  },
+  "_whyPageOverrides": "These card names collide with same-named Booster Packs, so the bare title resolves to the set page. The card lives at the '(card)' title.",
+
+  "nameAliases": {
+    "Kuwagata Alpha": "Kuwagata α"
+  },
+  "_whyNameAliases": "Spelling differences between a pack/ban-list entry and the gallery's canonical card name.",
+
+  "ygoprodeckAliases": {
+    "Red-Eyes B. Dragon": "Red-Eyes Black Dragon",
+    "Red-Eyes B. Chick": "Black Dragon's Chick",
+    "B. Skull Dragon": "Black Skull Dragon",
+    "Meteor B. Dragon": "Meteor Black Dragon",
+    "Frog the Jam": "Slime Toad",
+    "Kinetic Soldier": "Cipher Soldier",
+    "Dryad": "Doriado"
+  },
+  "_whyYgoprodeckAliases": "Legacy 2006 localisations that YGOPRODeck lists under the modern TCG name. Only affects the archetype lookup; stats come from Yugipedia."
+}

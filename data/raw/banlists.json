@@ -1,0 +1,710 @@
+{
+  "default": [
+    {
+      "name": "Black Luster Soldier - Envoy of the Beginning",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Chaos Emperor Dragon - Envoy of the End",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Fiber Jar",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Magical Scientist",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Makyura the Destructor",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Sinister Serpent",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Witch of the Black Forest",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Yata-Garasu",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Butterfly Dagger - Elma",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Change of Heart",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Delinquent Duo",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Graceful Charity",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Harpie's Feather Duster",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Mirage of Nightmare",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Monster Reborn",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Painful Choice",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Raigeki",
+      "status": "Forbidden"
+    },
+    {
+      "name": "The Forceful Sentry",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Imperial Order",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Mirror Force",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Ring of Destruction",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Sixth Sense",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Breaker the Magical Warrior",
+      "status": "Limited"
+    },
+    {
+      "name": "Cyber Jar",
+      "status": "Limited"
+    },
+    {
+      "name": "D.D. Warrior Lady",
+      "status": "Limited"
+    },
+    {
+      "name": "Dark Magician of Chaos",
+      "status": "Limited"
+    },
+    {
+      "name": "Exiled Force",
+      "status": "Limited"
+    },
+    {
+      "name": "Exodia the Forbidden One",
+      "status": "Limited"
+    },
+    {
+      "name": "Injection Fairy Lily",
+      "status": "Limited"
+    },
+    {
+      "name": "Jinzo",
+      "status": "Limited"
+    },
+    {
+      "name": "Left Arm of the Forbidden One",
+      "status": "Limited"
+    },
+    {
+      "name": "Left Leg of the Forbidden One",
+      "status": "Limited"
+    },
+    {
+      "name": "Marshmallon",
+      "status": "Limited"
+    },
+    {
+      "name": "Morphing Jar",
+      "status": "Limited"
+    },
+    {
+      "name": "Night Assailant",
+      "status": "Limited"
+    },
+    {
+      "name": "Protector of the Sanctuary",
+      "status": "Limited"
+    },
+    {
+      "name": "Reflect Bounder",
+      "status": "Limited"
+    },
+    {
+      "name": "Right Arm of the Forbidden One",
+      "status": "Limited"
+    },
+    {
+      "name": "Right Leg of the Forbidden One",
+      "status": "Limited"
+    },
+    {
+      "name": "Sacred Phoenix of Nephthys",
+      "status": "Limited"
+    },
+    {
+      "name": "Sangan",
+      "status": "Limited"
+    },
+    {
+      "name": "Tribe-Infecting Virus",
+      "status": "Limited"
+    },
+    {
+      "name": "Tsukuyomi",
+      "status": "Limited"
+    },
+    {
+      "name": "Twin-Headed Behemoth",
+      "status": "Limited"
+    },
+    {
+      "name": "Thousand-Eyes Restrict",
+      "status": "Limited"
+    },
+    {
+      "name": "Book of Moon",
+      "status": "Limited"
+    },
+    {
+      "name": "Card Destruction",
+      "status": "Limited"
+    },
+    {
+      "name": "Confiscation",
+      "status": "Limited"
+    },
+    {
+      "name": "Dark Hole",
+      "status": "Limited"
+    },
+    {
+      "name": "Happy Marriage",
+      "status": "Limited"
+    },
+    {
+      "name": "Heavy Storm",
+      "status": "Limited"
+    },
+    {
+      "name": "Illusion Gate",
+      "status": "Limited"
+    },
+    {
+      "name": "Lightning Vortex",
+      "status": "Limited"
+    },
+    {
+      "name": "Limiter Removal",
+      "status": "Limited"
+    },
+    {
+      "name": "Mage Power",
+      "status": "Limited"
+    },
+    {
+      "name": "Metamorphosis",
+      "status": "Limited"
+    },
+    {
+      "name": "Mystical Space Typhoon",
+      "status": "Limited"
+    },
+    {
+      "name": "Philosopher's Stone - Sabatier",
+      "status": "Limited"
+    },
+    {
+      "name": "Pot of Greed",
+      "status": "Limited"
+    },
+    {
+      "name": "Premature Burial",
+      "status": "Limited"
+    },
+    {
+      "name": "Scapegoat",
+      "status": "Limited"
+    },
+    {
+      "name": "Snatch Steal",
+      "status": "Limited"
+    },
+    {
+      "name": "Swords of Revealing Light",
+      "status": "Limited"
+    },
+    {
+      "name": "United We Stand",
+      "status": "Limited"
+    },
+    {
+      "name": "Call of the Haunted",
+      "status": "Limited"
+    },
+    {
+      "name": "Ceasefire",
+      "status": "Limited"
+    },
+    {
+      "name": "Crush Card Virus",
+      "status": "Limited"
+    },
+    {
+      "name": "Deck Devastation Virus",
+      "status": "Limited"
+    },
+    {
+      "name": "Exchange of the Spirit",
+      "status": "Limited"
+    },
+    {
+      "name": "Magic Cylinder",
+      "status": "Limited"
+    },
+    {
+      "name": "Reckless Greed",
+      "status": "Limited"
+    },
+    {
+      "name": "Torrential Tribute",
+      "status": "Limited"
+    },
+    {
+      "name": "Abyss Soldier",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Manticore of Darkness",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Creature Swap",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Emergency Provisions",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Level Limit - Area B",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Nobleman of Crossout",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Reinforcement of the Army",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Upstart Goblin",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Good Goblin Housekeeping",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Gravity Bind",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Last Turn",
+      "status": "Semi-Limited"
+    }
+  ],
+  "gameOriginal": [
+    {
+      "name": "Black Luster Soldier - Envoy of the Beginning",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Chaos Emperor Dragon - Envoy of the End",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Cyber Jar",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Fiber Jar",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Magical Scientist",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Makyura the Destructor",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Sinister Serpent",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Tribe-Infecting Virus",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Victory Dragon",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Witch of the Black Forest",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Yata-Garasu",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Butterfly Dagger - Elma",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Change of Heart",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Dark Hole",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Delinquent Duo",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Harpie's Feather Duster",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Mirage of Nightmare",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Monster Reborn",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Painful Choice",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Pot of Greed",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Raigeki",
+      "status": "Forbidden"
+    },
+    {
+      "name": "The Forceful Sentry",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Exchange of the Spirit",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Imperial Order",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Last Turn",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Ring of Destruction",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Sixth Sense",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Time Seal",
+      "status": "Forbidden"
+    },
+    {
+      "name": "Breaker the Magical Warrior",
+      "status": "Limited"
+    },
+    {
+      "name": "D.D. Warrior Lady",
+      "status": "Limited"
+    },
+    {
+      "name": "Dandylion",
+      "status": "Limited"
+    },
+    {
+      "name": "Dark Magician of Chaos",
+      "status": "Limited"
+    },
+    {
+      "name": "Exiled Force",
+      "status": "Limited"
+    },
+    {
+      "name": "Exodia the Forbidden One",
+      "status": "Limited"
+    },
+    {
+      "name": "Injection Fairy Lily",
+      "status": "Limited"
+    },
+    {
+      "name": "Jinzo",
+      "status": "Limited"
+    },
+    {
+      "name": "Left Arm of the Forbidden One",
+      "status": "Limited"
+    },
+    {
+      "name": "Left Leg of the Forbidden One",
+      "status": "Limited"
+    },
+    {
+      "name": "Marshmallon",
+      "status": "Limited"
+    },
+    {
+      "name": "Mask of Darkness",
+      "status": "Limited"
+    },
+    {
+      "name": "Morphing Jar",
+      "status": "Limited"
+    },
+    {
+      "name": "Night Assailant",
+      "status": "Limited"
+    },
+    {
+      "name": "Protector of the Sanctuary",
+      "status": "Limited"
+    },
+    {
+      "name": "Right Arm of the Forbidden One",
+      "status": "Limited"
+    },
+    {
+      "name": "Right Leg of the Forbidden One",
+      "status": "Limited"
+    },
+    {
+      "name": "Sacred Phoenix of Nephthys",
+      "status": "Limited"
+    },
+    {
+      "name": "Sangan",
+      "status": "Limited"
+    },
+    {
+      "name": "Treeborn Frog",
+      "status": "Limited"
+    },
+    {
+      "name": "Tsukuyomi",
+      "status": "Limited"
+    },
+    {
+      "name": "Twin-Headed Behemoth",
+      "status": "Limited"
+    },
+    {
+      "name": "Thousand-Eyes Restrict",
+      "status": "Limited"
+    },
+    {
+      "name": "Book of Moon",
+      "status": "Limited"
+    },
+    {
+      "name": "Card Destruction",
+      "status": "Limited"
+    },
+    {
+      "name": "Confiscation",
+      "status": "Limited"
+    },
+    {
+      "name": "Excavation of Mage Stones",
+      "status": "Limited"
+    },
+    {
+      "name": "Graceful Charity",
+      "status": "Limited"
+    },
+    {
+      "name": "Happy Marriage",
+      "status": "Limited"
+    },
+    {
+      "name": "Heavy Storm",
+      "status": "Limited"
+    },
+    {
+      "name": "Illusion Gate",
+      "status": "Limited"
+    },
+    {
+      "name": "Last Will",
+      "status": "Limited"
+    },
+    {
+      "name": "Level Limit - Area B",
+      "status": "Limited"
+    },
+    {
+      "name": "Lightning Vortex",
+      "status": "Limited"
+    },
+    {
+      "name": "Limiter Removal",
+      "status": "Limited"
+    },
+    {
+      "name": "Mage Power",
+      "status": "Limited"
+    },
+    {
+      "name": "Metamorphosis",
+      "status": "Limited"
+    },
+    {
+      "name": "Mystical Space Typhoon",
+      "status": "Limited"
+    },
+    {
+      "name": "Philosopher's Stone - Sabatier",
+      "status": "Limited"
+    },
+    {
+      "name": "Pot of Avarice",
+      "status": "Limited"
+    },
+    {
+      "name": "Premature Burial",
+      "status": "Limited"
+    },
+    {
+      "name": "Scapegoat",
+      "status": "Limited"
+    },
+    {
+      "name": "Snatch Steal",
+      "status": "Limited"
+    },
+    {
+      "name": "Swords of Revealing Light",
+      "status": "Limited"
+    },
+    {
+      "name": "United We Stand",
+      "status": "Limited"
+    },
+    {
+      "name": "Call of the Haunted",
+      "status": "Limited"
+    },
+    {
+      "name": "Ceasefire",
+      "status": "Limited"
+    },
+    {
+      "name": "Crush Card Virus",
+      "status": "Limited"
+    },
+    {
+      "name": "Drop Off",
+      "status": "Limited"
+    },
+    {
+      "name": "Magic Cylinder",
+      "status": "Limited"
+    },
+    {
+      "name": "Mirror Force",
+      "status": "Limited"
+    },
+    {
+      "name": "Reckless Greed",
+      "status": "Limited"
+    },
+    {
+      "name": "Torrential Tribute",
+      "status": "Limited"
+    },
+    {
+      "name": "Apprentice Magician",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Magician of Faith",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Manticore of Darkness",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Reflect Bounder",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Creature Swap",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Emergency Provisions",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Nobleman of Crossout",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Reinforcement of the Army",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Upstart Goblin",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Deck Devastation Virus",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Good Goblin Housekeeping",
+      "status": "Semi-Limited"
+    },
+    {
+      "name": "Gravity Bind",
+      "status": "Semi-Limited"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+import type { Filters } from '../filters';
+
+interface Facets {
+  races: string[];
+  archetypes: string[];
+  packs: string[];
+  monsterTypes: string[];
+}
+
+interface Props {
+  filters: Filters;
+  facets: Facets;
+  onChange: (patch: Partial<Filters>) => void;
+  onReset: () => void;
+}
+
+const ATTRIBUTES = ['LIGHT', 'DARK', 'EARTH', 'WATER', 'FIRE', 'WIND'];
+const CARD_TYPES = ['Monster', 'Spell', 'Trap'];
+const BAN_STATUSES = ['Forbidden', 'Limited', 'Semi-Limited', 'Unlimited'];
+
+/** Multi-select chip row: clicking toggles membership. */
+function ChipGroup({ options, selected, onToggle }: {
+  options: string[]; selected: string[]; onToggle: (v: string) => void;
+}) {
+  return (
+    <div className="chips">
+      {options.map((o) => (
+        <button key={o} className="chip" aria-pressed={selected.includes(o)}
+          onClick={() => onToggle(o)}>{o}</button>
+      ))}
+    </div>
+  );
+}
+
+function Range({ label, min, max, onMin, onMax }: {
+  label: string; min: string; max: string;
+  onMin: (v: string) => void; onMax: (v: string) => void;
+}) {
+  return (
+    <>
+      <h2>{label}</h2>
+      <div className="range">
+        <input type="number" placeholder="min" value={min} onChange={(e) => onMin(e.target.value)} />
+        <span>–</span>
+        <input type="number" placeholder="max" value={max} onChange={(e) => onMax(e.target.value)} />
+      </div>
+    </>
+  );
+}
+
+export default function FilterPanel({ filters, facets, onChange, onReset }: Props) {
+  const toggle = (key: 'cardTypes' | 'monsterTypes' | 'attributes' | 'banStatuses') => (value: string) => {
+    const list = filters[key];
+    onChange({ [key]: list.includes(value) ? list.filter((v) => v !== value) : [...list, value] });
+  };
+
+  return (
+    <aside className="filters">
+      <h2>Search</h2>
+      <input className="search" placeholder="Name or card text…" value={filters.q}
+        onChange={(e) => onChange({ q: e.target.value })} />
+
+      <h2>Card type</h2>
+      <ChipGroup options={CARD_TYPES} selected={filters.cardTypes} onToggle={toggle('cardTypes')} />
+
+      <h2>Attribute</h2>
+      <ChipGroup options={ATTRIBUTES} selected={filters.attributes} onToggle={toggle('attributes')} />
+
+      <h2>Monster type</h2>
+      <ChipGroup options={facets.monsterTypes} selected={filters.monsterTypes} onToggle={toggle('monsterTypes')} />
+
+      <h2>Ban status</h2>
+      <ChipGroup options={BAN_STATUSES} selected={filters.banStatuses} onToggle={toggle('banStatuses')} />
+
+      <h2>Type</h2>
+      <select className="control" value={filters.race} onChange={(e) => onChange({ race: e.target.value })}>
+        <option value="">Any</option>
+        {facets.races.map((r) => <option key={r} value={r}>{r}</option>)}
+      </select>
+
+      <h2>Archetype</h2>
+      <select className="control" value={filters.archetype} onChange={(e) => onChange({ archetype: e.target.value })}>
+        <option value="">Any</option>
+        {facets.archetypes.map((a) => <option key={a} value={a}>{a}</option>)}
+      </select>
+
+      <h2>Obtainable from</h2>
+      <select className="control" value={filters.pack} onChange={(e) => onChange({ pack: e.target.value })}>
+        <option value="">Any source</option>
+        {facets.packs.map((p) => <option key={p} value={p}>{p}</option>)}
+      </select>
+
+      <h2>Source kind</h2>
+      <select className="control" value={filters.sourceKind} onChange={(e) => onChange({ sourceKind: e.target.value })}>
+        <option value="">Any</option>
+        <option value="pack">Booster pack</option>
+        <option value="bonus">Reward / converter / other</option>
+      </select>
+
+      <Range label="Level" min={filters.levelMin} max={filters.levelMax}
+        onMin={(v) => onChange({ levelMin: v })} onMax={(v) => onChange({ levelMax: v })} />
+      <Range label="ATK" min={filters.atkMin} max={filters.atkMax}
+        onMin={(v) => onChange({ atkMin: v })} onMax={(v) => onChange({ atkMax: v })} />
+      <Range label="DEF" min={filters.defMin} max={filters.defMax}
+        onMin={(v) => onChange({ defMin: v })} onMax={(v) => onChange({ defMax: v })} />
+
+      <h2>Other</h2>
+      <div className="chips">
+        <button className="chip" aria-pressed={filters.gameOriginal}
+          onClick={() => onChange({ gameOriginal: !filters.gameOriginal })}>Game Original only</button>
+      </div>
+
+      <button className="reset" onClick={onReset}>Reset all filters</button>
+    </aside>
+  );
+}
