@@ -1,7 +1,7 @@
 import type { Card } from '../types';
 import { frameOf, FRAME_LABEL } from '../cardFrame';
 import { RARITY_CLASS } from '../rarity';
-import { AttributeIcon, TypeIcon, PropertyIcon, LevelIcon, AtkIcon, DefIcon, BanIcon } from './Icons';
+import { AttributeIcon, TypeIcon, CardTypeIcon, LevelIcon, AtkIcon, DefIcon, BanIcon } from './Icons';
 
 const WIKI = 'https://yugipedia.com/wiki/';
 // BASE_URL keeps these correct under the /<repo>/ path GitHub Pages serves from.
@@ -31,17 +31,21 @@ export default function CardDetail({ card, onClose, onSelectPack }: {
         loading="lazy"
         onError={(e) => { e.currentTarget.style.display = 'none'; }}
       />
-      <h3>{card.name}</h3>
+      <h3 className={`frame-${frameOf(card)}`}>{card.name}</h3>
       <div className="id">
-        #{card.id}
-        {card.gameOriginal && <> · <span className="tag">Game Original</span></>}
-        {!card.hasGamePage && <> · <span className="tag" title="Stats came from the card's general Yugipedia page, not a Tag Force 1 page">generic wiki data</span></>}
+        <span className="num">#{card.id}</span>
+        {card.gameOriginal && <span className="tag tag-accent">Game Original</span>}
+        {!card.hasGamePage && (
+          <span className="tag" title="Stats came from the card's general Yugipedia page, not a Tag Force 1 page">
+            generic wiki data
+          </span>
+        )}
       </div>
 
       <dl>
         <dt>Type</dt>
         <dd className={`frame-${frameOf(card)}`} title={`${FRAME_LABEL[frameOf(card)]} frame`}>
-          <PropertyIcon card={card} />
+          <CardTypeIcon card={card} />
           {card.cardType === 'Monster'
             ? <><TypeIcon race={card.race} />{monsterLine}</>
             : `${card.spellTrapType} ${card.cardType}`}
@@ -56,18 +60,22 @@ export default function CardDetail({ card, onClose, onSelectPack }: {
           </>
         )}
         <dt>Ban status</dt>
-        <dd className={`ban ban-${card.banStatus}`}>
-          <BanIcon status={card.banStatus} />{card.banStatus}
+        <dd>
+          <span className={`badge ban-${card.banStatus}`}>
+            <BanIcon status={card.banStatus} />{card.banStatus}
+          </span>
         </dd>
         {card.banStatusGameOriginal !== card.banStatus && (
           <>
             <dt title="The alternate in-game Forbidden/Limited list">Alt list</dt>
-            <dd className={`ban ban-${card.banStatusGameOriginal}`}>
-            <BanIcon status={card.banStatusGameOriginal} />{card.banStatusGameOriginal}
-          </dd>
+            <dd>
+              <span className={`badge ban-${card.banStatusGameOriginal}`}>
+                <BanIcon status={card.banStatusGameOriginal} />{card.banStatusGameOriginal}
+              </span>
+            </dd>
           </>
         )}
-        {card.password && (<><dt>Password</dt><dd>{card.password}</dd></>)}
+        {card.password && (<><dt>Password</dt><dd className="mono">{card.password}</dd></>)}
       </dl>
 
       {card.text && <div className="cardtext">{card.text}</div>}
@@ -77,9 +85,10 @@ export default function CardDetail({ card, onClose, onSelectPack }: {
         const body = (
           <>
             <div className="nm">
-              {s.name}
+              <span className="kind" aria-hidden="true">{s.type === 'pack' ? '\u25A4' : '\u2726'}</span>
+              <span className="label">{s.name}</span>
               {s.rarity && (
-                <> · <span className={`rarity ${RARITY_CLASS[s.rarity] ?? ''}`}>{s.rarity}</span></>
+                <span className={`badge rarity ${RARITY_CLASS[s.rarity] ?? ''}`}>{s.rarity}</span>
               )}
             </div>
             {(s.unlock || s.detail) && <div className="meta">{s.unlock ?? s.detail}</div>}

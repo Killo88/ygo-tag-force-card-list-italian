@@ -18,15 +18,20 @@ const RACES = [...new Set(
 )].sort();
 
 // Spell/Trap property symbols as printed on the card. The Tag Force GX02
-// equivalents were tried first and dropped: they draw the whole card frame as a
-// coloured box with the symbol tucked in a corner, which is illegible at 16px.
-// "Normal" has no printed symbol, so it is deliberately absent here.
+// equivalents are not used for these: they draw the whole card frame as a
+// coloured box with the symbol tucked in a corner, illegible at 16px.
+// "Normal" has no printed symbol, so it falls back to its frame below.
 const PROPERTIES = ['Continuous', 'Equip', 'Quick-Play', 'Field', 'Ritual', 'Counter'];
+
+// Card frames, used wherever no property symbol applies: every monster, and
+// Normal Spells and Traps. These match frameOf() in src/cardFrame.ts.
+const FRAMES = ['Normal', 'Effect', 'Fusion', 'Ritual', 'Spell', 'Trap'];
 
 const wanted = [
   ...ATTRIBUTES.map((a) => ({ file: `${a}.svg`, out: `attr-${slug(a)}.svg` })),
   ...RACES.map((r) => ({ file: `${r}-TF06.svg`, out: `type-${slug(r)}.svg` })),
   ...PROPERTIES.map((p) => ({ file: `${p}.svg`, out: `prop-${slug(p)}.svg` })),
+  ...FRAMES.map((f) => ({ file: `${f}-frame-GX02.png`, out: `frame-${slug(f)}.png` })),
   { file: 'Level.png', out: 'level.png' },
 ];
 
@@ -61,7 +66,7 @@ for (const w of wanted) {
 
 console.log(`icons: ${ok}/${wanted.length} downloaded into ${DIR}`);
 console.log(`  ${ATTRIBUTES.length} attributes, ${RACES.length} types, ` +
-            `${PROPERTIES.length} Spell/Trap properties, 1 level`);
+            `${PROPERTIES.length} Spell/Trap properties, ${FRAMES.length} frames, 1 level`);
 if (failed.length) {
   console.warn(`  ! ${failed.length} failed:`);
   for (const f of failed) console.warn(`      ${f}`);

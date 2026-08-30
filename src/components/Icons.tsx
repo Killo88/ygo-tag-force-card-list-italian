@@ -1,4 +1,5 @@
 import type { Card } from '../types';
+import { frameOf } from '../cardFrame';
 
 const ICONS = `${import.meta.env.BASE_URL}img/icons/`;
 
@@ -23,21 +24,52 @@ export function TypeIcon({ race, size = 16 }: { race?: string | null; size?: num
 }
 
 /**
- * The Spell/Trap property symbol as printed on the card: Continuous, Equip,
- * Quick-Play, Field, Ritual, Counter.
+ * The card's kind, matching what the physical card shows: Spells and Traps with
+ * a property (Continuous, Equip, Quick-Play, Field, Ritual, Counter) get that
+ * printed symbol; everything else — every monster, and Normal Spells and
+ * Traps — gets its card frame.
  *
- * Renders nothing for monsters and for Normal Spells/Traps, which matches the
- * physical cards — neither carries a property symbol. A monster's frame is
- * already conveyed by the row tint and the frame-coloured Type text, so a frame
- * icon here would be a redundant coloured box.
+ * The Tag Force GX02 property icons are deliberately not used for the first
+ * group: they draw the whole frame as a coloured box with the symbol tucked in
+ * a corner, which is illegible at 16px. The frames themselves are that same
+ * set, where a coloured box is exactly the intended meaning.
  */
-export function PropertyIcon({ card, size = 16 }: { card: Card; size?: number }) {
-  if (card.cardType === 'Monster') return null;
+export function CardTypeIcon({ card, size = 16 }: { card: Card; size?: number }) {
   const prop = card.spellTrapType;
-  if (!prop || prop === 'Normal') return null;
+  const hasProperty = card.cardType !== 'Monster' && prop && prop !== 'Normal';
+
+  if (hasProperty) {
+    return (
+      <img className="icon" src={`${ICONS}prop-${slug(prop)}.svg`} alt=""
+        title={`${prop} ${card.cardType}`} width={size} height={size} loading="lazy" />
+    );
+  }
+
+  // frameOf covers all six frames: normal, effect, fusion, ritual, spell, trap.
+  const frame = frameOf(card);
+  const label = card.cardType === 'Monster'
+    ? `${frame[0].toUpperCase()}${frame.slice(1)} Monster`
+    : `Normal ${card.cardType}`;
+  return (
+    <img className="icon" src={`${ICONS}frame-${frame}.png`} alt=""
+      title={label} width={size} height={size} loading="lazy" />
+  );
+}
+
+/** Property symbol by name, for the filter chips (no Card in hand there). */
+export function PropIcon({ prop, size = 14 }: { prop: string; size?: number }) {
+  if (prop === 'Normal') return null;
   return (
     <img className="icon" src={`${ICONS}prop-${slug(prop)}.svg`} alt=""
-      title={`${prop} ${card.cardType}`} width={size} height={size} loading="lazy" />
+      title={prop} width={size} height={size} loading="lazy" />
+  );
+}
+
+/** Frame swatch by name, for the card-type filter chips. */
+export function FrameIcon({ frame, size = 14 }: { frame: string; size?: number }) {
+  return (
+    <img className="icon" src={`${ICONS}frame-${slug(frame)}.png`} alt=""
+      title={frame} width={size} height={size} loading="lazy" />
   );
 }
 

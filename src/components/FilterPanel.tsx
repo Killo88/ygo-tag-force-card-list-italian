@@ -1,4 +1,5 @@
 import type { Filters } from '../filters';
+import { AttributeIcon, BanIcon, PropIcon, FrameIcon } from './Icons';
 
 interface Facets {
   races: string[];
@@ -19,15 +20,25 @@ const ATTRIBUTES = ['LIGHT', 'DARK', 'EARTH', 'WATER', 'FIRE', 'WIND'];
 const CARD_TYPES = ['Monster', 'Spell', 'Trap'];
 const BAN_STATUSES = ['Forbidden', 'Limited', 'Semi-Limited', 'Unlimited'];
 
-/** Multi-select chip row: clicking toggles membership. */
-function ChipGroup({ options, selected, onToggle }: {
-  options: string[]; selected: string[]; onToggle: (v: string) => void;
+/**
+ * Multi-select chip row: clicking toggles membership. `icon` and `className`
+ * let a group carry the same symbols and colours the table uses, so a filter
+ * looks like the rows it produces.
+ */
+function ChipGroup({ options, selected, onToggle, icon, className }: {
+  options: string[];
+  selected: string[];
+  onToggle: (v: string) => void;
+  icon?: (o: string) => React.ReactNode;
+  className?: (o: string) => string;
 }) {
   return (
     <div className="chips">
       {options.map((o) => (
-        <button key={o} className="chip" aria-pressed={selected.includes(o)}
-          onClick={() => onToggle(o)}>{o}</button>
+        <button key={o} className={`chip ${className?.(o) ?? ''}`}
+          aria-pressed={selected.includes(o)} onClick={() => onToggle(o)}>
+          {icon?.(o)}{o}
+        </button>
       ))}
     </div>
   );
@@ -71,19 +82,26 @@ export default function FilterPanel({ filters, facets, activeCount, onChange, on
         onChange={(e) => onChange({ q: e.target.value })} />
 
       <h2>Card type</h2>
-      <ChipGroup options={CARD_TYPES} selected={filters.cardTypes} onToggle={toggle('cardTypes')} />
+      <ChipGroup options={CARD_TYPES} selected={filters.cardTypes} onToggle={toggle('cardTypes')}
+        icon={(o) => <FrameIcon frame={o === 'Monster' ? 'effect' : o} />}
+        className={(o) => `chip-frame-${o.toLowerCase()}`} />
 
       <h2>Attribute</h2>
-      <ChipGroup options={ATTRIBUTES} selected={filters.attributes} onToggle={toggle('attributes')} />
+      <ChipGroup options={ATTRIBUTES} selected={filters.attributes} onToggle={toggle('attributes')}
+        icon={(o) => <AttributeIcon attribute={o} size={14} />} />
 
       <h2>Monster type</h2>
-      <ChipGroup options={facets.monsterTypes} selected={filters.monsterTypes} onToggle={toggle('monsterTypes')} />
+      <ChipGroup options={facets.monsterTypes} selected={filters.monsterTypes} onToggle={toggle('monsterTypes')}
+        className={(o) => `chip-frame-${['Fusion', 'Ritual', 'Normal'].includes(o) ? o.toLowerCase() : 'effect'}`} />
 
       <h2>Spell / Trap type</h2>
-      <ChipGroup options={facets.spellTrapTypes} selected={filters.spellTrapTypes} onToggle={toggle('spellTrapTypes')} />
+      <ChipGroup options={facets.spellTrapTypes} selected={filters.spellTrapTypes} onToggle={toggle('spellTrapTypes')}
+        icon={(o) => <PropIcon prop={o} />} />
 
       <h2>Ban status</h2>
-      <ChipGroup options={BAN_STATUSES} selected={filters.banStatuses} onToggle={toggle('banStatuses')} />
+      <ChipGroup options={BAN_STATUSES} selected={filters.banStatuses} onToggle={toggle('banStatuses')}
+        icon={(o) => <BanIcon status={o} />}
+        className={(o) => `chip-ban-${o}`} />
 
       <h2>Type</h2>
       <select className="control" value={filters.race} onChange={(e) => onChange({ race: e.target.value })}>

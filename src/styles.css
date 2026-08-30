@@ -110,11 +110,35 @@ button, input, select { font: inherit; color: inherit; }
 
 .chips { display: flex; flex-wrap: wrap; gap: 5px; }
 .chip {
-  padding: 3px 9px; border-radius: 999px; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 3px 10px; border-radius: 999px; cursor: pointer;
   border: 1px solid var(--line); background: var(--panel-2); color: var(--muted);
+  transition: background .12s, border-color .12s, color .12s;
 }
-.chip:hover { color: var(--text); }
+.chip .icon { margin: 0; }
+.chip:hover { color: var(--text); border-color: #3a4454; }
 .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #08111f; font-weight: 600; }
+
+/* Chips that map to a colour the table already uses tint to match, so the
+   filter reads as the same vocabulary as the rows it produces. */
+.chip[data-tint] { --chip: var(--line); }
+.chip-frame-monster, .chip-frame-effect  { --chip: var(--frame-effect); }
+.chip-frame-normal                        { --chip: var(--frame-normal); }
+.chip-frame-fusion                        { --chip: var(--frame-fusion); }
+.chip-frame-ritual                        { --chip: var(--frame-ritual); }
+.chip-frame-spell                         { --chip: var(--frame-spell); }
+.chip-frame-trap                          { --chip: var(--frame-trap); }
+.chip-ban-Forbidden                       { --chip: var(--forbidden); }
+.chip-ban-Limited                         { --chip: var(--limited); }
+.chip-ban-Semi-Limited                    { --chip: var(--semi); }
+.chip-ban-Unlimited                       { --chip: var(--muted); }
+
+[class*="chip-"]:not([aria-pressed="true"]) { color: var(--chip); border-color: color-mix(in srgb, var(--chip) 35%, var(--line)); }
+[class*="chip-"]:not([aria-pressed="true"]):hover { border-color: var(--chip); }
+[class*="chip-"][aria-pressed="true"] {
+  background: var(--chip); border-color: var(--chip);
+  color: #0d1117; font-weight: 650;
+}
 
 select.control {
   width: 100%; padding: 7px 9px; background: var(--panel-2);
@@ -201,8 +225,24 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 }
 .detail .close { float: right; background: none; border: none; color: var(--muted); cursor: pointer; font-size: 18px; line-height: 1; }
 .detail .close:hover { color: var(--text); }
-.detail h3 { margin: 0 8px 2px 0; font-size: 16px; }
-.detail .id { color: var(--muted); font-size: 12px; margin-bottom: 12px; }
+.detail h3 { margin: 0 8px 5px 0; font-size: 16px; line-height: 1.25; }
+.detail .id {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  color: var(--muted); font-size: 12px; margin-bottom: 14px;
+}
+.detail .id .num { font-variant-numeric: tabular-nums; }
+.detail .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .3px; }
+.tag-accent { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); color: var(--accent); }
+
+/* Small filled pill for values that carry their own colour. */
+.badge {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600;
+  border: 1px solid currentColor;
+  background: color-mix(in srgb, currentColor 14%, transparent);
+}
+.badge .icon { margin: 0; }
+.badge.ban-Unlimited { border-color: var(--line); background: var(--panel-2); }
 .detail dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0 0 14px; }
 .detail dt { color: var(--muted); }
 .detail dd { margin: 0; }
@@ -228,7 +268,11 @@ button.source.is-link .go {
   color: var(--muted);
 }
 button.source.is-link:hover .go { color: var(--accent); }
-.source .nm { font-weight: 600; }
+.source .nm { display: flex; align-items: center; gap: 7px; font-weight: 600; }
+.source .nm .label { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.source .kind { color: var(--muted); font-size: 12px; flex: none; }
+button.source.is-link:hover .kind { color: var(--accent); }
+.badge.rarity { font-size: 11px; flex: none; }
 .rarity { font-weight: 600; }
 .rarity-common { color: var(--rarity-common); }
 .rarity-rare   { color: var(--rarity-rare); }
@@ -301,3 +345,14 @@ img.icon { object-fit: contain; }
 td .icon { margin-right: 6px; }
 th .icon { margin-right: 4px; opacity: .8; }
 .attrcell { display: flex; align-items: center; }
+
+/* Rarity composition of what's on screen, best rarity first. */
+.raritybar {
+  display: flex; height: 6px; margin-top: 9px; border-radius: 3px;
+  overflow: hidden; background: var(--panel-2); border: 1px solid var(--line);
+}
+.raritybar .seg { display: block; height: 100%; }
+.raritybar .seg-ultra-rare { background: var(--rarity-ultra); }
+.raritybar .seg-super-rare { background: var(--rarity-super); }
+.raritybar .seg-rare       { background: var(--rarity-rare); }
+.raritybar .seg-common     { background: var(--rarity-common); }

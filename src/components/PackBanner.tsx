@@ -1,13 +1,25 @@
-import type { Pack } from '../types';
+import type { Card, Pack } from '../types';
+import { RARITY_RANK } from '../rarity';
 
 const IMG = `${import.meta.env.BASE_URL}img/packs/`;
 
 /** Shown above the table while the list is filtered to a single pack. */
-export default function PackBanner({ pack, shown, onClear }: {
+export default function PackBanner({ pack, shown, cards, onClear }: {
   pack: Pack;
   shown: number;
+  /** Cards currently listed, used for the rarity composition bar. */
+  cards: Card[];
   onClear: () => void;
 }) {
+  // Composition of what's on screen, best rarity first.
+  const counts = new Map<string, number>();
+  for (const c of cards) {
+    const r = c.sources.find((s) => s.type === 'pack' && s.name === pack.name)?.rarity;
+    if (r) counts.set(r, (counts.get(r) ?? 0) + 1);
+  }
+  const total = [...counts.values()].reduce((a, b) => a + b, 0);
+  const bars = [...counts.entries()].sort((a, b) => (RARITY_RANK[b[0]] ?? 0) - (RARITY_RANK[a[0]] ?? 0));
+
   return (
     <div className="packbanner">
       <img
@@ -33,6 +45,15 @@ export default function PackBanner({ pack, shown, onClear }: {
             </span>
           )}
         </div>
+        {total > 0 && (
+          <div className="raritybar" role="img"
+            aria-label={bars.map(([r, n]) => `${n} ${r}`).join(', ')}>
+            {bars.map(([r, n]) => (
+              <span key={r} className={`seg seg-${r.toLowerCase().replace(/[^a-z]+/g, '-')}`}
+                style={{ width: `${(100 * n) / total}%` }} title={`${n} ${r}`} />
+            ))}
+          </div>
+        )}
       </div>
       <button className="clear" onClick={onClear} title="Show all cards again">Clear</button>
     </div>

@@ -99,6 +99,7 @@ export default function App() {
                 <PackBanner
                   pack={activePack}
                   shown={visible.length}
+                  cards={visible}
                   onClear={() => update({ pack: '' })}
                 />
               )}
