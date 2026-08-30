@@ -32,6 +32,7 @@ export default function App() {
     archetypes: uniqueSorted(CARDS.map((c) => c.archetype)),
     packs: PACKS.map((p) => p.name).sort(),
     monsterTypes: uniqueSorted(CARDS.flatMap((c) => c.monsterTypes ?? [])),
+    spellTrapTypes: uniqueSorted(CARDS.map((c) => c.spellTrapType)),
   }), []);
 
   const visible = useMemo(() => {

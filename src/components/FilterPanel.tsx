@@ -5,6 +5,7 @@ interface Facets {
   archetypes: string[];
   packs: string[];
   monsterTypes: string[];
+  spellTrapTypes: string[];
 }
 
 interface Props {
@@ -49,7 +50,7 @@ function Range({ label, min, max, onMin, onMax }: {
 }
 
 export default function FilterPanel({ filters, facets, onChange, onReset }: Props) {
-  const toggle = (key: 'cardTypes' | 'monsterTypes' | 'attributes' | 'banStatuses') => (value: string) => {
+  const toggle = (key: 'cardTypes' | 'monsterTypes' | 'spellTrapTypes' | 'attributes' | 'banStatuses') => (value: string) => {
     const list = filters[key];
     onChange({ [key]: list.includes(value) ? list.filter((v) => v !== value) : [...list, value] });
   };
@@ -68,6 +69,9 @@ export default function FilterPanel({ filters, facets, onChange, onReset }: Prop
 
       <h2>Monster type</h2>
       <ChipGroup options={facets.monsterTypes} selected={filters.monsterTypes} onToggle={toggle('monsterTypes')} />
+
+      <h2>Spell / Trap type</h2>
+      <ChipGroup options={facets.spellTrapTypes} selected={filters.spellTrapTypes} onToggle={toggle('spellTrapTypes')} />
 
       <h2>Ban status</h2>
       <ChipGroup options={BAN_STATUSES} selected={filters.banStatuses} onToggle={toggle('banStatuses')} />
