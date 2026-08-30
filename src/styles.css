@@ -198,34 +198,6 @@ table {
   border-collapse: collapse; table-layout: fixed;
 }
 
-/* # and Name pin to the left, so the card you are reading stays put whenever
-   the table scrolls sideways - on a phone, or on desktop with the panel open.
-   A sticky cell paints its own background, and the row tint is semi-transparent,
-   so each pinned cell composites that tint over the solid page colour. */
-thead th:nth-child(1), thead th:nth-child(2),
-tbody td:nth-child(1), tbody td:nth-child(2) { position: sticky; }
-thead th:nth-child(1), tbody td:nth-child(1) { left: 0; }
-thead th:nth-child(2), tbody td:nth-child(2) { left: 64px; }
-
-thead th:nth-child(1), thead th:nth-child(2) { z-index: 3; background: var(--panel); }
-tbody td:nth-child(1), tbody td:nth-child(2) {
-  z-index: 2;
-  background-color: var(--bg);
-  background-image: linear-gradient(rgba(var(--row-rgb), .07), rgba(var(--row-rgb), .07));
-}
-/* The row's accent bar is an inset shadow on <tr>, which an opaque sticky cell
-   would paint over, so the first cell carries it instead. */
-tbody td:nth-child(1) { box-shadow: inset 3px 0 0 rgb(var(--row-rgb)); }
-tbody tr:hover td:nth-child(1), tbody tr:hover td:nth-child(2) {
-  background-image: linear-gradient(rgba(var(--row-rgb), .15), rgba(var(--row-rgb), .15));
-}
-tbody tr[aria-selected="true"] td:nth-child(1),
-tbody tr[aria-selected="true"] td:nth-child(2) {
-  background-image: linear-gradient(rgba(var(--row-rgb), .22), rgba(var(--row-rgb), .22));
-}
-thead th:nth-child(2), tbody td:nth-child(2) {
-  box-shadow: 7px 0 9px -7px rgba(0, 0, 0, .75);
-}
 thead th {
   position: sticky; top: 0; z-index: 1; text-align: left;
   background: var(--panel); border-bottom: 1px solid var(--line);
@@ -466,6 +438,9 @@ th .icon { margin-right: 5px; opacity: .8; }
   .filterhost.is-drawer,
   .detail {
     position: fixed; z-index: 40; inset: var(--overlay-top) 0 0 0;
+    /* The wrapper paints the sheet: .filters below is transparent so its
+       rounded corners are not squared off by an opaque child. */
+    background: var(--panel);
     width: auto; max-height: none;
     border: 1px solid var(--line); border-bottom: none;
     border-radius: 14px 14px 0 0;
@@ -475,6 +450,7 @@ th .icon { margin-right: 5px; opacity: .8; }
 
   .filterhost.is-drawer {
     transform: translateY(100%);
+    overflow: hidden;
     transition: transform .2s ease-out;
   }
   .filterhost.is-drawer.open { transform: none; }
@@ -489,8 +465,7 @@ th .icon { margin-right: 5px; opacity: .8; }
   /* Covers the strip left above the overlay, so tapping there dismisses it. */
   .scrim { position: fixed; inset: 0; z-index: 30; background: rgba(0, 0, 0, .45); }
 
-  /* All columns stay; the table scrolls sideways instead of shedding them.
-     The min-width, sticky columns and edge shadow are global rules now. */
+  /* All columns stay; the table scrolls sideways instead of shedding them. */
   .scroll { -webkit-overflow-scrolling: touch; }
 
   .packgrid { grid-template-columns: 1fr; }
