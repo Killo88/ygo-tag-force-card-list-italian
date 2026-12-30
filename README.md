@@ -1,5 +1,9 @@
 # Yu-Gi-Oh! GX Tag Force — Card List
 
+> **Unofficial fork** adding Italian card names on search.
+> Original app by [Kenneth Thomson](https://github.com/KennethThomson/ygo-tag-force-card-list).
+> Italian names mostly from [yaml-yugi](https://github.com/DawnbrandBots/yaml-yugi).
+
 **→ [kenneththomson.github.io/ygo-tag-force-card-list](https://kenneththomson.github.io/ygo-tag-force-card-list/)**
 
 A searchable, filterable database of every card in **Yu-Gi-Oh! GX Tag Force** (PSP, 2006),

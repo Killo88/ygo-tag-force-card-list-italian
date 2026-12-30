@@ -34,7 +34,7 @@ const inRange = (value: number | null | undefined, min: string, max: string) => 
 export function applyFilters(cards: Card[], f: Filters): Card[] {
   const q = f.q.trim().toLowerCase();
   return cards.filter((c) => {
-    if (q && !c.name.toLowerCase().includes(q) && !(c.text ?? '').toLowerCase().includes(q)) return false;
+    if (q && ![c.name, c.nameIt, c.text].some((s) => (s ?? '').toLowerCase().includes(q))) return false;
     if (f.cardTypes.length && !f.cardTypes.includes(c.cardType)) return false;
     if (f.monsterTypes.length && !(c.monsterTypes ?? []).some((t) => f.monsterTypes.includes(t))) return false;
     if (f.spellTrapTypes.length && !f.spellTrapTypes.includes(c.spellTrapType ?? '')) return false;

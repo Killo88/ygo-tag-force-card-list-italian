@@ -32,6 +32,7 @@ export default function CardDetail({ card, onClose, onSelectPack }: {
         onError={(e) => { e.currentTarget.style.display = 'none'; }}
       />
       <h3 className={`frame-${frameOf(card)}`}>{card.name}</h3>
+      {card.nameIt && <div className="name-it" lang="it">{card.nameIt}</div>}
       <div className="id">
         <span className="num">#{card.id}</span>
         {card.gameOriginal && <span className="tag tag-accent">Game Original</span>}

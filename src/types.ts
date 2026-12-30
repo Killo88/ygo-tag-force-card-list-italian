@@ -12,6 +12,7 @@ export interface CardSource {
 export interface Card {
   id: number;
   name: string;
+  nameIt?: string | null;
   wikiPage: string;
   /** Page that actually exists, for the outbound link. */
   wikiLink: string;

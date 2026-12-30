@@ -492,3 +492,9 @@ th .icon { margin-right: 5px; opacity: .8; }
   .applogo { width: 18px; height: 18px; }
   .cardart { width: 132px; }
 }
+.detail .name-it {
+  font-style: italic;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 5px;
+}
