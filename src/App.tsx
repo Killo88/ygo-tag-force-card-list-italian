@@ -13,6 +13,17 @@ import { RARITY_RANK } from './rarity';
 
 const CARDS = cardsData as Card[];
 const PACKS = packsData as Pack[];
+const FAVS_KEY = 'ygo-tag-force-favourites';
+
+/** Favourite card ids saved in this browser; empty if missing or unreadable. */
+const loadFavourites = (): Set<number> => {
+  try {
+    const ids: unknown = JSON.parse(localStorage.getItem(FAVS_KEY) ?? '[]');
+    return new Set(Array.isArray(ids) ? ids.filter((n): n is number => typeof n === 'number') : []);
+  } catch {
+    return new Set();
+  }
+};
 
 const uniqueSorted = (values: (string | null | undefined)[]) =>
   [...new Set(values.filter((v): v is string => Boolean(v)))].sort();
@@ -22,7 +33,15 @@ export default function App() {
   const [sort, setSort] = useState<SortKey>('id');
   const [desc, setDesc] = useState(false);
   const [selected, setSelected] = useState<Card | null>(null);
-  const [tab, setTab] = useState<'cards' | 'packs'>('cards');
+  const [tab, setTab] = useState<'favourites' | 'cards' | 'packs'>('cards');
+  const [favourites, setFavourites] = useState<Set<number>>(loadFavourites);
+
+  const toggleFavourite = (id: number) => {
+    const next = new Set(favourites);
+    if (!next.delete(id)) next.add(id);
+    setFavourites(next);
+    try { localStorage.setItem(FAVS_KEY, JSON.stringify([...next])); } catch { /* storage blocked */ }
+  };
   const narrow = useMediaQuery(NARROW);
   const [drawerOpen, setDrawerOpen] = useState(false);
 
@@ -49,7 +68,8 @@ export default function App() {
   );
 
   const visible = useMemo(() => {
-    const rows = applyFilters(CARDS, filters);
+    const base = tab === 'favourites' ? CARDS.filter((c) => favourites.has(c.id)) : CARDS;
+    const rows = applyFilters(base, filters);
     const dir = desc ? -1 : 1;
     return [...rows].sort((a, b) => {
       // Rarity sorts by pull rate rather than alphabetically.
@@ -67,7 +87,7 @@ export default function App() {
       if (typeof x === 'number' && typeof y === 'number') return (x - y) * dir;
       return String(x).localeCompare(String(y)) * dir;
     });
-  }, [filters, sort, desc]);
+  }, [filters, sort, desc, tab, favourites]);
 
   // Escape closes the card panel from anywhere.
   useEffect(() => {
@@ -95,19 +115,20 @@ export default function App() {
         <h1>{narrow ? 'Tag Force — Card List' : 'Yu-Gi-Oh! GX Tag Force — Card List'}</h1>
         <span className="sub">{CARDS.length} cards · {PACKS.length} packs</span>
         <div className="spacer" />
-        {tab === 'cards' && narrow && (
+        {tab !== 'packs' && narrow && (
           <button className="tab filterbtn" onClick={() => setDrawerOpen(true)}>
             Filters{activeCount > 0 && <span className="n">{activeCount}</span>}
           </button>
         )}
         <div className="tabs" role="tablist">
+          <button className="tab" role="tab" aria-selected={tab === 'favourites'} onClick={() => setTab('favourites')}>Favourites</button>
           <button className="tab" role="tab" aria-selected={tab === 'cards'} onClick={() => setTab('cards')}>Cards</button>
           <button className="tab" role="tab" aria-selected={tab === 'packs'} onClick={() => setTab('packs')}>Packs</button>
         </div>
       </header>
 
       <div className="body">
-        {tab === 'cards' && (
+        {tab !== 'packs' && (
           <>
             {narrow && drawerOpen && (
               <div className="scrim" onClick={() => setDrawerOpen(false)} aria-hidden="true" />
@@ -121,7 +142,7 @@ export default function App() {
         )}
 
         <main className="main">
-          {tab === 'cards' ? (
+          {tab !== 'packs' ? (
             <>
               {activePack && (
                 <PackBanner
@@ -132,7 +153,8 @@ export default function App() {
                 />
               )}
               <div className="count">
-                <b>{visible.length.toLocaleString()}</b> of {CARDS.length.toLocaleString()} cards
+                <b>{visible.length.toLocaleString()}</b> of{' '}
+                {tab === 'favourites' ? `${favourites.size} favourites` : `${CARDS.length.toLocaleString()} cards`}
               </div>
               <CardTable cards={visible} sort={sort} desc={desc} onSort={handleSort}
                 selected={selected} onSelect={setSelected} />
@@ -145,12 +167,14 @@ export default function App() {
           )}
         </main>
 
-        {tab === 'cards' && selected && narrow && (
+        {tab !== 'packs' && selected && narrow && (
           <div className="scrim" onClick={() => setSelected(null)} aria-hidden="true" />
         )}
-        {tab === 'cards' && selected && (
+        {tab !== 'packs' && selected && (
           <CardDetail
             card={selected}
+            isFavourite={favourites.has(selected.id)}
+            onToggleFavourite={() => toggleFavourite(selected.id)}
             onClose={() => setSelected(null)}
             onSelectPack={(name) => {
               setFilters({ ...EMPTY_FILTERS, pack: name });

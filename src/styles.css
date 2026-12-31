@@ -498,3 +498,7 @@ th .icon { margin-right: 5px; opacity: .8; }
   color: var(--muted);
   margin-bottom: 5px;
 }
+
+.detail h3 .fav { margin-left: 8px; padding: 0; background: none; border: none; cursor: pointer;
+  color: var(--muted); font-size: 20px; line-height: 1; vertical-align: -1px; }
+.detail h3 .fav.on { color: #f5c542; }

@@ -11,8 +11,10 @@ const IMG = `${import.meta.env.BASE_URL}img/cards/`;
 /** ATK/DEF of "?" is stored as -1 by the build step. */
 const stat = (v: number | null | undefined) => (v == null ? '—' : v < 0 ? '?' : String(v));
 
-export default function CardDetail({ card, onClose, onSelectPack }: {
+export default function CardDetail({ card, isFavourite, onToggleFavourite, onClose, onSelectPack }: {
   card: Card;
+  isFavourite: boolean;
+  onToggleFavourite: () => void;
   onClose: () => void;
   /** Filter the card list to a pack. Only pack sources are actionable. */
   onSelectPack: (packName: string) => void;
@@ -31,7 +33,13 @@ export default function CardDetail({ card, onClose, onSelectPack }: {
         loading="lazy"
         onError={(e) => { e.currentTarget.style.display = 'none'; }}
       />
-      <h3 className={`frame-${frameOf(card)}`}>{card.name}</h3>
+      <h3 className={`frame-${frameOf(card)}`}>{card.name}
+        <button className={`fav${isFavourite ? ' on' : ''}`} onClick={onToggleFavourite}
+          aria-pressed={isFavourite} aria-label="Favourite"
+          title={isFavourite ? 'Remove from favourites' : 'Add to favourites'}>
+          {isFavourite ? '★' : '☆'}
+        </button>
+      </h3>
       {card.nameIt && <div className="name-it" lang="it">{card.nameIt}</div>}
       <div className="id">
         <span className="num">#{card.id}</span>
